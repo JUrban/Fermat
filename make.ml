@@ -1,0 +1,15 @@
+(* ========================================================================= *)
+(* Fermat's Last Theorem in HOL Light: load the whole proof.                 *)
+(*                                                                           *)
+(* Start HOL Light in the root directory of this repository and say          *)
+(*                                                                           *)
+(*   loadt "make.ml";;                                                       *)
+(*                                                                           *)
+(* HOL Light looks for a file first in the current directory and then in the *)
+(* HOL Light directory: FLT/..., Elliptic/..., Modular/..., Algebra/... and  *)
+(* some files of Library/, ANT/, Multivariate/ and 100/ are found here, the  *)
+(* other library files in HOL Light itself. Every file loads what it needs,  *)
+(* so the top file brings the whole proof.                                   *)
+(* ========================================================================= *)
+
+loadt "FLT/fermat_last_theorem.ml";;

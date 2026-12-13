@@ -1,0 +1,2835 @@
+file	part (the rows of the table of DIFFERENCES.md, section 2)	lines	theorems of the Lean proof that the comments of the file named, before the references to the Lean proof were taken out of the comments	theorems of the file	of them with such a name in the comment directly in front
+Library/modules.ml	Library directories other than `Elliptic/`	14783	0	545	0
+Library/vectorspaces.ml	Library directories other than `Elliptic/`	4870	0	93	0
+Library/pidmodules.ml	Library directories other than `Elliptic/`	6139	0	68	0
+Library/matrix_groups.ml	Library directories other than `Elliptic/`	8475	2	330	0
+Library/linear_algebra.ml	Library directories other than `Elliptic/`	10043	0	159	0
+Library/tensor.ml	Library directories other than `Elliptic/`	9643	0	159	0
+Algebra/localization.ml	Library directories other than `Elliptic/`	4818	0	78	0
+Algebra/algebras.ml	Library directories other than `Elliptic/`	6104	0	115	0
+Algebra/primes.ml	Library directories other than `Elliptic/`	669	0	22	0
+Algebra/integral.ml	Library directories other than `Elliptic/`	4658	0	56	0
+Algebra/completion.ml	Library directories other than `Elliptic/`	6508	0	107	0
+FLT/valuationext.ml	Commutative algebra, general lemmas	4125	39	36	0
+FLT/valuation_finite.ml	Commutative algebra, general lemmas	4292	13	25	0
+FLT/curveplace.ml	Curves as function fields	3261	62	65	30
+FLT/curveresidue.ml	Curves as function fields	1301	25	35	11
+FLT/curvedivisor.ml	Curves as function fields	690	19	47	10
+FLT/curveannulus.ml	Curves as function fields	63	10	0	0
+FLT/curvegalois.ml	Curves as function fields	1018	11	39	6
+FLT/curverestrict.ml	Curves as function fields	1566	34	29	13
+FLT/dvrextension.ml	Commutative algebra, general lemmas	1649	0	12	0
+FLT/curvefundid.ml	Curves as function fields	1138	16	22	6
+FLT/curvepushpull.ml	Curves as function fields	1836	44	44	17
+FLT/curvenorm.ml	Curves as function fields	728	15	15	4
+FLT/ratfuncplaces.ml	Curves as function fields	4505	45	114	24
+Algebra/kahler.ml	Library directories other than `Elliptic/`	5650	0	87	0
+FLT/curveprincipal.ml	Curves as function fields	606	23	12	8
+FLT/curvelspace.ml	Curves as function fields	1107	19	24	10
+FLT/curveseparating.ml	Curves as function fields	749	6	8	3
+FLT/curvecurve.ml	Curves as function fields	1193	23	19	9
+FLT/curvegenus.ml	Curves as function fields	1872	19	24	8
+FLT/curveadeles.ml	Curves as function fields	2600	20	41	14
+FLT/curvekahler.ml	Curves as function fields	4194	80	81	28
+FLT/curvepoles.ml	Curves as function fields	1706	20	20	7
+FLT/curvetrace.ml	Curves as function fields	2447	25	22	6
+FLT/curvetracediff.ml	Curves as function fields	3586	0	26	0
+FLT/curveunramified.ml	Curves as function fields	432	3	5	1
+FLT/curvezeros.ml	Curves as function fields	730	27	17	8
+Algebra/nullstellensatz.ml	Library directories other than `Elliptic/`	1067	0	15	0
+FLT/curvebasechange.ml	Curves as function fields	2588	8	37	3
+FLT/curvebcalgclosed.ml	Curves as function fields	2479	4	29	3
+FLT/integralfinite.ml	Commutative algebra, general lemmas	1507	1	12	0
+FLT/curveintmodel.ml	Curves as function fields	1480	4	17	1
+Algebra/primary.ml	Library directories other than `Elliptic/`	1914	0	51	0
+Algebra/artinian.ml	Library directories other than `Elliptic/`	4310	2	81	0
+Algebra/dimension.ml	Library directories other than `Elliptic/`	3502	0	98	0
+FLT/curveprolong.ml	Curves as function fields	8768	44	33	7
+FLT/curvetransport.ml	Curves as function fields	771	7	20	2
+FLT/curvealgcompositum.ml	Curves as function fields	214	2	2	0
+FLT/curveresiduedisc.ml	Curves as function fields	158	11	0	0
+Library/fieldtheory_lemmas.ml	Library directories other than `Elliptic/`	17	0	1	0
+FLT/curveattached.ml	Curves as function fields	5497	30	17	1
+FLT/curvebcplaces.ml	Curves as function fields	2451	4	23	2
+FLT/curvebcnewplaces.ml	Curves as function fields	2663	6	28	3
+FLT/curvelinsys.ml	Curves as function fields	928	20	24	2
+FLT/curveweil.ml	Curves as function fields	5251	31	68	11
+FLT/curvebcgenus.ml	Curves as function fields	654	7	9	5
+FLT/curveplacemapcompat.ml	Curves as function fields	52	3	1	0
+FLT/curvedivisorfilter.ml	Curves as function fields	186	5	6	1
+FLT/curvemultidegree.ml	Curves as function fields	470	6	3	0
+Algebra/regular.ml	Library directories other than `Elliptic/`	2725	0	52	0
+Algebra/completelocal.ml	Library directories other than `Elliptic/`	6547	0	76	0
+Algebra/cohenmacaulay.ml	Library directories other than `Elliptic/`	1256	0	25	0
+Algebra/flatness.ml	Library directories other than `Elliptic/`	9865	0	115	0
+FLT/patching.ml	Section 5: modularity lifting	10928	10	72	0
+FLT/artinlocal.ml	Galois representations, Galois cohomology	1148	0	25	0
+Library/group_cohomology.ml	Library directories other than `Elliptic/`	28436	0	485	0
+FLT/deformation.ml	Galois representations, Galois cohomology	1465	0	32	0
+FLT/profinite.ml	Galois representations, Galois cohomology	97	0	4	0
+FLT/contcohomology.ml	Galois representations, Galois cohomology	20776	7	221	0
+FLT/pfiniteness.ml	Galois representations, Galois cohomology	520	0	13	0
+FLT/contdeformation.ml	Galois representations, Galois cohomology	390	0	3	0
+FLT/adicmatrixgroups.ml	Commutative algebra, general lemmas	111	0	2	0
+FLT/matrixdeformations.ml	Galois representations, Galois cohomology	975	0	30	0
+FLT/defcondbase.ml	Galois representations, Galois cohomology	574	0	15	0
+FLT/schlessinger.ml	Galois representations, Galois cohomology	1557	0	14	0
+Library/representations.ml	Library directories other than `Elliptic/`	22125	1	216	0
+FLT/defcondition.ml	Galois representations, Galois cohomology	1016	0	8	0
+FLT/contmazur.ml	Galois representations, Galois cohomology	193	0	4	0
+FLT/universalrep.ml	Galois representations, Galois cohomology	111	0	1	0
+FLT/deformationdet.ml	Galois representations, Galois cohomology	856	0	22	0
+FLT/framedlocal.ml	Galois representations, Galois cohomology	193	0	5	0
+FLT/contlocal.ml	Galois representations, Galois cohomology	1517	0	14	0
+FLT/unipotent.ml	Galois representations, Galois cohomology	387	2	6	0
+FLT/adjointzero.ml	Galois representations, Galois cohomology	1298	4	10	0
+FLT/detlocal.ml	Galois representations, Galois cohomology	1090	0	7	0
+FLT/greenbergwiles.ml	Galois representations, Galois cohomology	70	0	1	0
+FLT/tamecohomology.ml	Galois representations, Galois cohomology	1229	4	15	0
+FLT/twcount.ml	Section 5: modularity lifting	139	1	5	0
+FLT/twtangent.ml	Section 5: modularity lifting	245	4	1	0
+FLT/ordinary.ml	Galois representations, Galois cohomology	3383	3	36	0
+FLT/krull.ml	Commutative algebra, general lemmas	44	0	1	0
+FLT/infgalois.ml	Galois representations, Galois cohomology	1009	0	22	0
+FLT/kummer.ml	Class field theory, local fields	1360	1	19	0
+FLT/localfield.ml	Class field theory, local fields	1547	4	24	0
+FLT/localfield_units.ml	Class field theory, local fields	3802	10	36	0
+FLT/localfield_topology.ml	Class field theory, local fields	1205	0	17	0
+FLT/localfield_absval.ml	Class field theory, local fields	1164	1	13	0
+FLT/localfield_qbarp.ml	Class field theory, local fields	930	0	5	0
+FLT/localfield_cyclo.ml	Class field theory, local fields	2946	0	35	0
+FLT/qbar.ml	Class field theory, local fields	5991	6	52	0
+FLT/cyclochar.ml	Galois representations, Galois cohomology	411	0	7	0
+FLT/localfield_l2g.ml	Class field theory, local fields	4623	4	41	0
+FLT/kummerlocal.ml	Class field theory, local fields	1508	0	11	0
+FLT/localfield_tame.ml	Class field theory, local fields	1694	2	5	0
+FLT/tame_local_structure_qbar.ml	Galois representations, Galois cohomology	73	0	1	0
+FLT/ladicchar.ml	Galois representations, Galois cohomology	360	0	6	0
+FLT/conjugation.ml	Commutative algebra, general lemmas	601	2	3	0
+FLT/galrep.ml	Galois representations, Galois cohomology	4962	48	80	0
+FLT/tameqbar.ml	Galois representations, Galois cohomology	133	0	2	0
+FLT/galrepcond.ml	Galois representations, Galois cohomology	1356	21	30	0
+FLT/cycloinertia.ml	Galois representations, Galois cohomology	764	5	7	0
+FLT/ordinarypoints.ml	Galois representations, Galois cohomology	561	2	7	0
+FLT/strictpoints.ml	Galois representations, Galois cohomology	729	0	4	0
+FLT/ordinarybound.ml	Galois representations, Galois cohomology	3360	7	9	0
+FLT/procyclic.ml	Galois representations, Galois cohomology	1838	0	17	0
+FLT/unramified.ml	Commutative algebra, general lemmas	153	0	1	0
+FLT/unipotentbound.ml	Galois representations, Galois cohomology	1775	1	11	0
+FLT/galrepdeform.ml	Galois representations, Galois cohomology	417	0	5	0
+FLT/maxunramified.ml	Class field theory, local fields	693	0	8	0
+FLT/frobenius.ml	Galois representations, Galois cohomology	333	0	2	0
+FLT/inertiaprocyclic.ml	Galois representations, Galois cohomology	525	0	3	0
+FLT/twpresentation.ml	Section 5: modularity lifting	835	1	8	0
+Algebra/hopf.ml	Library directories other than `Elliptic/`	15104	0	197	0
+FLT/finflat.ml	Hopf algebras, the flat condition	9642	3	100	0
+FLT/flatcond.ml	Hopf algebras, the flat condition	535	0	4	0
+FLT/flatlocal.ml	Commutative algebra, general lemmas	146	0	1	0
+FLT/twpresentationflat.ml	Section 5: modularity lifting	585	3	2	0
+Library/dickson.ml	Library directories other than `Elliptic/`	7859	2	86	0
+FLT/twprimes.ml	Section 5: modularity lifting	7775	16	45	0
+FLT/dedekind_zeta.ml	Class field theory, local fields	1623	6	17	1
+FLT/frobdensity.ml	Galois representations, Galois cohomology	1447	3	13	2
+FLT/galrepfrob.ml	Galois representations, Galois cohomology	555	10	13	0
+FLT/kummerfinite.ml	Class field theory, local fields	1309	0	16	0
+FLT/twprimesq.ml	Section 5: modularity lifting	6520	1	47	0
+FLT/complexconj.ml	Commutative algebra, general lemmas	190	0	1	0
+FLT/contduality.ml	Galois representations, Galois cohomology	12939	3	83	0
+Library/grouptheory_lemmas.ml	Library directories other than `Elliptic/`	218	0	5	0
+FLT/gstatenakayama.ml	Galois representations, Galois cohomology	24616	0	141	0
+FLT/localfield_normalbasis.ml	Class field theory, local fields	1682	2	6	0
+FLT/tate_lattices.ml	Class field theory, local fields	1361	4	15	0
+FLT/localfield_unitcoh.ml	Class field theory, local fields	6361	7	27	0
+FLT/localfield_brauer.ml	Class field theory, local fields	937	3	10	0
+FLT/localfield_euler.ml	Class field theory, local fields	3172	0	26	0
+FLT/localfield_solvable.ml	Class field theory, local fields	334	2	1	0
+Library/pocklington_lemmas.ml	Library directories other than `Elliptic/`	51	0	2	0
+FLT/localfield_brauerunr.ml	Class field theory, local fields	7146	0	41	0
+FLT/measurespace.ml	Analysis on the adeles (under section 4)	3138	0	131	0
+FLT/measureintegral.ml	Analysis on the adeles (under section 4)	2099	0	66	0
+FLT/measureproduct.ml	Analysis on the adeles (under section 4)	4634	8	61	0
+FLT/haarmeasure.ml	Analysis on the adeles (under section 4)	3608	6	33	2
+FLT/haarquotient.ml	Analysis on the adeles (under section 4)	7922	34	34	1
+FLT/fundomain.ml	Modular forms, Hecke algebras	4899	15	9	0
+FLT/adeles.ml	Class field theory, local fields	2205	3	38	0
+FLT/adeles_topology.ml	Class field theory, local fields	2204	4	52	2
+FLT/adele_ring.ml	Class field theory, local fields	958	1	23	0
+FLT/ideles.ml	Class field theory, local fields	3204	9	62	4
+FLT/localfield_ext.ml	Class field theory, local fields	998	0	7	0
+FLT/localfield_galois.ml	Class field theory, local fields	800	0	14	0
+FLT/localfield_absgal.ml	Class field theory, local fields	702	0	6	0
+FLT/idele_content.ml	Class field theory, local fields	267	0	9	0
+FLT/adele_basechange.ml	Class field theory, local fields	5913	3	42	0
+FLT/idele_adjusters.ml	Class field theory, local fields	1833	0	18	0
+FLT/unit_ideles.ml	Class field theory, local fields	1548	7	26	1
+FLT/ideleclass_haar.ml	Class field theory, local fields	547	2	7	0
+FLT/adele_galois.ml	Class field theory, local fields	1415	2	31	0
+FLT/sunit_rank.ml	Class field theory, local fields	1751	2	8	0
+FLT/sidele_cohomology.ml	Class field theory, local fields	9163	5	76	0
+FLT/first_inequality.ml	Class field theory, local fields	4228	1	25	0
+FLT/ideleclass_descent.ml	Class field theory, local fields	1478	26	9	1
+FLT/classformation.ml	Class field theory, local fields	914	6	7	0
+FLT/second_inequality.ml	Class field theory, local fields	9425	6	64	0
+FLT/ideleclass_cohomology.ml	Class field theory, local fields	562	6	5	0
+FLT/cyclic_extensions.ml	Class field theory, local fields	456	2	3	0
+FLT/idele_frobenius.ml	Class field theory, local fields	1635	1	15	0
+FLT/localfield_normdepth.ml	Class field theory, local fields	87	1	1	0
+FLT/artin_symbol.ml	Class field theory, local fields	2194	2	19	0
+FLT/cyclotomic_reciprocity.ml	Class field theory, local fields	6997	0	28	0
+FLT/idelic_reciprocity.ml	Class field theory, local fields	1614	0	8	0
+FLT/ideleclass_fundamental.ml	Class field theory, local fields	2905	4	16	0
+FLT/localfield_brauerinv.ml	Class field theory, local fields	16824	0	26	0
+ANT/local_fields.ml	Library directories other than `Elliptic/`	1341	0	55	0
+FLT/localfield_completion_local.ml	Class field theory, local fields	233	0	3	0
+ANT/local_extensions.ml	Library directories other than `Elliptic/`	513	0	19	0
+Algebra/galois_cohomology.ml	Library directories other than `Elliptic/`	2009	0	27	0
+ANT/local_cohomology.ml	Library directories other than `Elliptic/`	5888	0	60	0
+ANT/local_extension_class.ml	Library directories other than `Elliptic/`	1595	0	15	0
+FLT/localfield_fundamental.ml	Class field theory, local fields	7884	0	16	0
+FLT/idele_local_maps.ml	Class field theory, local fields	434	0	5	0
+FLT/cohomology_decomposition.ml	Commutative algebra, general lemmas	1128	2	5	0
+FLT/ideleclass_reciprocity.ml	Class field theory, local fields	7626	3	29	0
+FLT/zsigmondy.ml	Commutative algebra, general lemmas	4794	0	224	0
+FLT/idelic_compositum.ml	Class field theory, local fields	5844	4	52	0
+FLT/cyclotomic_layers.ml	Class field theory, local fields	1058	0	7	0
+Algebra/tate_nakayama.ml	Library directories other than `Elliptic/`	5430	0	38	0
+ANT/local_reciprocity.ml	Library directories other than `Elliptic/`	2187	0	11	0
+FLT/idelic_local_norms.ml	Class field theory, local fields	1870	0	11	0
+Algebra/abelian_extensions.ml	Library directories other than `Elliptic/`	706	0	20	0
+ANT/local_reciprocity_map.ml	Library directories other than `Elliptic/`	1335	0	21	0
+ANT/local_reciprocity_unique.ml	Library directories other than `Elliptic/`	581	0	10	0
+ANT/local_extension_reciprocity.ml	Library directories other than `Elliptic/`	1283	0	11	0
+FLT/idelic_artin_local.ml	Class field theory, local fields	2556	0	10	0
+FLT/idele_invariant_cyclic.ml	Class field theory, local fields	4609	0	12	0
+FLT/idele_class_basechange_maps.ml	Class field theory, local fields	849	0	4	0
+FLT/idele_invariant_pgroup.ml	Class field theory, local fields	11310	0	21	0
+FLT/gsbase.ml	Galois representations, Galois cohomology	2561	0	11	0
+FLT/wedderburn.ml	Commutative algebra, general lemmas	1254	0	77	0
+FLT/tatereduction.ml	Galois representations, Galois cohomology	7065	8	46	0
+FLT/sunitgalois.ml	Class field theory, local fields	1684	3	4	0
+FLT/localfield_duality.ml	Class field theory, local fields	4730	0	22	0
+FLT/localfield_eulerp.ml	Class field theory, local fields	3342	2	20	0
+FLT/gslocal.ml	Galois representations, Galois cohomology	1103	0	7	0
+FLT/gskummer.ml	Galois representations, Galois cohomology	18434	0	74	0
+FLT/brauer_reciprocity.ml	Class field theory, local fields	19529	0	44	0
+FLT/gslocalization.ml	Galois representations, Galois cohomology	310	2	3	0
+FLT/localfield_kummer.ml	Class field theory, local fields	2815	0	17	0
+FLT/localfield_twistkummer.ml	Class field theory, local fields	8804	0	38	0
+FLT/padic_cyclotomic.ml	Class field theory, local fields	516	7	5	0
+FLT/gssurjm.ml	Galois representations, Galois cohomology	18977	0	28	0
+Algebra/cohomology_corestriction.ml	Library directories other than `Elliptic/`	574	0	4	0
+FLT/sidele_h2_image.ml	Class field theory, local fields	795	0	3	0
+FLT/sunit_h3.ml	Class field theory, local fields	12928	0	19	0
+FLT/gskb.ml	Galois representations, Galois cohomology	18764	0	39	0
+FLT/gseuler.ml	Galois representations, Galois cohomology	7732	0	26	0
+FLT/gsreciprocity.ml	Galois representations, Galois cohomology	18861	0	46	0
+FLT/gstail.ml	Galois representations, Galois cohomology	9547	0	30	0
+FLT/poitoutate.ml	Galois representations, Galois cohomology	212	0	3	0
+FLT/gsselmer.ml	Galois representations, Galois cohomology	2785	0	10	0
+FLT/koszul.ml	Commutative algebra, general lemmas	3428	2	37	0
+Library/ringtheory_lemmas.ml	Library directories other than `Elliptic/`	412	0	11	0
+FLT/numcrit.ml	Section 5: modularity lifting	9775	46	46	0
+FLT/levelbounds.ml	Section 5: modularity lifting	2500	11	23	0
+FLT/tamecharacter.ml	Galois representations, Galois cohomology	1696	14	12	0
+FLT/tamepowers.ml	Galois representations, Galois cohomology	1420	4	15	0
+FLT/flatrep.ml	Hopf algebras, the flat condition	5094	6	14	0
+FLT/flatrep_padic.ml	Hopf algebras, the flat condition	676	0	6	0
+FLT/hopfpoints.ml	Hopf algebras, the flat condition	676	0	10	0
+FLT/flatcases.ml	Hopf algebras, the flat condition	4529	5	28	0
+FLT/flatordinary.ml	Hopf algebras, the flat condition	5287	1	29	0
+FLT/ordinaryunit.ml	Hopf algebras, the flat condition	5347	2	9	0
+FLT/hopfkummer.ml	Hopf algebras, the flat condition	6166	3	25	0
+FLT/flatcoords.ml	Hopf algebras, the flat condition	3040	0	11	0
+FLT/finite_field_characters.ml	Commutative algebra, general lemmas	100	0	2	0
+FLT/flattangent.ml	Hopf algebras, the flat condition	7260	7	33	0
+ANT/algmisc_lemmas.ml	Library directories other than `Elliptic/`	15	0	2	0
+FLT/inertiakummer.ml	Galois representations, Galois cohomology	3064	4	21	0
+FLT/hopforders.ml	Hopf algebras, the flat condition	5975	0	41	0
+FLT/localfield_unrint.ml	Class field theory, local fields	911	0	2	0
+FLT/unitkummerflat.ml	Hopf algebras, the flat condition	6622	2	12	0
+FLT/ordline.ml	Galois representations, Galois cohomology	1734	0	5	0
+FLT/flatordline.ml	Hopf algebras, the flat condition	3990	3	39	0
+FLT/valuationtr23.ml	Commutative algebra, general lemmas	158	10	5	4
+FLT/ordinaryline_lemmas.ml	Galois representations, Galois cohomology	954	0	7	0
+FLT/qbarunram.ml	Class field theory, local fields	502	0	4	0
+FLT/qbarunram_reps.ml	Class field theory, local fields	479	0	3	0
+FLT/ml_rt_type.ml	Section 5: modularity lifting	2029	0	28	0
+FLT/fibrering.ml	Galois representations, Galois cohomology	1207	1	7	0
+FLT/pointreps.ml	Galois representations, Galois cohomology	685	0	4	0
+FLT/pointlevels.ml	Galois representations, Galois cohomology	955	1	6	0
+FLT/pointtraces.ml	Galois representations, Galois cohomology	843	0	7	0
+FLT/pointdescent.ml	Galois representations, Galois cohomology	526	2	8	0
+FLT/pointfamily.ml	Galois representations, Galois cohomology	734	0	3	0
+FLT/heckelocal.ml	Modular forms, Hecke algebras	554	6	9	0
+FLT/heckereduced.ml	Modular forms, Hecke algebras	545	2	5	0
+FLT/dvrpoints.ml	Commutative algebra, general lemmas	1008	2	8	0
+FLT/heckepoints.ml	Modular forms, Hecke algebras	425	5	3	2
+FLT/reduceddisc.ml	Modular forms, Hecke algebras	644	3	8	1
+FLT/pointdatum.ml	Galois representations, Galois cohomology	593	1	3	0
+Library/sl2z.ml	Library directories other than `Elliptic/`	1481	0	42	0
+Modular/modular_group.ml	Library directories other than `Elliptic/`	1451	0	90	0
+Modular/modular_action.ml	Library directories other than `Elliptic/`	2487	0	85	0
+Modular/congruence.ml	Library directories other than `Elliptic/`	2209	0	102	0
+FLT/mf_group.ml	Modular forms, Hecke algebras	650	6	54	0
+Multivariate/complex_algebra_lemmas.ml	Library directories other than `Elliptic/`	12	0	1	0
+Modular/modular_forms.ml	Library directories other than `Elliptic/`	2159	0	111	0
+Modular/hecke.ml	Library directories other than `Elliptic/`	1834	0	63	0
+Modular/eisenstein.ml	Library directories other than `Elliptic/`	1202	0	48	0
+Modular/discriminant.ml	Library directories other than `Elliptic/`	413	0	20	0
+Modular/level_one.ml	Library directories other than `Elliptic/`	1440	0	40	0
+Modular/modular_spaces.ml	Library directories other than `Elliptic/`	1214	0	36	0
+Modular/subgroup_forms.ml	Library directories other than `Elliptic/`	3174	0	81	0
+Modular/congruence_forms.ml	Library directories other than `Elliptic/`	3853	0	162	0
+FLT/mf_forms.ml	Modular forms, Hecke algebras	1357	7	93	0
+FLT/mf_analysis.ml	Modular forms, Hecke algebras	1460	0	69	0
+FLT/mf_level1.ml	Modular forms, Hecke algebras	1818	0	78	0
+Modular/klein_j.ml	Library directories other than `Elliptic/`	1383	0	33	0
+FLT/mf_structure.ml	Modular forms, Hecke algebras	1457	0	79	0
+FLT/mf_gamma0.ml	Modular forms, Hecke algebras	672	0	23	0
+FLT/mf_hecke.ml	Modular forms, Hecke algebras	635	0	25	0
+FLT/mf_ramanujan.ml	Modular forms, Hecke algebras	406	0	26	0
+FLT/mf_lseries.ml	Modular forms, Hecke algebras	648	0	21	0
+FLT/mf_level.ml	Modular forms, Hecke algebras	1040	10	44	1
+FLT/mf_heckealg.ml	Modular forms, Hecke algebras	665	1	27	0
+FLT/mf_character.ml	Modular forms, Hecke algebras	707	0	29	0
+FLT/mf_heckechar.ml	Modular forms, Hecke algebras	1094	2	39	0
+Modular/petersson.ml	Library directories other than `Elliptic/`	1692	0	40	0
+FLT/mf_newform_tools.ml	Modular forms, Hecke algebras	7943	0	340	0
+Multivariate/hecke_sequences.ml	Library directories other than `Elliptic/`	1279	0	31	0
+100/dirichlet_lemmas.ml	Library directories other than `Elliptic/`	49	0	2	0
+Modular/hecke_level.ml	Library directories other than `Elliptic/`	3651	0	88	0
+Library/prime_lemmas.ml	Library directories other than `Elliptic/`	17	0	2	0
+Multivariate/transcendentals_lemmas.ml	Library directories other than `Elliptic/`	23	0	3	0
+Modular/atkin_lehner.ml	Library directories other than `Elliptic/`	3488	0	102	0
+Modular/hecke_adjoint.ml	Library directories other than `Elliptic/`	1957	0	22	0
+Modular/subgroup_petersson.ml	Library directories other than `Elliptic/`	2688	0	39	0
+Modular/oldforms.ml	Library directories other than `Elliptic/`	2914	0	51	0
+Library/multiplicative_lemmas.ml	Library directories other than `Elliptic/`	126	0	2	0
+Modular/ramanujan.ml	Library directories other than `Elliptic/`	440	0	14	0
+Modular/hecke_eigenforms.ml	Library directories other than `Elliptic/`	1651	0	47	0
+Modular/hecke_level_adjoint.ml	Library directories other than `Elliptic/`	3151	0	33	0
+Modular/newforms.ml	Library directories other than `Elliptic/`	2666	0	70	0
+Modular/strong_multiplicity_one.ml	Library directories other than `Elliptic/`	1864	0	42	0
+Modular/newform_basis.ml	Library directories other than `Elliptic/`	3133	0	44	0
+FLT/mf_bridge_base.ml	Modular forms, Hecke algebras	212	0	13	0
+FLT/mf_newform_transport.ml	Modular forms, Hecke algebras	2133	0	69	0
+FLT/mf_eulerlevel.ml	Modular forms, Hecke algebras	160	0	3	0
+FLT/mf_lfunction.ml	Modular forms, Hecke algebras	477	6	14	0
+FLT/mf_lfunlevel.ml	Modular forms, Hecke algebras	663	2	28	0
+FLT/mf_lfunchar.ml	Modular forms, Hecke algebras	601	0	13	0
+FLT/mf_newform_late.ml	Modular forms, Hecke algebras	640	0	8	0
+FLT/mf_weil.ml	Modular forms, Hecke algebras	110	0	3	0
+FLT/mf_eulerconv.ml	Modular forms, Hecke algebras	357	0	10	0
+FLT/mf_heckesmall.ml	Modular forms, Hecke algebras	45	2	3	1
+FLT/mf_eischar.ml	Modular forms, Hecke algebras	551	0	15	0
+FLT/mf_eisspace.ml	Modular forms, Hecke algebras	112	0	3	0
+FLT/mf_eisconst.ml	Modular forms, Hecke algebras	181	0	5	0
+FLT/mf_eisbasis.ml	Modular forms, Hecke algebras	309	0	6	0
+FLT/mf_eisdim.ml	Modular forms, Hecke algebras	158	0	4	0
+FLT/mf_weierstrass.ml	Modular forms, Hecke algebras	1694	0	95	0
+FLT/mf_eis2.ml	Modular forms, Hecke algebras	204	0	7	0
+FLT/mf_eis2char.ml	Modular forms, Hecke algebras	68	0	1	0
+FLT/mf_eis2basis.ml	Modular forms, Hecke algebras	125	2	1	0
+FLT/mf_eishecke.ml	Modular forms, Hecke algebras	68	0	1	0
+FLT/mf_gamma0idx.ml	Modular forms, Hecke algebras	595	0	18	0
+FLT/mf_gamma02.ml	Modular forms, Hecke algebras	172	4	10	0
+FLT/mf_newform_level.ml	Modular forms, Hecke algebras	569	0	7	0
+FLT/mf_poincare.ml	Modular forms, Hecke algebras	59	0	2	0
+FLT/mf_serre.ml	Modular forms, Hecke algebras	387	1	10	0
+FLT/mf_ramanujanode.ml	Modular forms, Hecke algebras	98	0	5	0
+FLT/mf_taurec.ml	Modular forms, Hecke algebras	115	0	8	0
+FLT/mf_sturmcong.ml	Modular forms, Hecke algebras	475	2	12	0
+FLT/mf_jexpansion.ml	Modular forms, Hecke algebras	247	0	11	0
+FLT/mf_theta.ml	Modular forms, Hecke algebras	1615	0	69	0
+FLT/mf_thetaeta.ml	Modular forms, Hecke algebras	32	4	1	0
+FLT/mf_sixsq.ml	Modular forms, Hecke algebras	85	0	6	0
+FLT/mf_periods.ml	Modular forms, Hecke algebras	491	0	12	0
+FLT/mf_perinj.ml	Modular forms, Hecke algebras	314	0	6	0
+FLT/mf_g0gens.ml	Modular forms, Hecke algebras	925	6	13	2
+FLT/mf_heckering.ml	Modular forms, Hecke algebras	878	0	32	0
+FLT/mf_heckecomm.ml	Modular forms, Hecke algebras	689	0	35	0
+FLT/mf_heckealgebra.ml	Modular forms, Hecke algebras	1113	7	38	2
+FLT/heckelocaluniv.ml	Modular forms, Hecke algebras	402	7	5	0
+FLT/heckelocalrest.ml	Modular forms, Hecke algebras	63	6	1	1
+FLT/mf_heckelocalcoeff.ml	Modular forms, Hecke algebras	182	1	2	0
+FLT/dvrpointsconductor.ml	Commutative algebra, general lemmas	1312	2	0	0
+FLT/mf_heckemodp.ml	Modular forms, Hecke algebras	207	0	3	0
+FLT/mf_heckealgred.ml	Modular forms, Hecke algebras	569	1	8	0
+Algebra/powseries.ml	Library directories other than `Elliptic/`	1892	0	114	0
+Algebra/dvr.ml	Library directories other than `Elliptic/`	1178	0	6	0
+FLT/cohlevel.ml	Modular forms, Hecke algebras	463	4	16	0
+FLT/cohcarrier.ml	Modular forms, Hecke algebras	772	3	22	0
+FLT/cohlevelmaps.ml	Modular forms, Hecke algebras	621	2	20	0
+FLT/cohlower.ml	Modular forms, Hecke algebras	398	1	13	0
+FLT/heckedata.ml	Section 5: modularity lifting	221	1	7	0
+FLT/heckeinst.ml	Modular forms, Hecke algebras	264	2	5	0
+FLT/heckefamily.ml	Modular forms, Hecke algebras	576	4	9	0
+FLT/cohcarrier_base.ml	Modular forms, Hecke algebras	661	4	16	4
+Library/double_cosets.ml	Library directories other than `Elliptic/`	1351	0	49	0
+Library/transfer.ml	Library directories other than `Elliptic/`	2030	0	29	0
+FLT/cohcarrier_calculus.ml	Modular forms, Hecke algebras	916	0	24	0
+FLT/heckefamt.ml	Modular forms, Hecke algebras	652	1	17	0
+FLT/heckecomm.ml	Modular forms, Hecke algebras	546	2	6	1
+FLT/heckering.ml	Modular forms, Hecke algebras	35	1	0	0
+FLT/heckediacomm.ml	Modular forms, Hecke algebras	672	5	8	2
+FLT/auxlevel.ml	Section 5: modularity lifting	48	6	1	0
+FLT/twdiamond.ml	Section 5: modularity lifting	169	1	6	0
+FLT/heckeopcomm.ml	Modular forms, Hecke algebras	146	9	3	2
+FLT/patchlimit.ml	Section 5: modularity lifting	2189	0	0	0
+FLT/vring.ml	Commutative algebra, general lemmas	1473	0	25	0
+FLT/scalarslice.ml	Analysis on the adeles (under section 4)	1033	0	4	0
+FLT/slicedomain.ml	Analysis on the adeles (under section 4)	5464	0	20	0
+FLT/slicefinite.ml	Analysis on the adeles (under section 4)	1424	0	6	0
+FLT/slicedisc.ml	Analysis on the adeles (under section 4)	379	0	0	0
+FLT/dettrickpow.ml	Galois representations, Galois cohomology	215	0	2	0
+FLT/powserfaithful.ml	Commutative algebra, general lemmas	274	0	2	0
+FLT/powsubst.ml	Commutative algebra, general lemmas	1719	0	30	0
+FLT/qbarclosure.ml	Class field theory, local fields	99	0	2	0
+FLT/iaavoid.ml	Section 5: modularity lifting	121	0	0	0
+FLT/iaring.ml	Section 5: modularity lifting	73	0	1	0
+FLT/localrings.ml	Commutative algebra, general lemmas	703	99	6	0
+FLT/psl2zpresent.ml	Modular forms, Hecke algebras	816	1	1	0
+FLT/sl2crossedlift.ml	Modular forms, Hecke algebras	724	0	4	0
+FLT/sl2coinducedlift.ml	Modular forms, Hecke algebras	952	0	3	0
+FLT/sl2transferexact.ml	Modular forms, Hecke algebras	2165	0	1	0
+FLT/twringfinite.ml	Section 5: modularity lifting	182	7	3	0
+FLT/iharacorner.ml	Section 5: modularity lifting	260	11	5	1
+FLT/iharasplit.ml	Section 5: modularity lifting	89	5	1	1
+FLT/heckeopsplit.ml	Modular forms, Hecke algebras	63	2	1	0
+FLT/iharalocal.ml	Section 5: modularity lifting	158	5	3	0
+FLT/iharacornerring.ml	Section 5: modularity lifting	313	9	6	1
+FLT/heckedatamlfree.ml	Section 5: modularity lifting	1344	2	0	0
+FLT/twcores.ml	Section 5: modularity lifting	217	7	5	0
+FLT/gammahfg.ml	Modular forms, Hecke algebras	206	0	2	0
+FLT/cohh1fg.ml	Modular forms, Hecke algebras	166	4	3	1
+FLT/cohparabolic.ml	Modular forms, Hecke algebras	829	4	10	2
+FLT/cohparanorm.ml	Modular forms, Hecke algebras	662	4	23	1
+FLT/cohparaeis.ml	Modular forms, Hecke algebras	1605	5	17	2
+FLT/cohcarrier_matrices.ml	Modular forms, Hecke algebras	1703	0	43	0
+FLT/cohcarrier_index.ml	Modular forms, Hecke algebras	2124	8	6	5
+FLT/cohcarrier_commute.ml	Modular forms, Hecke algebras	1074	0	23	0
+FLT/cohpairing.ml	Modular forms, Hecke algebras	231	6	3	0
+FLT/cohcornerbasis.ml	Modular forms, Hecke algebras	1208	2	1	0
+FLT/cohh1free.ml	Modular forms, Hecke algebras	247	0	3	0
+FLT/cohcornerrank.ml	Modular forms, Hecke algebras	5126	2	47	0
+FLT/cohtransferexact.ml	Modular forms, Hecke algebras	178	0	2	0
+FLT/cohdescent.ml	Modular forms, Hecke algebras	107	4	2	0
+FLT/cohcarrier_levels.ml	Modular forms, Hecke algebras	2732	10	21	0
+FLT/cohcarrier_atkinlehner.ml	Modular forms, Hecke algebras	1866	0	25	0
+FLT/cohatkinlehner_card.ml	Modular forms, Hecke algebras	175	2	2	2
+FLT/eigenchar.ml	Commutative algebra, general lemmas	807	4	12	0
+FLT/exterior.ml	Commutative algebra, general lemmas	178	2	1	0
+FLT/heckedatamlequiv.ml	Section 5: modularity lifting	3276	2	1	0
+FLT/heckedatamlprod.ml	Section 5: modularity lifting	8153	2	34	0
+FLT/twringcomplete.ml	Section 5: modularity lifting	107	8	1	0
+FLT/restrictscalars.ml	Commutative algebra, general lemmas	44	0	3	0
+FLT/cohtwqold.ml	Modular forms, Hecke algebras	1876	0	0	0
+FLT/galrepmatrix2.ml	Galois representations, Galois cohomology	1263	2	15	0
+FLT/iatwauxprime.ml	Section 5: modularity lifting	1938	0	0	0
+FLT/heckefull.ml	Modular forms, Hecke algebras	77	0	1	0
+FLT/iatwcoinv1.ml	Section 5: modularity lifting	1321	0	19	0
+FLT/cohlevelprime.ml	Modular forms, Hecke algebras	468	0	7	0
+FLT/commringfacts.ml	Commutative algebra, general lemmas	109	25	0	0
+FLT/qbarminkowski.ml	Class field theory, local fields	814	2	4	0
+FLT/galrepindex2.ml	Galois representations, Galois cohomology	3215	10	28	0
+FLT/ml_p_refine_trace.ml	Section 5: modularity lifting	553	0	4	0
+FLT/datumflat.ml	Galois representations, Galois cohomology	984	5	7	1
+FLT/datumlocal.ml	Galois representations, Galois cohomology	583	7	5	2
+FLT/datumord.ml	Galois representations, Galois cohomology	975	6	7	1
+FLT/rungalg.ml	Modular forms, Hecke algebras	547	7	4	1
+FLT/cohihara.ml	Modular forms, Hecke algebras	298	1	6	0
+FLT/iharatopnil.ml	Section 5: modularity lifting	204	2	3	0
+FLT/iharacornermap.ml	Section 5: modularity lifting	39	2	1	0
+FLT/iharacornerpow.ml	Section 5: modularity lifting	214	2	3	1
+FLT/cohrungtside.ml	Modular forms, Hecke algebras	177	0	5	0
+FLT/datumpoint.ml	Galois representations, Galois cohomology	68	0	1	0
+FLT/cohrungp.ml	Modular forms, Hecke algebras	144	1	4	0
+FLT/mf_parhoms.ml	Modular forms, Hecke algebras	2332	1	78	0
+FLT/mf_heckecoh.ml	Modular forms, Hecke algebras	260	0	11	0
+FLT/mf_gamma0genus.ml	Modular forms, Hecke algebras	391	1	16	0
+FLT/mf_esinj.ml	Modular forms, Hecke algebras	1076	3	23	0
+FLT/mf_parlattice.ml	Modular forms, Hecke algebras	1134	2	8	0
+FLT/mf_heckealgeigen.ml	Modular forms, Hecke algebras	759	13	21	0
+FLT/mf_eigenbound.ml	Modular forms, Hecke algebras	656	2	3	0
+FLT/mf_unitroot.ml	Modular forms, Hecke algebras	133	4	1	0
+FLT/cohheckemf.ml	Modular forms, Hecke algebras	2592	5	0	0
+FLT/iharacornergen.ml	Section 5: modularity lifting	489	1	0	0
+FLT/complexorders.ml	Commutative algebra, general lemmas	1009	0	38	0
+FLT/riemannsurface.ml	Curves as function fields	302	0	11	0
+FLT/complexresidues.ml	Commutative algebra, general lemmas	2272	0	26	0
+FLT/laurentfield.ml	Commutative algebra, general lemmas	1021	0	44	0
+FLT/curveresdata.ml	Curves as function fields	3562	9	56	1
+FLT/curveresthm.ml	Curves as function fields	3588	10	57	0
+FLT/curvebcfibre.ml	Curves as function fields	2621	1	26	0
+FLT/curvekahlerrr.ml	Curves as function fields	1243	25	25	3
+FLT/curvehurwitz.ml	Curves as function fields	1564	24	22	3
+FLT/curvedegree.ml	Curves as function fields	528	13	8	2
+FLT/curvemaps.ml	Curves as function fields	1032	13	7	3
+FLT/curveplacevalues.ml	Curves as function fields	599	16	10	4
+FLT/curvetaylor.ml	Curves as function fields	823	35	22	9
+Multivariate/metric_lemmas.ml	Library directories other than `Elliptic/`	149	0	6	0
+FLT/curvecomplex.ml	Curves as function fields	8247	2	92	0
+Library/rational_field.ml	Library directories other than `Elliptic/`	344	0	16	0
+Elliptic/elliptic_base.ml	Elliptic curves, the Tate curve	53	0	0	0
+Elliptic/algebra.ml	Elliptic curves, the Tate curve	983	0	48	0
+Elliptic/ecgroup.ml	Elliptic curves, the Tate curve	2072	0	42	0
+Elliptic/polytop.ml	Elliptic curves, the Tate curve	475	0	23	0
+Elliptic/ratheight.ml	Elliptic curves, the Tate curve	717	0	12	0
+Elliptic/echeight.ml	Elliptic curves, the Tate curve	1816	0	33	0
+Elliptic/ecmorph.ml	Elliptic curves, the Tate curve	856	0	20	0
+Elliptic/hasse.ml	Elliptic curves, the Tate curve	2882	0	53	0
+Elliptic/eccomp.ml	Elliptic curves, the Tate curve	2768	0	66	0
+Elliptic/ecend.ml	Elliptic curves, the Tate curve	2593	0	58	0
+Elliptic/qheight.ml	Elliptic curves, the Tate curve	270	0	14	0
+Elliptic/ecqheight.ml	Elliptic curves, the Tate curve	1179	0	25	0
+Elliptic/canheight.ml	Elliptic curves, the Tate curve	1717	0	63	0
+Elliptic/ectors.ml	Elliptic curves, the Tate curve	3722	0	94	0
+Elliptic/ecweil.ml	Elliptic curves, the Tate curve	9518	0	201	0
+Elliptic/ecdivisor.ml	Elliptic curves, the Tate curve	4093	0	114	0
+FLT/modcurve_laurent.ml	Modular curves	1458	21	35	5
+FLT/modcurve_jq.ml	Modular curves	1109	13	20	0
+FLT/modcurve_x0.ml	Modular curves	318	7	9	0
+FLT/mf_jpoly.ml	Modular forms, Hecke algebras	630	0	19	0
+FLT/mf_modpoly.ml	Modular forms, Hecke algebras	675	0	23	0
+FLT/mf_dedpsi.ml	Modular forms, Hecke algebras	503	22	20	1
+FLT/mf_modpolymin.ml	Modular forms, Hecke algebras	650	0	11	0
+FLT/mf_etaunit.ml	Modular forms, Hecke algebras	500	2	19	0
+FLT/modcurve_curve.ml	Modular curves	2390	0	9	0
+FLT/modcurve_cusps.ml	Modular curves	445	8	4	0
+FLT/modcurve_x1.ml	Modular curves	681	9	6	3
+FLT/mf_leancore.ml	Modular forms, Hecke algebras	199	10	8	0
+FLT/modcurve_qparam.ml	Modular curves	955	34	10	1
+FLT/modcurve_jqsum.ml	Modular curves	400	4	2	0
+FLT/mf_rootunityint.ml	Modular forms, Hecke algebras	607	0	26	0
+FLT/mf_zetaqseries.ml	Modular forms, Hecke algebras	406	0	11	0
+FLT/mf_modpolyint.ml	Modular forms, Hecke algebras	423	0	12	0
+FLT/mf_cpolyfun.ml	Modular forms, Hecke algebras	431	0	17	0
+FLT/mf_modpolysym.ml	Modular forms, Hecke algebras	535	0	17	0
+FLT/modcurve_phi.ml	Modular curves	2441	22	12	0
+FLT/modcurve_phigen.ml	Modular curves	596	4	17	0
+FLT/mf_gamma0funfield.ml	Modular forms, Hecke algebras	595	0	13	0
+FLT/modcurve_jfibres.ml	Modular curves	3442	0	27	0
+FLT/modcurve_diffqexp.ml	Modular curves	286	3	7	0
+FLT/modcurve_j0places.ml	Modular curves	275	0	5	0
+FLT/mf_gamma0counts.ml	Modular forms, Hecke algebras	3490	59	24	20
+FLT/modcurve_j1728places.ml	Modular curves	4411	0	9	0
+FLT/mf_levelone_action.ml	Modular forms, Hecke algebras	206	0	0	0
+FLT/mf_ellcurve.ml	Modular forms, Hecke algebras	1800	0	58	0
+FLT/mf_ecgroup.ml	Modular forms, Hecke algebras	654	0	16	0
+FLT/mf_ecclass.ml	Modular forms, Hecke algebras	889	0	19	0
+FLT/modcurve_regdiffint.ml	Modular curves	1872	1	0	0
+FLT/modcurve_unitseries.ml	Modular curves	1126	12	7	1
+FLT/modcurve_x0genuslb.ml	Modular curves	153	0	0	0
+FLT/mf_genuslb.ml	Modular forms, Hecke algebras	4766	2	1	0
+FLT/ml_p_refine_coh.ml	Section 5: modularity lifting	689	0	17	0
+Elliptic/ecfrob.ml	Elliptic curves, the Tate curve	658	0	24	0
+Elliptic/ecisog.ml	Elliptic curves, the Tate curve	1278	0	27	0
+Elliptic/mordell.ml	Elliptic curves, the Tate curve	828	0	19	0
+Elliptic/nagell.ml	Elliptic curves, the Tate curve	1731	0	67	0
+Elliptic/flt4.ml	Sections 1 to 3: reduction, Frey curve, switch	887	0	31	0
+Elliptic/ecreduce.ml	Elliptic curves, the Tate curve	1564	0	44	0
+Elliptic/congruent.ml	Elliptic curves, the Tate curve	1442	0	42	0
+Elliptic/eisenstein.ml	Elliptic curves, the Tate curve	459	0	40	0
+Elliptic/flt3.ml	Sections 1 to 3: reduction, Frey curve, switch	1762	0	58	0
+Elliptic/euler.ml	Elliptic curves, the Tate curve	485	0	12	0
+Elliptic/eds.ml	Elliptic curves, the Tate curve	442	0	11	0
+Elliptic/mwheight.ml	Elliptic curves, the Tate curve	230	0	2	0
+Elliptic/posdef.ml	Elliptic curves, the Tate curve	883	0	30	0
+Elliptic/descent3.ml	Elliptic curves, the Tate curve	1712	0	40	0
+Elliptic/ecrank.ml	Elliptic curves, the Tate curve	2608	0	74	0
+Elliptic/ectorsion.ml	Elliptic curves, the Tate curve	645	0	19	0
+Elliptic/edsval.ml	Elliptic curves, the Tate curve	535	0	15	0
+Elliptic/frey.ml	Sections 1 to 3: reduction, Frey curve, switch	544	0	16	0
+Elliptic/minimal.ml	Elliptic curves, the Tate curve	604	0	21	0
+Elliptic/ecjinv.ml	Elliptic curves, the Tate curve	3013	0	97	0
+Elliptic/supersing.ml	Elliptic curves, the Tate curve	4382	0	142	0
+Elliptic/velu.ml	Elliptic curves, the Tate curve	5349	0	101	0
+Elliptic/veluiso.ml	Elliptic curves, the Tate curve	3981	0	75	0
+Elliptic/kohel.ml	Elliptic curves, the Tate curve	4244	0	87	0
+Elliptic/ecdual.ml	Elliptic curves, the Tate curve	2618	0	39	0
+Elliptic/tatemod.ml	Elliptic curves, the Tate curve	2635	0	66	0
+Elliptic/frobtate.ml	Elliptic curves, the Tate curve	2842	0	56	0
+Elliptic/ecgalrep.ml	Elliptic curves, the Tate curve	1483	0	40	0
+Elliptic/diophantine.ml	Elliptic curves, the Tate curve	563	0	25	0
+Elliptic/nfdioph.ml	Elliptic curves, the Tate curve	2271	0	61	0
+Elliptic/nfheight.ml	Elliptic curves, the Tate curve	2495	0	72	0
+Elliptic/descent2.ml	Elliptic curves, the Tate curve	761	0	15	0
+Elliptic/mordellweil.ml	Elliptic curves, the Tate curve	1276	0	25	0
+Elliptic/nfmw.ml	Elliptic curves, the Tate curve	2073	0	36	0
+Elliptic/nfcanheight.ml	Elliptic curves, the Tate curve	1167	0	35	0
+Elliptic/mordell3.ml	Elliptic curves, the Tate curve	2899	0	73	0
+Elliptic/sylvester.ml	Elliptic curves, the Tate curve	1966	0	60	0
+Elliptic/kodaira.ml	Elliptic curves, the Tate curve	2272	0	87	0
+Elliptic/nfreduce.ml	Elliptic curves, the Tate curve	4758	0	140	0
+Elliptic/nfredgen.ml	Elliptic curves, the Tate curve	2285	0	54	0
+Elliptic/ecgalfrob.ml	Elliptic curves, the Tate curve	1972	0	30	0
+Elliptic/ectaterep.ml	Elliptic curves, the Tate curve	1728	0	57	0
+Elliptic/nftate.ml	Elliptic curves, the Tate curve	6761	0	202	0
+Elliptic/nftamagawa.ml	Elliptic curves, the Tate curve	3015	0	77	0
+Elliptic/nfminimal.ml	Elliptic curves, the Tate curve	1800	0	32	0
+Elliptic/tate.ml	Elliptic curves, the Tate curve	2795	0	79	0
+Elliptic/ecgalq.ml	Elliptic curves, the Tate curve	3491	0	84	0
+Elliptic/freypkg.ml	Sections 1 to 3: reduction, Frey curve, switch	1146	2	44	0
+FLT/ecnotions.ml	Elliptic curves, the Tate curve	67	0	0	0
+FLT/mfnotions.ml	Modular forms, Hecke algebras	66	1	0	0
+FLT/mf_arith.ml	Modular forms, Hecke algebras	767	24	25	0
+FLT/mf_nebentypus.ml	Modular forms, Hecke algebras	368	12	12	0
+FLT/mf_primitiveform.ml	Modular forms, Hecke algebras	674	5	2	0
+FLT/cohtransferhecke.ml	Modular forms, Hecke algebras	1475	0	23	0
+FLT/cohheckeh1.ml	Modular forms, Hecke algebras	1033	6	4	2
+FLT/cohshapiroind.ml	Modular forms, Hecke algebras	51	2	0	0
+FLT/cohheckedclass.ml	Modular forms, Hecke algebras	28	2	0	0
+FLT/ml_inputs.ml	Section 5: modularity lifting	59	0	0	0
+FLT/moduletracedet.ml	Commutative algebra, general lemmas	538	70	4	0
+FLT/padics_state.ml	Files that set the state of the parser	11	0	0	0
+FLT/ecdivpoly.ml	Elliptic curves, the Tate curve	675	15	21	2
+FLT/ecedsnet.ml	Elliptic curves, the Tate curve	1012	0	17	0
+FLT/ecdivmul.ml	Elliptic curves, the Tate curve	2558	5	38	0
+FLT/ecdivtors.ml	Elliptic curves, the Tate curve	133	10	3	3
+FLT/ecdivdeg.ml	Elliptic curves, the Tate curve	1066	18	27	1
+Elliptic/formalgroup.ml	Elliptic curves, the Tate curve	6709	0	178	0
+Elliptic/ectatepar.ml	Elliptic curves, the Tate curve	838	0	28	0
+Elliptic/ecaddlaws.ml	Elliptic curves, the Tate curve	1634	0	37	0
+Elliptic/ectateseries.ml	Elliptic curves, the Tate curve	1712	0	34	0
+FLT/modcurve_tateformal.ml	Modular curves	285	2	7	0
+FLT/modcurve_tateslots.ml	Modular curves	1528	25	11	0
+FLT/eclegendrevr.ml	Elliptic curves, the Tate curve	1586	14	1	1
+FLT/modcurve_laurentderiv.ml	Modular curves	1827	8	2	0
+Elliptic/tategood.ml	Elliptic curves, the Tate curve	497	0	16	0
+Elliptic/ecgalq2.ml	Elliptic curves, the Tate curve	2134	2	38	0
+Elliptic/eczero.ml	Elliptic curves, the Tate curve	4274	4	72	0
+Elliptic/ecmultred.ml	Elliptic curves, the Tate curve	9094	7	137	0
+Elliptic/veluq.ml	Elliptic curves, the Tate curve	5032	2	95	0
+Elliptic/ecmultvelu.ml	Elliptic curves, the Tate curve	8460	5	112	0
+Elliptic/echeightone.ml	Elliptic curves, the Tate curve	3613	1	87	0
+Elliptic/ecfrey2.ml	Sections 1 to 3: reduction, Frey curve, switch	2880	6	42	0
+Elliptic/ecmultsign.ml	Elliptic curves, the Tate curve	2384	3	33	0
+Elliptic/ecmultline.ml	Elliptic curves, the Tate curve	2391	2	28	0
+Elliptic/ecordinary.ml	Elliptic curves, the Tate curve	4863	1	110	0
+Elliptic/ecfrobdens.ml	Elliptic curves, the Tate curve	2101	1	29	0
+Elliptic/ecgalq3.ml	Elliptic curves, the Tate curve	4687	6	64	0
+Elliptic/echeighttwo.ml	Elliptic curves, the Tate curve	4785	1	106	0
+Elliptic/ecformalw.ml	Elliptic curves, the Tate curve	1779	3	37	0
+Elliptic/ectorsval.ml	Elliptic curves, the Tate curve	2007	1	28	0
+Elliptic/ecoddtame.ml	Elliptic curves, the Tate curve	2378	1	46	0
+FLT/discriminant_bound.ml	Class field theory, local fields	288	1	2	0
+Elliptic/ecdensity.ml	Elliptic curves, the Tate curve	1412	0	21	0
+Elliptic/weilisog.ml	Elliptic curves, the Tate curve	3185	0	40	0
+Elliptic/isogkernel.ml	Elliptic curves, the Tate curve	4861	0	88	0
+Elliptic/ecveluzero.ml	Elliptic curves, the Tate curve	10489	1	124	0
+Elliptic/ecgalcond.ml	Elliptic curves, the Tate curve	4180	3	70	0
+Elliptic/ecaddring.ml	Elliptic curves, the Tate curve	678	0	17	0
+Elliptic/ecindextwo.ml	Elliptic curves, the Tate curve	391	2	4	0
+FLT/fibreproducts.ml	Commutative algebra, general lemmas	93	0	0	0
+Elliptic/ecaddlocal.ml	Elliptic curves, the Tate curve	1238	0	28	0
+Elliptic/eclocalglobal.ml	Elliptic curves, the Tate curve	138	1	2	0
+Elliptic/ecflatgood.ml	Elliptic curves, the Tate curve	4414	1	79	0
+Elliptic/nftwist.ml	Elliptic curves, the Tate curve	1878	0	72	0
+Elliptic/ectateloc.ml	Elliptic curves, the Tate curve	889	1	13	0
+FLT/tateseries.ml	Elliptic curves, the Tate curve	89	0	0	0
+FLT/mf_wpqexp.ml	Modular forms, Hecke algebras	473	1	18	0
+FLT/mf_wpdqexp.ml	Modular forms, Hecke algebras	507	0	19	0
+FLT/mf_tatecurve.ml	Modular forms, Hecke algebras	178	0	7	0
+FLT/mf_tatetransfer.ml	Modular forms, Hecke algebras	1494	0	85	0
+FLT/mf_tateinterface.ml	Modular forms, Hecke algebras	1424	0	48	0
+FLT/localfield_tate.ml	Class field theory, local fields	1580	0	21	0
+Elliptic/ectateeval.ml	Elliptic curves, the Tate curve	3710	0	62	0
+Elliptic/ectatetors.ml	Elliptic curves, the Tate curve	1334	0	23	0
+FLT/galrepflatcond.ml	Galois representations, Galois cohomology	48	2	1	0
+Elliptic/ecflatadic.ml	Elliptic curves, the Tate curve	1686	6	23	0
+Elliptic/ecflattwist.ml	Elliptic curves, the Tate curve	1107	0	15	0
+Elliptic/nfdescent.ml	Elliptic curves, the Tate curve	2094	0	68	0
+Elliptic/nfselmer.ml	Elliptic curves, the Tate curve	2342	0	67	0
+Elliptic/poonen.ml	Elliptic curves, the Tate curve	3305	0	56	0
+Elliptic/shlapentokh.ml	Elliptic curves, the Tate curve	5475	0	103	0
+Elliptic/nflocal.ml	Elliptic curves, the Tate curve	2034	0	81	0
+Elliptic/h10examples.ml	Elliptic curves, the Tate curve	1298	0	48	0
+Elliptic/mrdp.ml	Elliptic curves, the Tate curve	5563	0	195	0
+Elliptic/denef.ml	Elliptic curves, the Tate curve	5847	0	168	0
+Elliptic/rsfamily.ml	Sections 1 to 3: reduction, Frey curve, switch	5154	16	152	0
+Elliptic/ecshort.ml	Elliptic curves, the Tate curve	213	0	7	0
+Elliptic/rsdescent.ml	Sections 1 to 3: reduction, Frey curve, switch	2819	2	95	0
+Elliptic/ectatekummer.ml	Elliptic curves, the Tate curve	1674	0	15	0
+Elliptic/ecflatsemi.ml	Elliptic curves, the Tate curve	435	2	5	0
+FLT/ectateh11.ml	Elliptic curves, the Tate curve	424	2	10	0
+FLT/tatelaw.ml	Elliptic curves, the Tate curve	435	0	11	0
+FLT/modcurve_tatecusps.ml	Elliptic curves, the Tate curve	2352	0	63	0
+FLT/modcurve_tateorigin.ml	Modular curves	2691	19	6	0
+FLT/mg_tate_add0.ml	Section 6: representations of eigenforms	77	6	2	0
+FLT/modcurve_eisen4.ml	Modular curves	269	3	4	0
+FLT/modcurve_cuspcoeff.ml	Modular curves	113	8	1	0
+FLT/modcurve_cuspmap.ml	Modular curves	485	4	7	0
+FLT/mg_tate_torsion.ml	Section 6: representations of eigenforms	786	6	22	3
+FLT/modcurve_jqcoeff.ml	Modular curves	56	4	4	0
+FLT/modcurve_frobplaces.ml	Modular curves	702	3	3	1
+FLT/modcurve_qexpfrobplace.ml	Modular curves	471	3	2	0
+FLT/modcurve_qexparithfrob.ml	Modular curves	330	2	1	0
+FLT/ecsupersingj.ml	Elliptic curves, the Tate curve	960	7	3	0
+FLT/mf_gammah.ml	Modular forms, Hecke algebras	177	6	11	1
+FLT/mf_levelaut.ml	Modular forms, Hecke algebras	42	7	0	0
+FLT/modcurve_laurentindep.ml	Modular curves	496	2	0	0
+FLT/valuation_algebra_lemmas.ml	Commutative algebra, general lemmas	95	0	2	0
+FLT/twochart.ml	Curves as function fields	1185	30	16	3
+FLT/mf_levelhgauss.ml	Modular forms, Hecke algebras	36	1	0	0
+FLT/mf_fldefs.ml	Modular forms, Hecke algebras	50	3	0	0
+FLT/modcurve_charlplace.ml	Modular curves	564	10	4	1
+FLT/ecssjperfect.ml	Elliptic curves, the Tate curve	418	4	2	0
+FLT/xhdrdiamondfrob.ml	Modular curves	256	3	0	0
+FLT/mg_mod_transvection.ml	Section 6: representations of eigenforms	245	2	1	0
+FLT/curvegaloiscover.ml	Curves as function fields	1623	9	23	3
+FLT/curvegaloisembed.ml	Curves as function fields	126	1	1	0
+FLT/ecfrobzmul.ml	Elliptic curves, the Tate curve	98	1	3	0
+FLT/hermite_class.ml	Sections 1 to 3: reduction, Frey curve, switch	579	4	5	0
+FLT/cyclotomic_class.ml	Sections 1 to 3: reduction, Frey curve, switch	873	4	10	0
+FLT/cyclotomic_kummer.ml	Class field theory, local fields	1374	0	19	0
+FLT/modcurve_charpred.ml	Modular curves	1461	8	18	2
+FLT/modcurve_x0degree.ml	Modular curves	1230	4	4	0
+FLT/modcurve_heckebar.ml	Modular curves	183	3	5	0
+FLT/modcurve_heckediv.ml	Modular curves	226	4	1	0
+FLT/jonehecke.ml	Modular curves	409	9	6	0
+FLT/modcurve_galdescent.ml	Modular curves	69	5	1	0
+FLT/modcurve_coeffaut.ml	Modular curves	124	0	2	0
+FLT/mf_heckeproj.ml	Modular forms, Hecke algebras	86	4	3	2
+FLT/modcurve_eisannihil.ml	Modular curves	28	5	0	0
+FLT/modcurve_eigenideal.ml	Modular curves	115	9	3	0
+FLT/jzerohecke.ml	Modular curves	347	4	1	0
+FLT/modcurve_basechangediv.ml	Modular curves	129	2	0	0
+FLT/modcurve_laurentfamily.ml	Modular curves	270	4	3	0
+FLT/modcurve_basechangeauto.ml	Modular curves	2799	2	0	0
+FLT/jonediamondcomm.ml	Modular curves	1511	2	5	0
+FLT/curveconstext.ml	Curves as function fields	2172	4	17	4
+FLT/curveconstaut.ml	Curves as function fields	330	10	3	0
+FLT/modcurve_basechangegal.ml	Modular curves	208	3	3	0
+FLT/modcurve_mazurff.ml	Modular curves	583	17	10	6
+FLT/modcurve_heckefinite.ml	Modular curves	628	12	9	6
+FLT/modcurve_heckeprime.ml	Modular curves	521	18	11	9
+FLT/modcurve_jqnsep.ml	Modular curves	1264	4	18	2
+FLT/modcurve_phigenprime_state.ml	Files that set the state of the parser	211	0	0	0
+FLT/modcurve_phigenconj.ml	Modular curves	201	6	5	1
+FLT/hopfpointcount.ml	Hopf algebras, the flat condition	60	0	1	0
+FLT/modcurve_phikronecker.ml	Modular curves	264	2	1	0
+FLT/modcurve_relrank.ml	Modular curves	1425	2	0	0
+FLT/modcurve_degreebc.ml	Modular curves	3229	3	1	1
+FLT/modcurve_fieldgen.ml	Modular curves	383	8	5	4
+FLT/modcurve_eqfull.ml	Modular curves	969	4	18	2
+FLT/polyrange.ml	Commutative algebra, general lemmas	330	6	3	0
+FLT/modcurve_phigendesc.ml	Modular curves	472	2	6	0
+FLT/modcurve_phigenslot.ml	Modular curves	571	3	1	1
+FLT/modcurve_jqprimeadjoin.ml	Modular curves	468	2	4	0
+FLT/modcurve_sharpmonic.ml	Modular curves	302	3	3	0
+FLT/modcurve_slotplace.ml	Modular curves	267	2	2	0
+FLT/modcurve_lambdasplit.ml	Modular curves	240	0	1	0
+FLT/modcurve_tatej.ml	Modular curves	728	10	7	0
+FLT/mg_mod_generic.ml	Section 6: representations of eigenforms	1749	2	17	1
+FLT/mg_rb_frobenius.ml	Section 6: representations of eigenforms	147	18	4	0
+FLT/mg_ram_poles_tate.ml	Section 6: representations of eigenforms	305	0	4	0
+FLT/mg_ram_poles_base.ml	Section 6: representations of eigenforms	859	0	6	0
+FLT/mg_ram_cosets.ml	Section 6: representations of eigenforms	361	0	9	0
+FLT/mf_g0ptrace.ml	Modular forms, Hecke algebras	1097	9	6	2
+FLT/jonefinite_alg.ml	Modular curves	449	0	0	0
+FLT/jonefinite.ml	Modular curves	2185	1	0	0
+FLT/mg_ffk_joins.ml	Section 6: representations of eigenforms	580	6	17	3
+FLT/mg_ffk_deg.ml	Section 6: representations of eigenforms	2235	3	36	2
+FLT/mg_ffk_bc.ml	Section 6: representations of eigenforms	182	2	3	1
+FLT/powserspansat.ml	Commutative algebra, general lemmas	1119	1	3	0
+FLT/mg_ffk_alg.ml	Section 6: representations of eigenforms	644	4	11	1
+FLT/mg_ffk_red.ml	Section 6: representations of eigenforms	1311	0	17	0
+FLT/mg_ffk_finrank.ml	Section 6: representations of eigenforms	1076	3	16	2
+FLT/freebasischarpoly_state.ml	Files that set the state of the parser	13	0	0	0
+FLT/dvrclosure.ml	Commutative algebra, general lemmas	177	2	1	0
+FLT/valuationsuptop.ml	Commutative algebra, general lemmas	99	2	1	0
+FLT/valuationroots_state.ml	Files that set the state of the parser	66	0	0	0
+FLT/dvrcharpolyslope.ml	Commutative algebra, general lemmas	146	0	1	0
+FLT/modcurve_jinvadjoin.ml	Modular curves	246	2	1	0
+FLT/mg_ffk_index.ml	Section 6: representations of eigenforms	388	4	7	3
+FLT/mg_ram_classes.ml	Section 6: representations of eigenforms	625	0	5	0
+FLT/coprimelift.ml	Commutative algebra, general lemmas	35	2	1	0
+FLT/mg_good_orbcount.ml	Section 6: representations of eigenforms	1685	0	26	0
+FLT/mg_mod_galois.ml	Section 6: representations of eigenforms	399	0	9	0
+FLT/mf_gammahhecke.ml	Modular forms, Hecke algebras	399	9	13	3
+FLT/mf_eisgn.ml	Modular forms, Hecke algebras	688	3	4	0
+FLT/mf_gamma1eisint.ml	Modular forms, Hecke algebras	655	2	0	0
+FLT/modcurve_gamma0unitsfaith.ml	Modular curves	923	2	7	1
+FLT/integralextend.ml	Commutative algebra, general lemmas	418	24	2	0
+FLT/modcurve_hauptmodul.ml	Modular curves	400	2	0	0
+FLT/mf_zcyclo.ml	Modular forms, Hecke algebras	520	1	28	0
+FLT/mf_fricke.ml	Modular forms, Hecke algebras	188	1	7	0
+FLT/mf_levelnstruct.ml	Modular forms, Hecke algebras	157	1	4	0
+FLT/mf_wptorsqn.ml	Modular forms, Hecke algebras	664	0	17	0
+FLT/mf_frickeint.ml	Modular forms, Hecke algebras	387	1	9	0
+FLT/modcurve_levelfraction.ml	Modular curves	684	2	0	0
+FLT/mf_heckeintegral.ml	Modular forms, Hecke algebras	836	17	10	2
+FLT/mf_wptorspkg.ml	Modular forms, Hecke algebras	499	2	11	0
+FLT/mf_frickeorbit.ml	Modular forms, Hecke algebras	114	2	1	0
+FLT/mf_qcoeffwidth.ml	Modular forms, Hecke algebras	107	10	0	0
+FLT/holomorphic_monicrel.ml	Modular curves	294	2	0	0
+FLT/uhp_monicrel.ml	Modular forms, Hecke algebras	38	2	1	0
+FLT/mf_levelfracstable.ml	Modular forms, Hecke algebras	1838	3	1	0
+FLT/mf_sigmatransport.ml	Modular forms, Hecke algebras	343	2	11	0
+FLT/mf_cyclorational.ml	Modular forms, Hecke algebras	458	0	6	0
+FLT/mf_hextheta.ml	Modular forms, Hecke algebras	532	2	0	0
+FLT/mf_hextheta2.ml	Modular forms, Hecke algebras	861	2	0	0
+FLT/mf_levelonesmall.ml	Modular forms, Hecke algebras	121	16	1	1
+FLT/curveweilrec.ml	Curves as function fields	896	8	5	2
+FLT/curvepic0.ml	Curves as function fields	743	44	14	14
+FLT/curvekummer.ml	Curves as function fields	240	16	2	0
+FLT/curvekummergcd.ml	Curves as function fields	533	1	4	1
+FLT/curveweilpair.ml	Curves as function fields	4410	23	26	9
+FLT/curvetatepair.ml	Curves as function fields	2199	18	56	7
+FLT/jonetatecomm.ml	Modular curves	777	7	0	0
+FLT/jonehyp.ml	Modular curves	60	0	0	0
+FLT/curvepullbackdiff.ml	Curves as function fields	1230	16	18	3
+FLT/curvedifftrace.ml	Curves as function fields	433	8	2	0
+FLT/mg_g1_defs.ml	Section 6: representations of eigenforms	299	5	0	0
+FLT/mg_cpx_ring.ml	Section 6: representations of eigenforms	978	0	42	0
+FLT/mg_cpx_galois.ml	Section 6: representations of eigenforms	939	3	27	1
+FLT/modcurve_phigensum.ml	Modular curves	460	2	6	0
+FLT/modcurve_cosetqparam.ml	Modular curves	357	2	3	0
+FLT/modcurve_jqexp.ml	Modular curves	307	4	1	0
+FLT/mg_cpx_qexp.ml	Section 6: representations of eigenforms	712	2	28	0
+FLT/mg_cpx_forms.ml	Section 6: representations of eigenforms	1636	4	48	2
+FLT/laurent_over.ml	Commutative algebra, general lemmas	721	0	14	0
+FLT/level_n_qfield.ml	Modular curves	2118	0	39	0
+FLT/powser_local_pid.ml	Commutative algebra, general lemmas	879	0	22	0
+FLT/algclosedautomorphism.ml	Commutative algebra, general lemmas	471	1	0	0
+FLT/mf_qexp_small_lemmas.ml	Modular forms, Hecke algebras	321	0	9	0
+FLT/mf_jintegral.ml	Modular forms, Hecke algebras	69	2	1	0
+FLT/mf_qexp_rational.ml	Modular forms, Hecke algebras	2805	0	41	0
+FLT/mf_ratslash.ml	Modular forms, Hecke algebras	1102	5	0	0
+FLT/mf_twistflat.ml	Modular forms, Hecke algebras	77	4	4	0
+FLT/level_n_conjugate.ml	Modular curves	3392	0	65	0
+FLT/mf_xhqexpratio.ml	Modular forms, Hecke algebras	1074	2	13	0
+FLT/jonehecke_comm.ml	Modular curves	1956	4	21	0
+FLT/jonediamondaut.ml	Modular curves	3929	5	33	1
+FLT/mf_frickeconj.ml	Modular forms, Hecke algebras	450	1	0	0
+FLT/mf_frickeconj2.ml	Modular forms, Hecke algebras	2339	0	0	0
+FLT/mf_frickesum.ml	Modular forms, Hecke algebras	1350	4	18	2
+FLT/mf_dazlevel.ml	Modular forms, Hecke algebras	1524	1	12	0
+FLT/mg_dia_sep.ml	Section 6: representations of eigenforms	1230	2	12	1
+FLT/mf_frickedenom.ml	Modular forms, Hecke algebras	1011	6	13	0
+FLT/mg_theta2.ml	Section 6: representations of eigenforms	1191	1	49	0
+Modular/eta.ml	Library directories other than `Elliptic/`	1328	0	40	0
+FLT/modcurve_siegelfun.ml	Modular curves	38	1	0	0
+FLT/mg_siegel.ml	Section 6: representations of eigenforms	763	9	24	2
+FLT/mg_siegel_qexp.ml	Section 6: representations of eigenforms	1101	6	35	0
+FLT/mf_siegelunit_bernoulli.ml	Modular forms, Hecke algebras	1417	5	0	0
+FLT/mf_siegelunit_exponent.ml	Modular forms, Hecke algebras	669	3	0	0
+FLT/mf_eisbernoulli.ml	Modular forms, Hecke algebras	1088	6	0	0
+FLT/mg_siegel_forms.ml	Section 6: representations of eigenforms	1731	13	40	6
+FLT/mf_qorder.ml	Modular forms, Hecke algebras	123	2	2	0
+FLT/mf_peakedaux.ml	Modular forms, Hecke algebras	1697	2	0	0
+FLT/mg_qexp_cusps.ml	Section 6: representations of eigenforms	1359	7	44	3
+FLT/xhbasechange.ml	Modular curves	292	2	1	0
+FLT/mg_ffk_x0full.ml	Section 6: representations of eigenforms	46	1	1	1
+FLT/mg_dia_modl.ml	Section 6: representations of eigenforms	1594	2	11	0
+FLT/mg_ffk_galbc.ml	Section 6: representations of eigenforms	1135	2	11	1
+FLT/mg_dia_field.ml	Section 6: representations of eigenforms	1193	1	8	0
+FLT/modcurve_phigenprimroot.ml	Modular curves	298	4	2	0
+FLT/modcurve_jqintegral.ml	Modular curves	1251	1	13	0
+FLT/modcurve_jqfield.ml	Modular curves	2140	1	13	0
+FLT/mf_deltadiag.ml	Modular forms, Hecke algebras	60	4	1	0
+FLT/modcurve_basechangefix.ml	Modular curves	937	2	10	0
+FLT/modcurve_unitseriesfield.ml	Modular curves	315	2	3	1
+FLT/modcurve_unitseriesfull.ml	Modular curves	487	2	7	1
+FLT/modcurve_eqfulldeg.ml	Modular curves	412	8	4	3
+FLT/modcurve_relfinqexp.ml	Modular curves	748	2	3	1
+FLT/modcurve_fullcdeg.ml	Modular curves	2566	1	14	1
+FLT/modcurve_primcoset.ml	Modular curves	75	1	3	0
+FLT/modcurve_cosetsep.ml	Modular curves	502	5	3	2
+FLT/modcurve_jqgamma0.ml	Modular curves	328	6	3	0
+FLT/laurentpowserresidue.ml	Commutative algebra, general lemmas	465	1	4	0
+FLT/modcurve_cosetconjtransfer.ml	Modular curves	972	0	2	0
+FLT/modcurve_cosetconjc.ml	Modular curves	664	0	6	0
+FLT/modcurve_frickeexists.ml	Modular curves	686	3	1	1
+FLT/modcurve_phigenirred.ml	Modular curves	726	14	6	4
+FLT/modcurve_fibremodel.ml	Modular curves	425	6	2	0
+FLT/modcurve_phiroot.ml	Modular curves	317	2	1	0
+FLT/modcurve_frickefullnz.ml	Modular curves	1086	1	6	1
+FLT/modcurve_prodslots.ml	Modular curves	481	2	1	1
+FLT/modcurve_jqnmulprime.ml	Modular curves	686	2	1	1
+FLT/ratfuncreduction.ml	Curves as function fields	81	1	1	0
+FLT/ratfuncordinfty.ml	Commutative algebra, general lemmas	97	1	1	0
+FLT/curvebcreduction.ml	Curves as function fields	265	9	4	1
+FLT/curvepathintegral.ml	Curves as function fields	1858	8	5	2
+Multivariate/cauchy_lemmas.ml	Library directories other than `Elliptic/`	135	0	2	0
+FLT/curveperiods.ml	Curves as function fields	9069	13	12	2
+FLT/fieldcomplexembed.ml	Commutative algebra, general lemmas	838	0	1	0
+FLT/tensorfield.ml	Commutative algebra, general lemmas	338	1	2	0
+FLT/curvecfext.ml	Curves as function fields	886	4	7	0
+FLT/curvecfdescent.ml	Curves as function fields	603	6	5	2
+FLT/curvebcprincipal.ml	Curves as function fields	346	3	4	1
+FLT/curvefrobdivisor.ml	Curves as function fields	1084	1	23	1
+FLT/curvebctorsion.ml	Curves as function fields	519	3	7	2
+FLT/curvebcembed.ml	Curves as function fields	2260	2	14	2
+FLT/curvebcderiv.ml	Curves as function fields	1777	2	18	1
+FLT/curvebctorsiongen.ml	Curves as function fields	1595	2	6	0
+Library/isum_lemmas.ml	Library directories other than `Elliptic/`	54	0	2	0
+FLT/curveprolongord.ml	Curves as function fields	9433	19	14	0
+FLT/curvereduction.ml	Curves as function fields	1941	0	25	0
+FLT/curvebcdivisible.ml	Curves as function fields	4279	6	5	4
+FLT/curvelocalabel.ml	Curves as function fields	1744	0	7	0
+FLT/complexseparated.ml	Curves as function fields	818	0	1	0
+FLT/curveabelinverse.ml	Curves as function fields	2273	0	14	0
+FLT/complexlattice.ml	Curves as function fields	485	0	6	0
+FLT/curveabeladditive.ml	Curves as function fields	3097	0	18	0
+ANT/discrete_subgroups.ml	Library directories other than `Elliptic/`	1524	0	12	0
+FLT/curveabelperiods.ml	Curves as function fields	1554	0	16	0
+FLT/curveabelthm.ml	Curves as function fields	2065	23	7	5
+FLT/curvefinitefield.ml	Curves as function fields	1033	5	16	3
+FLT/curveconstlspace.ml	Curves as function fields	1505	4	20	3
+FLT/curveconstfibre.ml	Curves as function fields	1045	2	9	0
+FLT/curveconstgenus.ml	Curves as function fields	2213	4	22	2
+FLT/curveconstdescent.ml	Curves as function fields	977	2	9	1
+FLT/curvefrobfixed.ml	Curves as function fields	862	3	13	1
+FLT/curvefrobendo.ml	Curves as function fields	1026	5	10	1
+Library/finite_fields_lemmas.ml	Library directories other than `Elliptic/`	15	0	1	0
+FLT/curvepic0finite.ml	Curves as function fields	2378	6	5	2
+FLT/curvetaterank.ml	Curves as function fields	1771	8	33	2
+FLT/modcurve_ffbar.ml	Modular curves	482	21	10	7
+FLT/modcurve_jzerotate.ml	Modular curves	287	12	4	1
+FLT/modcurve_ffbarrr_state.ml	Files that set the state of the parser	77	0	0	0
+FLT/modcurve_cuspinftybar.ml	Modular curves	573	25	9	6
+FLT/modcurve_starbank.ml	Modular curves	685	2	1	0
+FLT/mf_zetaeven.ml	Modular forms, Hecke algebras	522	1	11	0
+FLT/mf_eisint.ml	Modular forms, Hecke algebras	102	4	0	0
+FLT/modcurve_thetaj.ml	Modular curves	453	10	8	1
+FLT/modcurve_stark.ml	Modular curves	583	2	6	0
+FLT/modcurve_sbpress.ml	Modular curves	315	1	0	0
+FLT/modcurve_onepoint.ml	Modular curves	221	1	0	0
+FLT/modcurve_sbnorm.ml	Modular curves	1467	1	0	0
+FLT/modcurve_sbclosure.ml	Modular curves	909	1	0	0
+FLT/modcurve_sbhasse.ml	Modular curves	1047	1	0	0
+FLT/modcurve_jqnadjoin.ml	Modular curves	354	1	0	0
+FLT/modcurve_sbmain.ml	Modular curves	1356	1	0	0
+FLT/modcurve_fullcnotmem.ml	Modular curves	1015	1	7	1
+FLT/modcurve_fullone.ml	Modular curves	32	2	1	0
+FLT/modcurve_package.ml	Modular curves	605	3	1	1
+FLT/modcurve_jqncharzero.ml	Modular curves	338	2	2	1
+FLT/modcurve_adjoindescent.ml	Modular curves	573	2	0	0
+FLT/modcurve_socketdeg.ml	Modular curves	552	2	4	1
+FLT/modcurve_fullcpsi.ml	Modular curves	794	3	9	0
+FLT/mg_dia_field_x0.ml	Section 6: representations of eigenforms	493	4	1	0
+FLT/modcurve_toricorbit.ml	Modular curves	1331	3	9	0
+FLT/mg_tatevelu_sums.ml	Section 6: representations of eigenforms	160	2	5	0
+FLT/modcurve_tatecoeffmap.ml	Modular curves	261	2	1	0
+FLT/mg_tatevelu_orbit.ml	Section 6: representations of eigenforms	750	0	7	0
+FLT/ectorsbc.ml	Elliptic curves, the Tate curve	168	26	2	2
+FLT/modcurve_ofj.ml	Modular curves	226	1	15	0
+Elliptic/veluquot.ml	Elliptic curves, the Tate curve	1908	0	42	0
+FLT/mg_x0moduli_tate.ml	Section 6: representations of eigenforms	1064	0	11	0
+FLT/mg_tatequot.ml	Elliptic curves, the Tate curve	1672	0	33	0
+FLT/mg_x0moduli_model.ml	Section 6: representations of eigenforms	166	0	2	0
+FLT/eccyclicpsi.ml	Elliptic curves, the Tate curve	609	4	16	3
+FLT/mg_x0moduli_conj.ml	Section 6: representations of eigenforms	724	0	9	0
+FLT/modcurve_ratfuncsep.ml	Modular curves	394	0	1	0
+FLT/modcurve_cosetslice.ml	Modular curves	591	3	2	0
+FLT/mg_cyclic_roots_model.ml	Section 6: representations of eigenforms	1374	0	13	0
+FLT/modcurve_heckecfinite.ml	Modular curves	459	8	2	2
+FLT/modcurve_heckecfibre.ml	Modular curves	805	6	6	0
+FLT/mg_cyclic_roots_transfer.ml	Section 6: representations of eigenforms	1810	0	8	0
+FLT/modcurve_phiirred.ml	Modular curves	582	1	3	0
+FLT/mg_modpoly_irreducible_ratfunc.ml	Section 6: representations of eigenforms	60	2	1	1
+FLT/mg_cyclic_roots_end.ml	Section 6: representations of eigenforms	159	2	0	0
+FLT/mg_mod_transitive.ml	Section 6: representations of eigenforms	1067	2	11	1
+FLT/mf_wptorsmod.ml	Modular forms, Hecke algebras	345	1	0	0
+FLT/mf_wpgamma1.ml	Modular forms, Hecke algebras	254	1	0	0
+FLT/mg_tate_fourier.ml	Section 6: representations of eigenforms	1631	2	44	0
+FLT/mg_tate_weber.ml	Section 6: representations of eigenforms	1172	4	18	1
+FLT/mg_mod_embed.ml	Section 6: representations of eigenforms	768	2	8	0
+FLT/mg_mod_embed_h.ml	Section 6: representations of eigenforms	1847	2	6	0
+FLT/mg_mod_basics.ml	Section 6: representations of eigenforms	200	0	6	0
+FLT/modcurve_laurentsep.ml	Modular curves	498	4	7	0
+FLT/mg_ffk_sep.ml	Section 6: representations of eigenforms	144	2	1	1
+FLT/mg_mod_natural.ml	Section 6: representations of eigenforms	2256	4	2	0
+FLT/mg_mod_pullback.ml	Section 6: representations of eigenforms	563	0	9	0
+FLT/mg_mod_descent.ml	Section 6: representations of eigenforms	664	2	0	0
+FLT/mg_ram_poles.ml	Section 6: representations of eigenforms	942	0	1	0
+FLT/ecvredtors.ml	Elliptic curves, the Tate curve	381	11	1	0
+FLT/ecmodeleq.ml	Elliptic curves, the Tate curve	247	3	1	0
+FLT/velu_reduction.ml	Elliptic curves, the Tate curve	1520	0	20	0
+FLT/ecpointmap.ml	Elliptic curves, the Tate curve	123	0	4	0
+FLT/ecinertiared.ml	Elliptic curves, the Tate curve	777	1	1	0
+Elliptic/mazur.ml	Sections 1 to 3: reduction, Frey curve, switch	3087	0	96	0
+Elliptic/mazur2.ml	Sections 1 to 3: reduction, Frey curve, switch	2602	0	72	0
+Elliptic/ecthreefive.ml	Sections 1 to 3: reduction, Frey curve, switch	2612	0	64	0
+FLT/ecdivcomp.ml	Elliptic curves, the Tate curve	113	3	2	0
+FLT/ecgoodmodel.ml	Elliptic curves, the Tate curve	1874	6	1	0
+FLT/ecdeuringvr.ml	Elliptic curves, the Tate curve	418	2	3	0
+FLT/ectorsgal.ml	Elliptic curves, the Tate curve	2297	8	3	0
+FLT/ectorscoords.ml	Elliptic curves, the Tate curve	1035	4	0	0
+FLT/ecautstab.ml	Elliptic curves, the Tate curve	4451	73	31	17
+FLT/ectorsred.ml	Elliptic curves, the Tate curve	458	4	0	0
+FLT/curveplacealgclosed.ml	Curves as function fields	348	0	3	0
+FLT/ecofjplacered.ml	Elliptic curves, the Tate curve	3640	2	10	0
+FLT/mg_ram_orbits.ml	Section 6: representations of eigenforms	1297	2	11	0
+FLT/mg_ram_fibres.ml	Section 6: representations of eigenforms	535	2	1	0
+FLT/qexpresfield_int.ml	Modular forms, Hecke algebras	1123	0	5	0
+FLT/qexpresfield_gauss.ml	Modular forms, Hecke algebras	1068	0	5	0
+FLT/jonetorsion.ml	Modular curves	772	3	0	0
+FLT/qexpresfield_fin.ml	Modular forms, Hecke algebras	1653	2	5	0
+FLT/curvebifibre.ml	Curves as function fields	1528	5	22	3
+FLT/curvecorrdegree.ml	Curves as function fields	212	4	4	2
+FLT/curvebcdegree.ml	Curves as function fields	904	0	9	0
+FLT/jonehecke_opcomm.ml	Modular curves	1564	2	23	0
+FLT/complexaux.ml	Commutative algebra, general lemmas	107	54	0	0
+FLT/zerologderiv.ml	Commutative algebra, general lemmas	45	1	1	0
+FLT/modcurve_jorderstab.ml	Modular curves	541	1	4	0
+FLT/cohperiodlattice.ml	Modular forms, Hecke algebras	586	3	0	0
+FLT/modcurve_periodalong.ml	Modular curves	140	2	3	1
+FLT/modcurve_periodparabolic.ml	Modular curves	105	3	1	0
+FLT/mg_cpx_places.ml	Section 6: representations of eigenforms	1215	8	29	4
+FLT/mg_cpx_ram.ml	Section 6: representations of eigenforms	818	4	11	1
+FLT/curvecovers.ml	Curves as function fields	320	8	5	1
+FLT/mg_ram_count.ml	Section 6: representations of eigenforms	356	0	4	0
+FLT/mg_ram_qbar.ml	Section 6: representations of eigenforms	1891	2	29	1
+FLT/mg_ram_degree.ml	Section 6: representations of eigenforms	484	2	4	0
+FLT/mg_good_degree.ml	Section 6: representations of eigenforms	694	3	4	0
+FLT/mg_ffk_gaussrp.ml	Section 6: representations of eigenforms	1942	2	12	0
+FLT/mg_goodred_placemap.ml	Section 6: representations of eigenforms	271	2	3	1
+FLT/mg_good_inputs.ml	Section 6: representations of eigenforms	1364	2	7	0
+FLT/valuation_dim.ml	Commutative algebra, general lemmas	457	50	7	4
+FLT/dsgalimage.ml	Galois representations, Galois cohomology	76	2	0	0
+FLT/curveprolonggenus1.ml	Curves as function fields	463	0	6	0
+FLT/mg_good_genus.ml	Section 6: representations of eigenforms	635	0	7	0
+FLT/mg_good_hurwitz.ml	Section 6: representations of eigenforms	624	2	7	1
+FLT/mg_good_sep_base.ml	Section 6: representations of eigenforms	63	0	1	0
+FLT/mg_good_bar.ml	Section 6: representations of eigenforms	887	0	6	0
+FLT/mg_good_grpindex.ml	Section 6: representations of eigenforms	232	0	1	0
+FLT/mg_good_model.ml	Section 6: representations of eigenforms	1192	0	6	0
+FLT/mg_good_modelcards.ml	Section 6: representations of eigenforms	880	3	2	0
+FLT/curvegaloiswild.ml	Curves as function fields	1605	1	20	1
+FLT/mg_good_wild.ml	Section 6: representations of eigenforms	780	0	5	0
+FLT/mg_good_modelend.ml	Section 6: representations of eigenforms	221	0	0	0
+FLT/dihedralcensus.ml	Section 4: the six steps	232	2	0	0
+FLT/mg_good_census3.ml	Section 6: representations of eigenforms	1061	2	13	1
+FLT/actiontwelve.ml	Commutative algebra, general lemmas	1368	1	11	1
+FLT/mg_good_census2.ml	Section 6: representations of eigenforms	1105	2	15	1
+FLT/mg_good_end.ml	Section 6: representations of eigenforms	263	10	2	1
+FLT/modcurve_jqfrob.ml	Modular curves	44	11	2	0
+FLT/jzerofrobmodl.ml	Modular curves	2061	13	20	0
+FLT/modcurve_x1bar.ml	Modular curves	175	8	6	0
+FLT/modcurve_qexpfrobpush.ml	Modular curves	568	3	5	1
+FLT/mg_red_base.ml	Section 6: representations of eigenforms	801	2	11	1
+FLT/xhhecke.ml	Modular curves	1845	8	14	0
+FLT/xhoperators.ml	Modular curves	381	2	3	0
+FLT/xhdiamondcomm.ml	Modular curves	1753	6	15	0
+FLT/mg_ops_inputs.ml	Section 6: representations of eigenforms	336	2	8	1
+FLT/mg_ops_inputs_h.ml	Section 6: representations of eigenforms	479	4	8	2
+FLT/mg_ops_galois.ml	Section 6: representations of eigenforms	446	2	9	1
+FLT/modcurve_qexpfrobsmul.ml	Modular curves	229	2	1	0
+FLT/modcurve_qexpfrobpushsmul.ml	Modular curves	303	2	1	0
+FLT/valuationtr14.ml	Commutative algebra, general lemmas	91	26	0	0
+FLT/mg_red_galois.ml	Section 6: representations of eigenforms	1209	4	14	2
+FLT/mg_red_const.ml	Section 6: representations of eigenforms	538	4	2	1
+FLT/mg_ops_posdet.ml	Section 6: representations of eigenforms	1548	0	9	0
+FLT/cyclotomicembed.ml	Class field theory, local fields	91	2	1	0
+FLT/mf_cyclofixed.ml	Modular forms, Hecke algebras	221	2	0	0
+FLT/mf_qcoeffadjoin.ml	Modular forms, Hecke algebras	365	2	0	0
+FLT/mf_qcoeffdvd.ml	Modular forms, Hecke algebras	358	1	0	0
+FLT/modcurve_alintegral.ml	Modular curves	667	2	0	0
+FLT/mg_ops_exchange.ml	Section 6: representations of eigenforms	1197	4	15	0
+FLT/curvekummergenus.ml	Curves as function fields	944	4	0	0
+FLT/binomialirred.ml	Commutative algebra, general lemmas	58	4	2	0
+FLT/jzerocusp.ml	Modular curves	319	8	2	1
+FLT/modcurve_coeffsmul.ml	Modular curves	271	1	1	0
+FLT/curveannulusresidue.ml	Curves as function fields	815	6	1	0
+FLT/curvegluedrr.ml	Curves as function fields	105	3	1	0
+FLT/curvegluedpic0.ml	Curves as function fields	3885	18	16	8
+FLT/mg_cover_defs.ml	Section 6: representations of eigenforms	594	1	29	0
+FLT/curveintcriteria.ml	Curves as function fields	160	2	3	1
+FLT/mg_cover_sp.ml	Section 6: representations of eigenforms	5832	0	76	0
+FLT/mg_cover_one.ml	Section 6: representations of eigenforms	2050	0	35	0
+FLT/mg_x0model_fibres.ml	Section 6: representations of eigenforms	3445	0	42	0
+FLT/mg_cover_one_laws.ml	Section 6: representations of eigenforms	247	0	2	0
+FLT/curvegoodplace.ml	Curves as function fields	1980	0	13	0
+FLT/mg_cover_one_good.ml	Section 6: representations of eigenforms	78	0	1	0
+FLT/mg_abv_exists.ml	Section 6: representations of eigenforms	238	0	7	0
+FLT/mg_qexp_cover_one.ml	Section 6: representations of eigenforms	647	0	3	0
+FLT/mg_red_tors.ml	Section 6: representations of eigenforms	259	2	1	0
+FLT/mg_ops_degree.ml	Section 6: representations of eigenforms	371	6	8	1
+FLT/algebranormhoms.ml	Commutative algebra, general lemmas	241	2	0	0
+FLT/mg_red_norm.ml	Section 6: representations of eigenforms	500	2	6	1
+FLT/mg_red_span.ml	Section 6: representations of eigenforms	570	0	9	0
+FLT/mg_ops_diamond.ml	Section 6: representations of eigenforms	518	2	1	0
+FLT/mg_red_diaratio.ml	Section 6: representations of eigenforms	204	0	1	0
+FLT/mg_red_diainv.ml	Section 6: representations of eigenforms	96	0	3	0
+FLT/mg_red_gen.ml	Section 6: representations of eigenforms	1806	2	9	1
+FLT/modcurve_lambdacoeffred.ml	Modular curves	252	5	2	0
+FLT/mg_red_hecke.ml	Section 6: representations of eigenforms	681	0	3	0
+FLT/mg_red_heckediv.ml	Section 6: representations of eigenforms	142	0	1	0
+FLT/mg_red_congr.ml	Section 6: representations of eigenforms	1591	4	15	2
+FLT/mg_bridge_field.ml	Section 6: representations of eigenforms	294	2	6	1
+FLT/mg_g1_defs_h.ml	Section 6: representations of eigenforms	46	1	0	0
+FLT/mg_pair_det_alg.ml	Section 6: representations of eigenforms	800	0	13	0
+FLT/mg_pair_det_jh.ml	Section 6: representations of eigenforms	738	0	15	0
+FLT/mg_bridge_hecke.ml	Section 6: representations of eigenforms	327	3	15	1
+FLT/mg_bridge_field_l.ml	Section 6: representations of eigenforms	66	0	2	0
+FLT/mg_red_surj.ml	Section 6: representations of eigenforms	149	0	1	0
+FLT/mg_j0_reduction.ml	Section 6: representations of eigenforms	240	2	2	1
+FLT/jzerocuspdiv.ml	Modular curves	255	7	1	0
+FLT/eiskernelkills.ml	Section 7: irreducibility	277	2	1	0
+FLT/jzeroopenstab.ml	Modular curves	774	1	7	1
+FLT/ribbon.ml	Modular forms, Hecke algebras	771	19	15	3
+FLT/toricdichotomy.ml	Modular curves	1576	2	0	0
+FLT/mg_ribet_jzero.ml	Section 8: level lowering	203	0	0	0
+FLT/mg_ribet_lib.ml	Section 8: level lowering	449	0	9	0
+FLT/jzeromtorsionlevel.ml	Modular curves	348	2	3	0
+FLT/eisquotient.ml	Section 7: irreducibility	324	7	2	0
+FLT/mg_lat_linear.ml	Section 6: representations of eigenforms	1701	0	19	0
+FLT/mg_lat_tate.ml	Section 6: representations of eigenforms	1724	0	25	0
+FLT/jonehecke_diamondcomm.ml	Modular curves	286	2	3	0
+FLT/mg_top_algebra.ml	Section 6: representations of eigenforms	971	2	23	0
+FLT/mg_lat_trivial.ml	Section 6: representations of eigenforms	132	0	4	0
+FLT/mg_e_jzero1.ml	Section 6: representations of eigenforms	1044	1	12	0
+FLT/mg_top_point.ml	Section 6: representations of eigenforms	882	0	18	0
+FLT/mg_red_tate.ml	Section 6: representations of eigenforms	225	3	2	1
+FLT/mg_red_frobquad.ml	Section 6: representations of eigenforms	789	2	14	0
+FLT/mg_red_frobquadend.ml	Section 6: representations of eigenforms	266	2	0	0
+FLT/mg_lat_indep.ml	Section 6: representations of eigenforms	247	0	3	0
+FLT/mg_lat_commute.ml	Section 6: representations of eigenforms	452	0	5	0
+FLT/mg_lat_torus.ml	Section 6: representations of eigenforms	727	0	17	0
+FLT/mg_lat_abel.ml	Section 6: representations of eigenforms	797	0	5	0
+FLT/curvedifflifts.ml	Curves as function fields	343	3	0	0
+FLT/curvebcliesover.ml	Curves as function fields	592	4	7	2
+FLT/tensorreduced.ml	Commutative algebra, general lemmas	415	4	2	0
+FLT/curveconstfieldext.ml	Curves as function fields	1392	0	0	0
+FLT/curvepic0diff.ml	Curves as function fields	1242	1	2	0
+FLT/mg_lat_real.ml	Section 6: representations of eigenforms	541	0	7	0
+FLT/mg_lat_xone.ml	Section 6: representations of eigenforms	371	0	3	0
+FLT/curveconstdiff.ml	Curves as function fields	568	5	9	0
+FLT/curvecorrdiff.ml	Curves as function fields	284	1	2	0
+FLT/curvecorrabel.ml	Curves as function fields	7483	2	0	0
+FLT/mg_lat_corr.ml	Section 6: representations of eigenforms	459	0	4	0
+FLT/mg_lat_hecke.ml	Section 6: representations of eigenforms	643	0	7	0
+FLT/mg_lat_diamond.ml	Section 6: representations of eigenforms	491	0	6	0
+FLT/mg_lat_oper.ml	Section 6: representations of eigenforms	711	0	11	0
+FLT/mg_lat_module.ml	Section 6: representations of eigenforms	643	0	4	0
+FLT/modcurve_qexpdiff.ml	Modular curves	158	8	4	0
+FLT/mg_diff_basic.ml	Section 6: representations of eigenforms	605	6	12	2
+FLT/modcurve_thetaqexpand.ml	Modular curves	241	2	1	0
+FLT/modcurve_frickefull.ml	Modular curves	306	6	3	1
+FLT/modcurve_prolongtuple.ml	Modular curves	514	4	1	0
+FLT/modcurve_heckeswap.ml	Modular curves	681	2	5	0
+FLT/modcurve_heckeswapgeom.ml	Modular curves	373	2	1	1
+FLT/modcurve_bcconstants.ml	Modular curves	467	13	1	1
+FLT/modcurve_heckediffbar.ml	Modular curves	350	2	1	0
+FLT/modcurve_fullmulprime.ml	Modular curves	281	2	1	0
+FLT/mg_ops_degree_beta.ml	Section 6: representations of eigenforms	494	2	4	0
+FLT/mg_diff_trace.ml	Section 6: representations of eigenforms	1229	2	9	0
+FLT/mg_diff_hecke.ml	Section 6: representations of eigenforms	844	2	8	0
+FLT/mg_diff_diamond.ml	Section 6: representations of eigenforms	983	2	17	1
+FLT/modcurve_thetajint.ml	Modular curves	802	2	6	0
+FLT/modcurve_thetajinvint.ml	Modular curves	1280	2	9	0
+FLT/mg_diff_cjint.ml	Section 6: representations of eigenforms	740	4	3	0
+FLT/modcurve_integraldescent.ml	Modular curves	428	2	0	0
+FLT/mg_diff_regular.ml	Section 6: representations of eigenforms	740	4	5	2
+FLT/modcurve_coeffdescent.ml	Modular curves	662	2	4	1
+FLT/mg_diff_exist.ml	Section 6: representations of eigenforms	466	4	7	2
+FLT/mg_diff_regint.ml	Section 6: representations of eigenforms	688	2	11	1
+FLT/mg_diff_tensor.ml	Section 6: representations of eigenforms	304	0	4	0
+FLT/mg_lat_diff_basis.ml	Section 6: representations of eigenforms	768	0	12	0
+FLT/mg_lat_diff_coeff.ml	Section 6: representations of eigenforms	919	0	6	0
+FLT/mg_lat_diff_cyclic.ml	Section 6: representations of eigenforms	804	0	10	0
+FLT/mg_lat_diff_real.ml	Section 6: representations of eigenforms	603	0	9	0
+FLT/complexpowersums.ml	Commutative algebra, general lemmas	191	4	0	0
+FLT/finabelian.ml	Commutative algebra, general lemmas	1896	58	11	1
+FLT/polyresultant.ml	Commutative algebra, general lemmas	1740	1	0	0
+FLT/curvedegreeone.ml	Curves as function fields	984	2	0	0
+FLT/curvebombieri.ml	Curves as function fields	293	7	0	0
+FLT/curvefinitegenus.ml	Curves as function fields	159	1	1	1
+FLT/curveclassnumber.ml	Curves as function fields	1199	4	0	0
+FLT/curvezeta.ml	Curves as function fields	965	3	3	1
+FLT/curvecharpoly.ml	Curves as function fields	2275	5	10	2
+FLT/curvepic0conorm.ml	Curves as function fields	137	0	2	0
+FLT/mg_lat_compare.ml	Section 6: representations of eigenforms	919	0	7	0
+FLT/mg_lat_rank.ml	Section 6: representations of eigenforms	874	0	3	0
+FLT/mg_pair_fricke_aut.ml	Section 6: representations of eigenforms	2195	4	26	0
+FLT/mg_pair_fricke_pic0.ml	Section 6: representations of eigenforms	237	0	6	0
+FLT/mg_pair_fricke_dia.ml	Section 6: representations of eigenforms	453	0	6	0
+FLT/mg_pair_fricke_card.ml	Section 6: representations of eigenforms	779	2	8	1
+FLT/mg_pair_tate_form.ml	Section 6: representations of eigenforms	1103	0	16	0
+FLT/primroottower.ml	Class field theory, local fields	87	2	1	0
+FLT/mg_pair_simil.ml	Section 6: representations of eigenforms	1842	2	14	1
+FLT/mg_pair_det_end.ml	Section 6: representations of eigenforms	121	2	0	0
+FLT/mg_top_ranktwo.ml	Section 6: representations of eigenforms	161	0	0	0
+FLT/mg_lat_lindep.ml	Section 6: representations of eigenforms	415	0	2	0
+FLT/mf_orderquot.ml	Modular forms, Hecke algebras	514	8	10	2
+FLT/omegarowt2.ml	Modular curves	408	2	0	0
+FLT/mg_diff_orders.ml	Section 6: representations of eigenforms	2164	5	34	3
+FLT/mg_diff_end.ml	Section 6: representations of eigenforms	353	4	4	2
+FLT/mg_top_tatefg.ml	Section 6: representations of eigenforms	237	0	2	0
+FLT/mg_hecke_extend.ml	Section 6: representations of eigenforms	1309	0	12	0
+FLT/mg_tatemodule_operators.ml	Section 6: representations of eigenforms	109	1	2	0
+FLT/mf_primperiod.ml	Modular forms, Hecke algebras	349	8	2	2
+FLT/gamma1heckediag.ml	Modular forms, Hecke algebras	632	1	1	0
+FLT/mf_nebenbasis.ml	Modular forms, Hecke algebras	143	5	0	0
+FLT/mg_jzero_tatehecke.ml	Section 6: representations of eigenforms	116	2	0	0
+FLT/mg_bridge_algebra.ml	Section 6: representations of eigenforms	533	0	5	0
+FLT/mg_g6_defs.ml	Section 6: representations of eigenforms	382	2	0	0
+FLT/mg_pic0_normcon.ml	Section 6: representations of eigenforms	1067	0	21	0
+FLT/mg_ig_fd_diam.ml	Section 6: representations of eigenforms	897	0	13	0
+FLT/mg_ig_degbase.ml	Section 6: representations of eigenforms	419	0	8	0
+FLT/mg_jzero_descent_geo.ml	Section 6: representations of eigenforms	1647	0	27	0
+FLT/mg_jzero_descent.ml	Section 6: representations of eigenforms	469	0	3	0
+FLT/mg_tie_difflift.ml	Section 6: representations of eigenforms	351	0	2	0
+FLT/mg_tie_diffdiamond.ml	Section 6: representations of eigenforms	337	0	2	0
+FLT/mf_modular_bridge.ml	Modular forms, Hecke algebras	198	0	1	0
+FLT/mg_tie_diffcusp.ml	Section 6: representations of eigenforms	475	0	5	0
+FLT/mg_tie_diffdiamondc.ml	Section 6: representations of eigenforms	602	0	2	0
+FLT/mg_tie_diamondcusp.ml	Section 6: representations of eigenforms	353	0	3	0
+FLT/mg_tie_heckecusp.ml	Section 6: representations of eigenforms	471	0	5	0
+FLT/mg_tie_matrices.ml	Section 6: representations of eigenforms	406	0	1	0
+FLT/mf_genusdim.ml	Modular forms, Hecke algebras	129	7	3	0
+FLT/modcurve_abelfibre.ml	Modular curves	150	1	8	0
+FLT/modcurve_periodbasis.ml	Modular curves	1502	1	9	0
+FLT/eigenplanedet.ml	Modular forms, Hecke algebras	714	0	4	0
+FLT/mg_period_lattice_hecke.ml	Section 6: representations of eigenforms	427	0	9	0
+FLT/mf_heckeduality.ml	Modular forms, Hecke algebras	994	0	14	0
+FLT/mg_hecke_tsq_regular.ml	Section 6: representations of eigenforms	421	0	7	0
+FLT/mg_jzero_heckerel.ml	Section 6: representations of eigenforms	512	0	9	0
+FLT/mg_jzero_heckefaith.ml	Section 6: representations of eigenforms	971	0	5	0
+FLT/rds_algebra.ml	Section 4: the six steps	996	0	14	0
+FLT/rds_integral.ml	Section 4: the six steps	1383	0	16	0
+FLT/complexsums.ml	Curves as function fields	222	0	2	0
+FLT/mg_top_relation_lattice.ml	Section 6: representations of eigenforms	228	0	1	0
+FLT/mg_top_character.ml	Section 6: representations of eigenforms	454	2	3	0
+FLT/mg_top_rep.ml	Section 6: representations of eigenforms	1152	2	1	0
+FLT/adicresidue.ml	Commutative algebra, general lemmas	61	6	1	0
+FLT/fielddegree.ml	Commutative algebra, general lemmas	101	6	0	0
+FLT/mg_top_g1.ml	Section 6: representations of eigenforms	541	2	1	0
+FLT/dssemisimplerep.ml	Galois representations, Galois cohomology	1600	0	16	0
+FLT/dsresidualrep.ml	Galois representations, Galois cohomology	2287	4	1	1
+FLT/rds_descent.ml	Section 4: the six steps	1146	0	10	0
+FLT/ltlift.ml	Section 4: the six steps	1291	5	51	3
+FLT/ltgalois.ml	Section 4: the six steps	714	4	14	0
+FLT/ltcond.ml	Section 4: the six steps	1696	0	35	0
+FLT/commoneigen.ml	Commutative algebra, general lemmas	153	2	0	0
+FLT/dsreseigen.ml	Galois representations, Galois cohomology	1619	2	16	0
+FLT/rds_residual.ml	Section 4: the six steps	1185	0	16	0
+FLT/mf_heckeeigenint.ml	Modular forms, Hecke algebras	188	2	0	0
+FLT/ecresmodhecke.ml	Elliptic curves, the Tate curve	611	2	2	1
+FLT/ecresmodexit.ml	Elliptic curves, the Tate curve	301	0	3	0
+FLT/mg_rb_jzero.ml	Section 6: representations of eigenforms	554	0	10	0
+FLT/mf_heckealgkring.ml	Modular forms, Hecke algebras	830	1	49	0
+FLT/mf_uopcomm.ml	Modular forms, Hecke algebras	130	18	3	0
+FLT/mf_heckeqone.ml	Modular forms, Hecke algebras	225	3	0	0
+FLT/mf_heckespanzero.ml	Modular forms, Hecke algebras	176	3	0	0
+FLT/mf_heckespandual.ml	Modular forms, Hecke algebras	766	5	7	0
+FLT/mf_genusintegral.ml	Modular forms, Hecke algebras	1109	3	10	0
+FLT/mf_intstructtwo.ml	Modular forms, Hecke algebras	42	0	1	0
+FLT/mf_heckeratbasis.ml	Modular forms, Hecke algebras	521	2	3	0
+FLT/moduleendeigen.ml	Commutative algebra, general lemmas	108	3	1	0
+FLT/matrixadjoinint.ml	Commutative algebra, general lemmas	247	2	3	0
+FLT/modcurve_periodlatticefree.ml	Modular curves	2757	1	19	0
+FLT/twochartfibre.ml	Curves as function fields	1192	48	1	1
+FLT/finitefreemodule.ml	Commutative algebra, general lemmas	26	0	1	0
+FLT/dvrstackedbasis.ml	Commutative algebra, general lemmas	70	0	1	0
+FLT/module_scalars_lemmas.ml	Commutative algebra, general lemmas	165	0	2	0
+FLT/mg_jzero_heckehom.ml	Section 6: representations of eigenforms	167	2	0	0
+FLT/mg_jzero_coorddet.ml	Section 6: representations of eigenforms	141	0	2	0
+FLT/mg_jzero_ranktwo.ml	Section 6: representations of eigenforms	1424	0	13	0
+FLT/mg_jzero_lindep.ml	Section 6: representations of eigenforms	488	2	3	1
+FLT/mg_eigenplane_lin.ml	Section 6: representations of eigenforms	2297	4	33	1
+FLT/mg_framed_plane.ml	Section 6: representations of eigenforms	1077	0	5	0
+FLT/tatemodulefree.ml	Elliptic curves, the Tate curve	492	2	4	0
+FLT/mg_tate_in_rational.ml	Section 6: representations of eigenforms	370	0	4	0
+FLT/mg_trivial_tate.ml	Section 6: representations of eigenforms	231	0	7	0
+FLT/mg_tate_hecke_torsion.ml	Section 6: representations of eigenforms	108	0	3	0
+FLT/mg_lift_bundle1.ml	Section 6: representations of eigenforms	1635	0	21	0
+FLT/mg_jzero_period_isogeny.ml	Section 6: representations of eigenforms	2701	0	9	0
+FLT/mg_rb_finmod.ml	Section 6: representations of eigenforms	504	0	6	0
+FLT/mg_jzero_period_exchange.ml	Section 6: representations of eigenforms	1887	0	17	0
+FLT/mg_e_hecke_relation2.ml	Section 6: representations of eigenforms	95	0	2	0
+FLT/mg_e_jzero3.ml	Section 6: representations of eigenforms	315	2	3	1
+FLT/mf_newformnotions.ml	Modular forms, Hecke algebras	239	1	5	0
+FLT/mg_newform_dual.ml	Section 6: representations of eigenforms	346	6	2	1
+FLT/mf_fspacechar.ml	Modular forms, Hecke algebras	811	0	14	0
+FLT/mf_heckechartwo.ml	Modular forms, Hecke algebras	246	1	6	1
+FLT/mf_heckeperiodint.ml	Modular forms, Hecke algebras	154	5	1	1
+FLT/mg_eigenplane_good.ml	Section 6: representations of eigenforms	795	2	8	1
+FLT/mf_heckeempty.ml	Modular forms, Hecke algebras	427	1	15	0
+FLT/mg_eigenplane_lat.ml	Section 6: representations of eigenforms	1456	0	19	0
+FLT/smoothcurves.ml	Curves as function fields	341	13	1	0
+FLT/mg_eigenplane_desc.ml	Section 6: representations of eigenforms	984	2	5	1
+FLT/mg_eigenplane_core.ml	Section 6: representations of eigenforms	1228	2	9	1
+FLT/mg_eigenplane.ml	Section 6: representations of eigenforms	124	1	1	1
+FLT/mg_e_jzero2.ml	Section 6: representations of eigenforms	2005	6	22	3
+FLT/mg_jzero_coorddet_all.ml	Section 6: representations of eigenforms	1854	2	8	1
+FLT/mg_eigenplane_det.ml	Section 6: representations of eigenforms	1432	3	7	1
+FLT/mg_eigenplane_field.ml	Section 6: representations of eigenforms	212	3	1	1
+FLT/idemtower.ml	Commutative algebra, general lemmas	70	0	1	0
+FLT/mg_dvr_finite_free.ml	Section 6: representations of eigenforms	329	0	4	0
+FLT/mg_eigenplane_lattice.ml	Section 6: representations of eigenforms	499	0	3	0
+FLT/mg_eigenplane_stable.ml	Section 6: representations of eigenforms	960	0	4	0
+FLT/mg_lattice_rep.ml	Section 6: representations of eigenforms	1099	0	5	0
+FLT/mg_eigenplane_rep.ml	Section 6: representations of eigenforms	610	2	7	0
+FLT/mg_jzero_torsion_module.ml	Section 6: representations of eigenforms	287	0	3	0
+FLT/inertiafield.ml	Galois representations, Galois cohomology	906	1	5	0
+FLT/inertiafieldplace.ml	Galois representations, Galois cohomology	253	0	1	0
+FLT/mg_place_lift_fixed.ml	Section 6: representations of eigenforms	388	0	5	0
+FLT/mg_red_decomposition.ml	Section 6: representations of eigenforms	2632	0	26	0
+FLT/mg_j0_decomposition.ml	Section 6: representations of eigenforms	180	0	3	0
+FLT/mg_acl_qexp.ml	Section 6: representations of eigenforms	1201	0	3	0
+FLT/ml_inputs_transport.ml	Section 5: modularity lifting	258	0	6	0
+FLT/mg_pa_defs.ml	Section 6: representations of eigenforms	133	1	0	0
+FLT/mg_powser_expansion.ml	Section 6: representations of eigenforms	2517	0	33	0
+FLT/mg_frame_conjugates.ml	Section 6: representations of eigenforms	672	0	7	0
+FLT/mg_cred_frame.ml	Section 6: representations of eigenforms	2861	0	26	0
+FLT/mg_disc_expansion.ml	Section 6: representations of eigenforms	1533	0	25	0
+FLT/mg_cred_three.ml	Section 6: representations of eigenforms	4609	0	23	0
+FLT/mg_cred_sum.ml	Section 6: representations of eigenforms	1331	0	13	0
+FLT/mg_cred_one_frame.ml	Section 6: representations of eigenforms	944	0	5	0
+FLT/mg_acl_x0.ml	Section 6: representations of eigenforms	982	0	2	0
+FLT/mg_hopf_order_adic.ml	Section 6: representations of eigenforms	1417	0	8	0
+FLT/mg_hopf_order_mul.ml	Section 6: representations of eigenforms	495	0	4	0
+FLT/mg_acl_kernel_sum.ml	Section 6: representations of eigenforms	537	0	4	0
+FLT/mg_loc_defs.ml	Section 6: representations of eigenforms	96	0	0	0
+FLT/mg_loc_groups.ml	Section 6: representations of eigenforms	1911	0	38	0
+ANT/dedekind_struct_lemmas.ml	Library directories other than `Elliptic/`	39	0	1	0
+FLT/fvectschemes.ml	Hopf algebras, the flat condition	6004	1	54	0
+FLT/flatkummer.ml	Hopf algebras, the flat condition	3946	2	37	0
+FLT/raynaud.ml	Hopf algebras, the flat condition	1805	0	15	0
+FLT/muadamssubalg.ml	Hopf algebras, the flat condition	188	1	1	0
+FLT/mg_inertia_ring.ml	Section 6: representations of eigenforms	170	0	2	0
+FLT/mg_acl_fibre_order.ml	Section 6: representations of eigenforms	3254	0	29	0
+FLT/mg_acl_order.ml	Section 6: representations of eigenforms	170	0	1	0
+FLT/qbarfrobpowinertia.ml	Class field theory, local fields	258	3	1	0
+FLT/mg_unramified_descent.ml	Section 6: representations of eigenforms	2463	0	26	0
+FLT/mg_hopf_order_model.ml	Section 6: representations of eigenforms	2176	0	4	0
+FLT/mg_hopf_order_inertia.ml	Section 6: representations of eigenforms	451	0	2	0
+FLT/mg_acl_joins.ml	Section 6: representations of eigenforms	189	2	2	1
+FLT/ml_p_flatconn.ml	Section 5: modularity lifting	1286	0	12	0
+FLT/mg_pa_kernel.ml	Section 6: representations of eigenforms	2525	0	19	0
+FLT/mg_pa_g4.ml	Section 6: representations of eigenforms	1497	0	9	0
+FLT/ml_p_points.ml	Section 5: modularity lifting	2320	0	38	0
+FLT/cohparabolicbasis.ml	Modular forms, Hecke algebras	1946	1	1	1
+FLT/coheigenclass.ml	Modular forms, Hecke algebras	989	2	0	0
+FLT/ml_aut_point.ml	Section 5: modularity lifting	1235	0	22	0
+FLT/cohbasechange.ml	Modular forms, Hecke algebras	849	5	1	0
+FLT/cohdclasscomm.ml	Modular forms, Hecke algebras	1959	2	5	1
+FLT/ml_aut_defs.ml	Section 5: modularity lifting	113	0	0	0
+FLT/cohparabolicdim.ml	Modular forms, Hecke algebras	76	1	1	0
+FLT/cohh1torsspan.ml	Modular forms, Hecke algebras	2217	2	0	0
+FLT/heckedatapoly.ml	Section 5: modularity lifting	1074	1	15	0
+FLT/ml_aut_lift.ml	Section 5: modularity lifting	2625	0	50	0
+FLT/cohheckecomb.ml	Modular forms, Hecke algebras	182	2	1	1
+FLT/cohcornerlevel.ml	Modular forms, Hecke algebras	1924	2	7	0
+FLT/cohperiodbasis.ml	Modular forms, Hecke algebras	925	2	1	1
+FLT/manin_symbols.ml	Section 5: modularity lifting	3077	0	46	0
+FLT/manin_form.ml	Section 5: modularity lifting	4548	0	80	0
+FLT/manin_pairing.ml	Section 5: modularity lifting	4013	0	55	0
+FLT/ml_aut_pairing.ml	Section 5: modularity lifting	4590	0	75	0
+FLT/mf_bfam.ml	Modular forms, Hecke algebras	98	4	1	0
+FLT/ml_aut_raisecomb.ml	Section 5: modularity lifting	4042	3	34	0
+FLT/ml_aut_esbasis.ml	Section 5: modularity lifting	1738	0	25	0
+FLT/ml_aut_mult.ml	Section 5: modularity lifting	4511	0	57	0
+FLT/mg_g5_eprep.ml	Section 6: representations of eigenforms	672	0	2	0
+FLT/valuationtr26.ml	Commutative algebra, general lemmas	61	9	1	0
+FLT/mg_cover_group_defs.ml	Section 6: representations of eigenforms	267	0	4	0
+FLT/mg_cover_hom.ml	Section 6: representations of eigenforms	880	0	27	0
+FLT/mg_cover_corr_defs.ml	Section 6: representations of eigenforms	343	0	6	0
+FLT/mg_cover_corr.ml	Section 6: representations of eigenforms	2232	0	26	0
+FLT/modcurve_gluedata.ml	Modular curves	979	6	8	2
+FLT/modcurve_placespecdef.ml	Modular curves	969	9	1	0
+FLT/ecffield.ml	Elliptic curves, the Tate curve	127	24	1	0
+FLT/curvepthpower.ml	Curves as function fields	244	0	4	0
+FLT/modcurve_pdperfect.ml	Modular curves	735	2	7	1
+FLT/modcurve_x0constants.ml	Modular curves	127	3	2	2
+FLT/curveholomorphy.ml	Curves as function fields	166	1	4	0
+FLT/modcurve_frobssplaces.ml	Modular curves	346	2	2	0
+FLT/modcurve_x0curveover.ml	Modular curves	262	2	1	1
+FLT/modcurve_ssuniformiser.ml	Modular curves	1211	2	7	1
+FLT/modcurve_placespecalgclosed.ml	Modular curves	341	2	2	1
+FLT/modcurve_heckefibregeom.ml	Modular curves	425	4	2	0
+FLT/heckebetaram.ml	Modular forms, Hecke algebras	365	1	1	0
+FLT/modcurve_placespecord.ml	Modular curves	723	6	5	2
+FLT/modcurve_placespeccentre.ml	Modular curves	553	4	2	0
+FLT/curveweightfloor.ml	Curves as function fields	555	5	14	4
+FLT/frobplacesfixedsq.ml	Commutative algebra, general lemmas	367	3	1	0
+FLT/curvelocalplaces.ml	Curves as function fields	128	5	3	0
+FLT/modcurve_affinebaseint.ml	Modular curves	371	2	3	0
+FLT/modcurve_jbarchart.ml	Modular curves	239	2	0	0
+FLT/fibremodelcentre.ml	Modular curves	223	0	0	0
+FLT/fibremodelspplace.ml	Modular curves	281	2	1	0
+FLT/placespecredlevel.ml	Modular curves	602	2	2	1
+FLT/heckefibregeompic0.ml	Modular forms, Hecke algebras	652	0	6	0
+FLT/mg_x0res_frobenius.ml	Section 6: representations of eigenforms	420	0	4	0
+FLT/mg_degen_degrees.ml	Section 6: representations of eigenforms	123	0	2	0
+FLT/modcurve_frickejline.ml	Modular curves	310	5	2	1
+FLT/modcurve_frickefullprime.ml	Modular curves	216	1	1	1
+FLT/modcurve_frickefullqexp.ml	Modular curves	2051	2	9	1
+FLT/mf_constredgauss.ml	Modular forms, Hecke algebras	160	1	3	0
+FLT/frickeunitseries.ml	Modular forms, Hecke algebras	312	5	1	1
+FLT/modcurve_unitseriesint.ml	Modular curves	577	1	10	0
+FLT/unitseriesintegral.ml	Modular curves	298	1	2	0
+FLT/unitseriesresidue.ml	Modular curves	368	1	2	0
+FLT/mfbarunitord.ml	Modular forms, Hecke algebras	553	6	3	3
+FLT/ratfuncadjoin.ml	Commutative algebra, general lemmas	144	2	3	0
+FLT/modcurve_twocusps.ml	Modular curves	605	1	2	0
+FLT/modcurve_unitseriesjq.ml	Modular curves	323	4	2	0
+FLT/modcurve_unitseriesord.ml	Modular curves	595	2	5	1
+FLT/cuspidaldivisor.ml	Modular curves	471	6	3	2
+FLT/modcurve_tubeequation.ml	Modular curves	469	1	1	0
+FLT/mg_x0cusp_class_fibre.ml	Section 6: representations of eigenforms	1630	0	15	0
+FLT/modcurve_extscalarsfull.ml	Modular curves	283	4	2	1
+FLT/mg_x0model_cusptrace.ml	Section 6: representations of eigenforms	551	0	9	0
+FLT/nodecoeffdvr.ml	Modular curves	165	4	1	0
+FLT/nodelocalized.ml	Modular curves	426	7	1	0
+FLT/modcurve_nodeordgen.ml	Modular curves	281	3	1	0
+FLT/modcurve_placewidth.ml	Modular curves	253	5	0	0
+FLT/mg_x0model_defs.ml	Section 6: representations of eigenforms	638	8	0	0
+FLT/nodecoeffdvrchar.ml	Modular curves	112	1	1	1
+FLT/mg_x0node_base.ml	Section 6: representations of eigenforms	347	0	3	0
+FLT/mg_x0node_base2.ml	Section 6: representations of eigenforms	250	0	7	0
+FLT/mg_x0node_width_base.ml	Section 6: representations of eigenforms	334	0	7	0
+FLT/mg_x0node_base3.ml	Section 6: representations of eigenforms	619	0	9	0
+FLT/mg_prolong_restrict.ml	Section 6: representations of eigenforms	212	0	5	0
+FLT/mg_x0node_glue_level.ml	Section 6: representations of eigenforms	226	0	2	0
+FLT/fibremodelplaceeq.ml	Modular curves	400	2	2	0
+FLT/chartringspan.ml	Modular curves	513	9	4	0
+FLT/fibremodelspresidue_state.ml	Files that set the state of the parser	221	0	0	0
+FLT/modcurve_phigencoeff.ml	Modular curves	341	10	9	0
+FLT/modcurve_phigenlead.ml	Modular curves	270	6	1	0
+FLT/modcurve_x0gen.ml	Modular curves	242	4	1	1
+FLT/modcurve_bcfulldeg.ml	Modular curves	266	5	1	0
+FLT/mg_x0model_chartbase.ml	Section 6: representations of eigenforms	246	0	9	0
+FLT/modcurve_jbarorddich.ml	Modular curves	407	2	3	0
+FLT/modcurve_kronecker.ml	Modular curves	712	2	6	1
+FLT/mg_x0model_kronecker.ml	Section 6: representations of eigenforms	1143	2	17	1
+FLT/modcurve_relfinrankpsi.ml	Modular curves	288	3	1	1
+FLT/modcurve_charpredval.ml	Modular curves	831	2	5	0
+FLT/modredlockernelinv.ml	Modular curves	377	1	0	0
+FLT/modcurve_fmbasics.ml	Modular curves	850	0	6	0
+FLT/modcurve_charpredinv.ml	Modular curves	1017	2	8	1
+FLT/mg_x0model_gauss.ml	Section 6: representations of eigenforms	769	0	7	0
+FLT/modcurve_sumordjbar.ml	Modular curves	327	2	1	0
+FLT/mg_x0bar_degree_over_j.ml	Section 6: representations of eigenforms	59	2	1	1
+FLT/curvegoodred.ml	Curves as function fields	76	2	1	1
+FLT/mg_x0model_strict_lib.ml	Section 6: representations of eigenforms	493	0	9	0
+FLT/modcurve_eqfullchar0.ml	Modular curves	68	2	1	1
+FLT/modffbarc.ml	Modular curves	287	3	1	1
+FLT/mg_x0model_dictbase.ml	Section 6: representations of eigenforms	139	0	3	0
+FLT/mg_genus_fibres.ml	Section 6: representations of eigenforms	1041	0	15	0
+FLT/mg_genus_qexp_gamma0.ml	Section 6: representations of eigenforms	651	0	5	0
+FLT/mg_genus_level.ml	Section 6: representations of eigenforms	162	2	3	1
+FLT/modcurve_valltoneinf.ml	Modular curves	939	2	4	0
+FLT/modcurve_jqnminpolyslots.ml	Modular curves	281	4	1	0
+FLT/mg_modpoly_symmetric.ml	Section 6: representations of eigenforms	54	2	1	1
+FLT/mg_x0n_reduction.ml	Section 6: representations of eigenforms	2850	0	29	0
+FLT/mg_x0node_glue_bfin.ml	Section 6: representations of eigenforms	613	0	2	0
+FLT/mg_x0node_glue_sep.ml	Section 6: representations of eigenforms	623	0	8	0
+FLT/modcurve_phigenunit.ml	Modular curves	481	2	3	1
+FLT/modcurve_unitrelation.ml	Modular curves	888	2	3	0
+FLT/modcurve_jqintdescent.ml	Modular curves	448	2	0	0
+FLT/modcurve_phigenevalsymm.ml	Modular curves	271	6	1	0
+FLT/modcurve_unitrelint.ml	Modular curves	305	3	1	0
+FLT/modcurve_laurentintfrob.ml	Modular curves	259	2	1	0
+FLT/modcurve_jqdvrpres.ml	Modular curves	481	2	3	1
+FLT/modcurve_chartalgqexp.ml	Modular curves	1670	2	4	0
+FLT/unitserieschartalg.ml	Modular curves	586	4	3	1
+FLT/mg_unit_anyfield.ml	Section 6: representations of eigenforms	834	0	14	0
+FLT/modcurve_ssjhasse.ml	Modular curves	446	7	6	0
+FLT/modcurve_ssjbridge.ml	Modular curves	590	4	0	0
+FLT/modcurve_hassejfam.ml	Modular curves	635	3	0	0
+FLT/modcurve_jfamss.ml	Modular curves	457	4	0	0
+FLT/modcurve_legendrej.ml	Modular curves	257	14	0	0
+FLT/modcurve_ssjlegendre.ml	Modular curves	374	14	1	0
+FLT/modcurve_jfamroot.ml	Modular curves	1234	2	0	0
+FLT/modcurve_ssjsmall.ml	Modular curves	494	8	1	0
+FLT/modcurve_ssjcount.ml	Modular curves	126	16	5	0
+FLT/modcurve_jfamfactor.ml	Modular curves	1036	2	0	0
+FLT/modcurve_deltajq.ml	Modular curves	698	2	0	0
+FLT/mg_ss_hasse.ml	Section 6: representations of eigenforms	928	0	9	0
+FLT/mg_modular_unit_residue.ml	Section 6: representations of eigenforms	1456	4	21	2
+FLT/frickeunitseriesnz.ml	Modular forms, Hecke algebras	951	2	3	1
+FLT/atkinlehnerunitseries.ml	Modular curves	463	2	4	1
+FLT/mg_x0model_atkinlehner.ml	Section 6: representations of eigenforms	803	1	14	1
+FLT/jqnprimenotmemfull.ml	Modular curves	344	4	1	0
+FLT/modcurve_fulladjoinprimes.ml	Modular curves	840	2	0	0
+FLT/modcurve_fulldivprime.ml	Modular curves	391	2	1	0
+FLT/modcurve_fullsq.ml	Modular curves	452	2	2	0
+FLT/modcurve_jqsqdeg.ml	Modular curves	933	4	0	0
+FLT/modcurve_bcfullfin_state.ml	Files that set the state of the parser	249	0	0	0
+FLT/modcurve_lambdafullfour_state.ml	Files that set the state of the parser	241	0	0	0
+FLT/modcurve_atkinlehnerexists.ml	Modular curves	1176	6	5	0
+FLT/mg_modular_unit_tuple.ml	Section 6: representations of eigenforms	462	0	6	0
+FLT/modcurve_chartfst.ml	Modular curves	459	0	0	0
+FLT/modcurve_multcovcoeff_state.ml	Files that set the state of the parser	454	0	0	0
+FLT/modcurve_multcovcharts_state.ml	Files that set the state of the parser	229	0	0	0
+FLT/modcurve_residuejfun.ml	Modular curves	307	4	2	0
+FLT/mg_x0model_sides.ml	Section 6: representations of eigenforms	654	2	13	1
+FLT/modcurve_affineorjneg.ml	Modular curves	344	1	2	1
+FLT/mg_x0model_frame.ml	Section 6: representations of eigenforms	450	4	8	3
+FLT/mg_x0model_cuspunit.ml	Section 6: representations of eigenforms	1043	0	12	0
+FLT/mg_x0model_compensate.ml	Section 6: representations of eigenforms	1118	0	18	0
+FLT/curvegluing.ml	Curves as function fields	49	1	1	0
+FLT/mg_x0moduli_base.ml	Section 6: representations of eigenforms	1829	0	30	0
+FLT/mg_x0moduli_red.ml	Section 6: representations of eigenforms	2071	0	12	0
+FLT/ecvredorder.ml	Elliptic curves, the Tate curve	103	22	0	0
+FLT/mg_x0moduli_velured.ml	Section 6: representations of eigenforms	529	0	2	0
+FLT/mg_x0moduli_resfield.ml	Section 6: representations of eigenforms	304	0	3	0
+FLT/mg_x0moduli_tower.ml	Section 6: representations of eigenforms	2257	0	17	0
+FLT/mg_x0moduli_point_trans.ml	Section 6: representations of eigenforms	1149	0	7	0
+FLT/mg_x0moduli_point_aut.ml	Section 6: representations of eigenforms	1033	0	6	0
+FLT/ecnotorsionpsi.ml	Elliptic curves, the Tate curve	491	0	0	0
+FLT/ecfrobsqrigid.ml	Elliptic curves, the Tate curve	1082	0	5	0
+FLT/mg_x0ss_frobsq.ml	Section 6: representations of eigenforms	953	0	9	0
+FLT/nodecrossing.ml	Modular curves	585	5	2	0
+FLT/mg_x0model_noderesidues.ml	Section 6: representations of eigenforms	1584	0	8	0
+FLT/mg_x0ss_cards.ml	Section 6: representations of eigenforms	168	4	2	2
+FLT/mg_x0node_attach.ml	Section 6: representations of eigenforms	217	5	1	1
+FLT/mg_x0node_gauss_base.ml	Section 6: representations of eigenforms	773	0	7	0
+FLT/mg_x0model_onesided.ml	Section 6: representations of eigenforms	903	3	4	2
+FLT/mg_x0node_fst_base.ml	Section 6: representations of eigenforms	819	0	3	0
+FLT/mg_x0node_fst.ml	Section 6: representations of eigenforms	296	4	4	2
+FLT/mg_x0node_charts.ml	Section 6: representations of eigenforms	614	3	4	2
+FLT/mg_x0model_doms.ml	Section 6: representations of eigenforms	95	0	0	0
+FLT/mg_x0model_fullcharts.ml	Section 6: representations of eigenforms	890	0	8	0
+FLT/modcurve_frobaffine.ml	Modular curves	280	1	1	1
+FLT/mg_x0model_cuspsides.ml	Section 6: representations of eigenforms	1194	2	4	0
+FLT/mg_x0model_explicit.ml	Section 6: representations of eigenforms	955	0	8	0
+FLT/mg_x0node_width_legs.ml	Section 6: representations of eigenforms	255	0	2	0
+FLT/curvenodeengine.ml	Curves as function fields	1628	8	14	3
+FLT/curvenodeannulus.ml	Curves as function fields	2271	2	11	1
+FLT/mg_node_annulus.ml	Section 6: representations of eigenforms	1986	0	28	0
+FLT/nodecoeffuniformizer.ml	Modular curves	213	3	1	1
+FLT/mg_x0node_glue_unif.ml	Section 6: representations of eigenforms	128	0	1	0
+FLT/xhchartalg.ml	Modular curves	234	1	1	0
+FLT/valuationtr15_state.ml	Files that set the state of the parser	38	0	0	0
+FLT/valuationtr24.ml	Commutative algebra, general lemmas	241	6	5	2
+FLT/valuationtr28.ml	Commutative algebra, general lemmas	154	8	4	3
+FLT/mg_x0model_order_base.ml	Section 6: representations of eigenforms	1529	0	19	0
+FLT/subalgebranormresidue.ml	Commutative algebra, general lemmas	552	2	4	0
+FLT/mg_subalgebra_twobranch.ml	Section 6: representations of eigenforms	895	0	6	0
+FLT/mg_x0model_order.ml	Section 6: representations of eigenforms	967	0	5	0
+FLT/mg_x0model_normred.ml	Section 6: representations of eigenforms	987	2	7	1
+FLT/mg_x0model_gaussorder.ml	Section 6: representations of eigenforms	2246	0	22	0
+FLT/mg_x0model_absorb_base.ml	Section 6: representations of eigenforms	238	0	6	0
+FLT/laurentprimitive.ml	Commutative algebra, general lemmas	1489	0	8	0
+FLT/modcurve_prolongself.ml	Modular curves	531	2	4	1
+FLT/placespecpointiff.ml	Modular curves	232	0	1	0
+FLT/prolongalside.ml	Curves as function fields	315	2	1	0
+FLT/modcurve_prolongmul.ml	Modular curves	2659	1	2	0
+FLT/mg_x0bar_prolongation_exists.ml	Section 6: representations of eigenforms	104	2	1	1
+FLT/mg_x0model_localized.ml	Section 6: representations of eigenforms	837	2	8	1
+FLT/modcurve_coeffprim_state.ml	Files that set the state of the parser	234	0	0	0
+FLT/fibremodelpifin_state.ml	Files that set the state of the parser	875	0	0	0
+FLT/modcurve_gausslaurent.ml	Modular curves	1001	1	0	0
+FLT/modcurve_gaussx1.ml	Modular curves	715	2	4	0
+FLT/modcurve_laurentintcl.ml	Modular curves	612	3	0	0
+FLT/modcurve_gaussvaluation.ml	Modular curves	440	8	0	0
+FLT/modcurve_affinebaseinfcoeffs_state.ml	Files that set the state of the parser	240	0	0	0
+FLT/fibremodelpiinf_state.ml	Files that set the state of the parser	204	0	0	0
+FLT/modcurve_gaussprolong_state.ml	Files that set the state of the parser	261	0	0	0
+FLT/modcurve_spplacejpole_state.ml	Files that set the state of the parser	214	0	0	0
+FLT/spplacejinv_state.ml	Files that set the state of the parser	184	0	0	0
+FLT/modcurve_spplaceord_state.ml	Files that set the state of the parser	238	0	0	0
+FLT/mg_x0model_sumlaw.ml	Section 6: representations of eigenforms	549	0	11	0
+FLT/mg_x0model_cusplaw.ml	Section 6: representations of eigenforms	1482	0	16	0
+FLT/mg_x0model_cusplaw2.ml	Section 6: representations of eigenforms	1050	0	12	0
+FLT/mg_x0model_strict_base.ml	Section 6: representations of eigenforms	816	0	8	0
+FLT/mg_x0model_strict.ml	Section 6: representations of eigenforms	1312	0	8	0
+FLT/mg_x0model_nodevalue_base.ml	Section 6: representations of eigenforms	466	0	3	0
+FLT/mg_x0model_nodevalue.ml	Section 6: representations of eigenforms	66	2	1	1
+FLT/fibreproductcharts_state.ml	Files that set the state of the parser	63	0	0	0
+FLT/modcurve_basechangespan.ml	Modular curves	374	2	0	0
+FLT/modcurve_basechangesum.ml	Modular curves	323	2	0	0
+Library/iter_lemmas.ml	Library directories other than `Elliptic/`	24	0	2	0
+FLT/mg_x0_integral_lift_jcharts.ml	Section 6: representations of eigenforms	1154	0	1	0
+FLT/mg_x0model_coords.ml	Section 6: representations of eigenforms	1165	0	13	0
+FLT/modcurve_spplaced7inf_state.ml	Files that set the state of the parser	216	0	0	0
+FLT/mg_x0model_fullchartlaws.ml	Section 6: representations of eigenforms	354	0	2	0
+FLT/mg_x0model_unit.ml	Section 6: representations of eigenforms	853	0	12	0
+FLT/modcurve_valltonefin_state.ml	Files that set the state of the parser	253	0	0	0
+FLT/modcurve_frobsqcoeff_state.ml	Files that set the state of the parser	246	0	0	0
+FLT/mg_x0model_galois_state.ml	Files that set the state of the parser	117	0	0	0
+FLT/mg_x0node_frobsq.ml	Section 6: representations of eigenforms	223	2	1	1
+FLT/mg_x0node_annulus.ml	Section 6: representations of eigenforms	786	0	11	0
+FLT/mg_x0node_glue_tube.ml	Section 6: representations of eigenforms	180	0	2	0
+FLT/mg_x0node_glue_base.ml	Section 6: representations of eigenforms	237	0	2	0
+FLT/mg_node_glue.ml	Section 6: representations of eigenforms	1122	0	12	0
+FLT/mg_x0node_glue_kernel.ml	Section 6: representations of eigenforms	299	0	2	0
+FLT/mg_x0node_glue_crossing.ml	Section 6: representations of eigenforms	221	0	2	0
+FLT/mg_x0node_glue_unit.ml	Section 6: representations of eigenforms	337	0	4	0
+FLT/mg_x0model_nodejoin.ml	Section 6: representations of eigenforms	327	0	1	0
+FLT/mg_x0model_affine.ml	Section 6: representations of eigenforms	799	0	8	0
+FLT/heckealphaminpoly.ml	Modular forms, Hecke algebras	675	2	2	0
+FLT/modcurve_phidegree.ml	Modular curves	261	3	1	1
+FLT/normminpoly.ml	Commutative algebra, general lemmas	283	2	3	0
+FLT/mg_x0model_cuspfibre.ml	Section 6: representations of eigenforms	1593	2	21	1
+FLT/mg_x0model_cusps.ml	Section 6: representations of eigenforms	1025	3	12	2
+FLT/mg_x0model_cusps_al.ml	Section 6: representations of eigenforms	87	2	2	0
+FLT/mfbarcoeff.ml	Modular forms, Hecke algebras	506	3	2	0
+FLT/twochartinrplace_state.ml	Files that set the state of the parser	103	0	0	0
+FLT/igusalocalpoint_state.ml	Files that set the state of the parser	180	0	0	0
+FLT/igusagaloiscompat_state.ml	Files that set the state of the parser	217	0	0	0
+FLT/drlevelgeomautplace.ml	Modular curves	248	3	1	0
+FLT/mg_x0model_fibrepoly.ml	Section 6: representations of eigenforms	1090	0	8	0
+FLT/mg_x0model_d2base.ml	Section 6: representations of eigenforms	680	0	5	0
+FLT/mg_x0model_fibreid.ml	Section 6: representations of eigenforms	1133	0	8	0
+FLT/mg_x0model_d2.ml	Section 6: representations of eigenforms	486	0	3	0
+FLT/mg_x0model_d1.ml	Section 6: representations of eigenforms	76	0	1	0
+FLT/mg_x0model_atkinlehner_legs.ml	Section 6: representations of eigenforms	131	4	3	2
+FLT/modcurve_placespecreduce.ml	Modular curves	259	2	1	1
+FLT/mg_x0model_assembly.ml	Section 6: representations of eigenforms	1650	2	15	1
+FLT/mg_x0model_fixedord.ml	Section 6: representations of eigenforms	781	0	7	0
+FLT/mg_x0model_cusplaw3_base.ml	Section 6: representations of eigenforms	252	0	2	0
+FLT/mg_x0model_cusplaw3_sum.ml	Section 6: representations of eigenforms	159	0	1	0
+FLT/mg_x0model_cusplaw3_lib.ml	Section 6: representations of eigenforms	153	0	2	0
+FLT/mg_x0model_cusplaw3_zero.ml	Section 6: representations of eigenforms	1031	0	5	0
+FLT/mg_x0model_cusplaw3.ml	Section 6: representations of eigenforms	588	2	3	1
+FLT/mg_x0model_laws.ml	Section 6: representations of eigenforms	223	0	2	0
+FLT/mg_x0inst_charts.ml	Section 6: representations of eigenforms	988	0	14	0
+FLT/mg_x0n_laws.ml	Section 6: representations of eigenforms	1879	0	19	0
+FLT/mg_x0model_end.ml	Section 6: representations of eigenforms	269	4	4	2
+FLT/mg_x0model_heightone_gauss.ml	Section 6: representations of eigenforms	424	0	6	0
+FLT/curveannulusabv.ml	Curves as function fields	141	3	1	0
+FLT/modcurve_jqzeros.ml	Modular curves	265	2	1	0
+FLT/ssplacesfinite.ml	Modular curves	320	2	1	0
+FLT/mg_x0model_cover_base.ml	Section 6: representations of eigenforms	417	0	3	0
+FLT/nodeinertiaroots.ml	Modular curves	237	3	1	0
+FLT/hopfgaloiscount.ml	Hopf algebras, the flat condition	70	0	1	0
+FLT/modcurve_inertiadisplacement.ml	Modular curves	179	2	1	0
+Algebra/principal_unit_powers.ml	Library directories other than `Elliptic/`	1005	0	9	0
+FLT/hopf_point_lifting.ml	Hopf algebras, the flat condition	3248	0	27	0
+FLT/dvrsubringinertia.ml	Commutative algebra, general lemmas	215	1	1	0
+FLT/mg_x0node_width_coeff.ml	Section 6: representations of eigenforms	453	0	7	0
+FLT/mg_node_unit_crossing.ml	Section 6: representations of eigenforms	848	0	14	0
+FLT/mg_x0node_coords_bot.ml	Section 6: representations of eigenforms	626	2	6	1
+FLT/nodecoeffbot.ml	Modular curves	266	4	1	0
+FLT/mg_x0node_snd_divisible.ml	Section 6: representations of eigenforms	366	0	3	0
+FLT/drmodelclosedpt.ml	Modular curves	200	3	1	0
+FLT/galoisdescentbasis.ml	Commutative algebra, general lemmas	395	2	3	0
+FLT/laurentgaloisdescent.ml	Commutative algebra, general lemmas	493	2	2	0
+FLT/mf_ssdiamond.ml	Modular forms, Hecke algebras	74	1	2	0
+FLT/modcurve_zmoddescent.ml	Modular curves	331	2	4	1
+FLT/laurentratfamily.ml	Commutative algebra, general lemmas	1087	0	5	0
+FLT/laurentratechelon.ml	Commutative algebra, general lemmas	979	0	6	0
+FLT/fieldpolybasis.ml	Commutative algebra, general lemmas	79	0	1	0
+FLT/nodelocalized_card.ml	Modular curves	1154	1	3	0
+FLT/modcurve_charpredmonic.ml	Modular curves	443	1	3	1
+FLT/mg_x0node_descent.ml	Section 6: representations of eigenforms	726	2	5	1
+FLT/modcurve_affineplaceint.ml	Modular curves	358	3	1	0
+FLT/placespecintmem.ml	Modular curves	386	3	1	1
+FLT/modcurve_sssubpow.ml	Modular curves	360	2	2	1
+FLT/mg_x0node_sepfn.ml	Section 6: representations of eigenforms	507	5	6	3
+FLT/mg_x0node_coords.ml	Section 6: representations of eigenforms	110	3	1	0
+FLT/mg_x0model_valuerange_base.ml	Section 6: representations of eigenforms	92	0	1	0
+FLT/mg_x0node_exact_lift.ml	Section 6: representations of eigenforms	1482	0	13	0
+FLT/mg_x0node_unit_crossing.ml	Section 6: representations of eigenforms	820	0	4	0
+FLT/mg_x0node_annulus_end.ml	Section 6: representations of eigenforms	180	2	1	0
+FLT/mg_x0node_crossing_cover.ml	Section 6: representations of eigenforms	242	0	1	0
+FLT/mg_ss_width.ml	Section 6: representations of eigenforms	746	0	6	0
+FLT/mg_genus_ssplaces.ml	Section 6: representations of eigenforms	281	2	6	1
+FLT/mg_genus_sscount.ml	Section 6: representations of eigenforms	351	4	8	2
+FLT/mg_genus_equation.ml	Section 6: representations of eigenforms	100	2	0	0
+FLT/mg_x0model_cover.ml	Section 6: representations of eigenforms	259	0	0	0
+FLT/mg_x0inst_base.ml	Section 6: representations of eigenforms	325	0	5	0
+FLT/mg_x0inst_params.ml	Section 6: representations of eigenforms	494	0	2	0
+FLT/mg_cover_one_push.ml	Section 6: representations of eigenforms	671	0	6	0
+FLT/mg_cover_one_corr.ml	Section 6: representations of eigenforms	357	0	4	0
+FLT/mg_cover_group.ml	Section 6: representations of eigenforms	1295	0	18	0
+FLT/mg_cover_ker.ml	Section 6: representations of eigenforms	2908	0	30	0
+FLT/mg_cover_unit.ml	Section 6: representations of eigenforms	1200	0	5	0
+FLT/mg_cover_keraut.ml	Section 6: representations of eigenforms	147	0	2	0
+FLT/mg_cover_inertia.ml	Section 6: representations of eigenforms	1751	0	21	0
+FLT/modcurve_gluegalois.ml	Modular curves	658	11	8	2
+FLT/placespecfrobpow.ml	Modular curves	110	0	1	0
+FLT/modcurve_mwflplace.ml	Modular curves	268	2	1	1
+FLT/mg_x0inst_galois.ml	Section 6: representations of eigenforms	1314	0	17	0
+FLT/mg_x0inst_auto_base.ml	Section 6: representations of eigenforms	571	0	5	0
+FLT/mg_x0inst_torsion.ml	Section 6: representations of eigenforms	351	0	4	0
+FLT/jzerogaloisrep.ml	Modular curves	1736	1	10	1
+FLT/mg_x0inst_descent.ml	Section 6: representations of eigenforms	178	2	2	1
+FLT/mg_x0inst_tf.ml	Section 6: representations of eigenforms	208	0	3	0
+FLT/mg_cover_k0.ml	Section 6: representations of eigenforms	3108	0	48	0
+FLT/x0mqcompgroup.ml	Section 7: irreducibility	229	1	4	0
+FLT/crossingcoord.ml	Modular curves	94	2	1	0
+FLT/mg_cover_comp.ml	Section 6: representations of eigenforms	2267	0	37	0
+FLT/mg_cover_lift.ml	Section 6: representations of eigenforms	2351	0	32	0
+FLT/mg_cover_corr_units.ml	Section 6: representations of eigenforms	1077	0	7	0
+FLT/mg_cover_corr_transport.ml	Section 6: representations of eigenforms	110	0	2	0
+FLT/mg_cover_corr_pull.ml	Section 6: representations of eigenforms	2060	0	20	0
+FLT/mg_cover_auto_toric.ml	Section 6: representations of eigenforms	183	0	2	0
+FLT/jzerofixfield.ml	Modular curves	627	1	1	1
+FLT/mg_x0model_cover_one.ml	Section 6: representations of eigenforms	721	0	5	0
+FLT/curvefiniteform.ml	Curves as function fields	969	0	4	0
+FLT/curvefiniteformdiv.ml	Curves as function fields	257	0	2	0
+FLT/mg_pic0_count.ml	Section 6: representations of eigenforms	1756	2	18	0
+FLT/mg_cover_one_count.ml	Section 6: representations of eigenforms	837	0	10	0
+FLT/mg_x0model_gauss_chart.ml	Section 6: representations of eigenforms	557	0	3	0
+FLT/mg_x0model_onesp.ml	Section 6: representations of eigenforms	109	0	1	0
+FLT/mg_x0inst_setting.ml	Section 6: representations of eigenforms	842	0	3	0
+FLT/mg_x0inst_fixed.ml	Section 6: representations of eigenforms	102	0	1	0
+FLT/mg_x0inst_parts.ml	Section 6: representations of eigenforms	508	0	10	0
+FLT/mg_x0inst_decomp.ml	Section 6: representations of eigenforms	395	0	3	0
+FLT/mg_x0inst_abq.ml	Section 6: representations of eigenforms	452	0	6	0
+FLT/mg_x0inst_tfjoin.ml	Section 6: representations of eigenforms	164	0	1	0
+FLT/mg_cover_corr_charts.ml	Section 6: representations of eigenforms	1805	0	20	0
+FLT/mg_cover_corr_nodes.ml	Section 6: representations of eigenforms	249	0	2	0
+FLT/modcurve_jqnfullpsi.ml	Modular curves	888	1	4	1
+FLT/modcurve_relfinpsi.ml	Modular curves	422	3	1	1
+FLT/mg_x0full_degree_level.ml	Section 6: representations of eigenforms	83	2	1	1
+FLT/mg_x0tower_residue.ml	Section 6: representations of eigenforms	371	0	6	0
+FLT/mg_cover_corr_one.ml	Section 6: representations of eigenforms	185	0	1	0
+FLT/mg_cover_corr_one_char0.ml	Section 6: representations of eigenforms	121	0	1	0
+FLT/mg_x0tower_one.ml	Section 6: representations of eigenforms	265	0	1	0
+FLT/mg_x0tower_charts.ml	Section 6: representations of eigenforms	1244	2	20	0
+FLT/mg_x0tower_ssplaces.ml	Section 6: representations of eigenforms	161	0	2	0
+FLT/mg_x0tower_incl.ml	Section 6: representations of eigenforms	538	0	2	0
+FLT/mg_x0tower_sssubst.ml	Section 6: representations of eigenforms	242	0	1	0
+FLT/mg_x0tower_morphisms.ml	Section 6: representations of eigenforms	430	0	2	0
+FLT/mg_x0inst_hecke.ml	Section 6: representations of eigenforms	561	0	7	0
+FLT/mg_x0inst_tfq.ml	Section 6: representations of eigenforms	211	0	3	0
+FLT/mg_cover_swap_morphism.ml	Section 6: representations of eigenforms	252	0	1	0
+FLT/mg_cover_swap_toric.ml	Section 6: representations of eigenforms	498	0	4	0
+FLT/mg_cover_one_pull.ml	Section 6: representations of eigenforms	1940	0	16	0
+FLT/mg_x0model_swap.ml	Section 6: representations of eigenforms	1575	2	19	1
+FLT/curvebifibresplit.ml	Curves as function fields	972	5	8	2
+FLT/modcurve_heckeroof.ml	Modular curves	384	2	1	1
+FLT/mg_jzero_atkin_lehner.ml	Section 6: representations of eigenforms	793	4	6	0
+FLT/mg_x0model_degen.ml	Section 6: representations of eigenforms	990	0	8	0
+FLT/mg_x0inst_atq.ml	Section 6: representations of eigenforms	907	0	13	0
+FLT/mg_line_cong.ml	Section 6: representations of eigenforms	838	0	12	0
+FLT/mg_ip_g3line_base.ml	Section 6: representations of eigenforms	381	0	6	0
+FLT/mg_line_exact.ml	Section 6: representations of eigenforms	409	0	2	0
+FLT/mg_g5_lattice.ml	Section 6: representations of eigenforms	815	0	10	0
+FLT/mg_g5_toric.ml	Section 6: representations of eigenforms	924	0	3	0
+FLT/mg_g5_ordq.ml	Section 6: representations of eigenforms	305	0	1	0
+Elliptic/ecfreyp.ml	Sections 1 to 3: reduction, Frey curve, switch	1180	3	21	0
+FLT/ml_frame_resrep.ml	Section 5: modularity lifting	1906	0	26	0
+FLT/mg_es0_of_g1.ml	Section 6: representations of eigenforms	677	2	9	0
+FLT/ml_p_refine_sign.ml	Section 5: modularity lifting	2104	0	21	0
+FLT/ml_aut_modular_defs.ml	Section 5: modularity lifting	34	0	0	0
+FLT/ml_aut_dict.ml	Section 5: modularity lifting	3020	0	51	0
+FLT/ml_a0_hecke.ml	Section 5: modularity lifting	1021	2	24	0
+Library/central_extensions.ml	Library directories other than `Elliptic/`	2298	0	45	0
+Library/sl2_prime_power_extensions.ml	Library directories other than `Elliptic/`	3977	0	78	0
+Library/linear_groups_mod_3.ml	Library directories other than `Elliptic/`	849	0	19	0
+FLT/ml_a0_step.ml	Section 5: modularity lifting	2069	0	33	0
+Library/congruence_subgroups.ml	Library directories other than `Elliptic/`	1272	0	56	0
+Library/sl2_amalgam.ml	Library directories other than `Elliptic/`	2336	0	46	0
+Library/sl2_centrality.ml	Library directories other than `Elliptic/`	2699	0	42	0
+Library/sl2_congruence_property.ml	Library directories other than `Elliptic/`	1461	0	28	0
+FLT/ml_a0_ihara.ml	Section 5: modularity lifting	245	0	3	0
+FLT/ml_aut_rungsq.ml	Section 5: modularity lifting	4624	2	46	0
+FLT/tracealgebra.ml	Commutative algebra, general lemmas	1129	1	8	0
+FLT/datumodd.ml	Galois representations, Galois cohomology	235	3	2	0
+FLT/datumcond.ml	Galois representations, Galois cohomology	625	2	4	0
+FLT/ml_aut_t1.ml	Section 5: modularity lifting	3431	0	51	0
+FLT/datumstrict.ml	Galois representations, Galois cohomology	621	1	6	0
+FLT/datumfrob.ml	Galois representations, Galois cohomology	213	3	2	0
+FLT/datumstrictcond.ml	Galois representations, Galois cohomology	711	2	3	0
+FLT/ml_aut_t1b.ml	Section 5: modularity lifting	681	0	6	0
+FLT/ml_aut_t1c.ml	Section 5: modularity lifting	2929	0	26	0
+FLT/ml_p_dvrpoints.ml	Section 5: modularity lifting	1641	0	20	0
+FLT/ml_aut_classcoeff.ml	Section 5: modularity lifting	1187	0	11	0
+FLT/ml_rt_chain_base.ml	Section 5: modularity lifting	1304	0	13	0
+FLT/ml_rt_chain_texts.ml	Section 5: modularity lifting	2917	0	0	0
+FLT/mg_e_jzero4.ml	Section 6: representations of eigenforms	907	3	6	1
+FLT/mf_aldich.ml	Modular forms, Hecke algebras	872	3	0	0
+FLT/cohperiodmap.ml	Modular forms, Hecke algebras	175	6	0	0
+FLT/ml_aut_chiperiod.ml	Section 5: modularity lifting	2079	0	43	0
+FLT/twheckeeigen.ml	Section 5: modularity lifting	205	0	1	0
+FLT/cohtransfersumaut.ml	Modular forms, Hecke algebras	181	0	1	0
+FLT/ml_aut_chitwist.ml	Section 5: modularity lifting	3608	0	120	0
+FLT/ml_aut_chi.ml	Section 5: modularity lifting	5211	0	75	0
+FLT/cohjdegtrans.ml	Modular forms, Hecke algebras	366	0	0	0
+FLT/cohtransferheckeexact.ml	Modular forms, Hecke algebras	831	0	1	0
+FLT/cohtransferlocal.ml	Modular forms, Hecke algebras	1077	0	8	0
+FLT/iatwcoinvdirect.ml	Section 5: modularity lifting	498	0	7	0
+FLT/iatwqold.ml	Section 5: modularity lifting	281	0	0	0
+FLT/ml_q_defs.ml	Section 5: modularity lifting	166	0	0	0
+FLT/ml_q_iacore.ml	Section 5: modularity lifting	10779	0	145	0
+FLT/ml_aut_repchi_ring.ml	Section 5: modularity lifting	2509	0	26	0
+FLT/ml_aut_repchi_rel.ml	Section 5: modularity lifting	3308	0	58	0
+FLT/mg_es4_unipotent.ml	Section 6: representations of eigenforms	933	5	14	2
+FLT/mg_cover_parts.ml	Section 6: representations of eigenforms	288	0	6	0
+FLT/mg_ip_defs.ml	Section 6: representations of eigenforms	621	0	8	0
+FLT/modcurve_jqnmonic.ml	Modular curves	320	2	1	0
+FLT/modcurve_jnumsix.ml	Modular curves	444	4	12	1
+FLT/modcurve_phi23.ml	Modular curves	52	5	0	0
+FLT/modcurve_phitwoeq.ml	Modular curves	1558	2	27	0
+FLT/modcurve_phitwoeval.ml	Modular curves	283	2	1	0
+FLT/mg_x0two_genus.ml	Section 6: representations of eigenforms	949	0	12	0
+FLT/mg_ip_coord2.ml	Section 6: representations of eigenforms	2332	0	29	0
+FLT/mg_ip_inputs.ml	Section 6: representations of eigenforms	182	2	4	0
+FLT/mg_ip_exists.ml	Section 6: representations of eigenforms	184	0	1	0
+FLT/mg_cover_swap.ml	Section 6: representations of eigenforms	802	0	6	0
+FLT/mg_cover_parts_maps.ml	Section 6: representations of eigenforms	322	0	3	0
+FLT/mg_cover_same_charts.ml	Section 6: representations of eigenforms	411	0	6	0
+FLT/mg_ip_indep.ml	Section 6: representations of eigenforms	444	0	3	0
+FLT/mg_ip_fin.ml	Section 6: representations of eigenforms	177	0	4	0
+FLT/mg_ip_cover.ml	Section 6: representations of eigenforms	162	0	4	0
+FLT/mg_cover_corr_annulus.ml	Section 6: representations of eigenforms	1593	0	14	0
+FLT/mg_cover_corr_tau.ml	Section 6: representations of eigenforms	425	0	4	0
+FLT/mg_cover_corr_comp.ml	Section 6: representations of eigenforms	719	0	5	0
+FLT/mg_cover_corr_offdiag.ml	Section 6: representations of eigenforms	616	0	4	0
+FLT/mg_x0tower_nodecount.ml	Section 6: representations of eigenforms	72	0	1	0
+FLT/mg_x0tower_noderam.ml	Section 6: representations of eigenforms	408	0	1	0
+FLT/mg_ec_aut_stabsub.ml	Section 6: representations of eigenforms	125	0	2	0
+FLT/mg_x0moduli_stab.ml	Section 6: representations of eigenforms	91	0	1	0
+FLT/mg_x0moduli_pair.ml	Section 6: representations of eigenforms	127	0	1	0
+Elliptic/ecautend.ml	Elliptic curves, the Tate curve	4588	0	71	0
+FLT/mg_ec_aut_cyclic_quotient.ml	Elliptic curves, the Tate curve	858	0	8	0
+FLT/mg_x0tower_nodewidth.ml	Section 6: representations of eigenforms	274	0	4	0
+FLT/mg_x0inst_comphecke.ml	Section 6: representations of eigenforms	318	0	2	0
+FLT/mg_ip_pull.ml	Section 6: representations of eigenforms	491	0	4	0
+FLT/mg_ip_s5_eis.ml	Section 6: representations of eigenforms	431	0	3	0
+FLT/mg_ip_join.ml	Section 6: representations of eigenforms	246	0	5	0
+FLT/mg_ip_hecke.ml	Section 6: representations of eigenforms	493	0	7	0
+FLT/mg_ip_dual_base.ml	Section 6: representations of eigenforms	210	0	4	0
+FLT/mg_weil_orth.ml	Section 6: representations of eigenforms	904	0	13	0
+FLT/mg_ip_dual.ml	Section 6: representations of eigenforms	378	0	8	0
+FLT/mg_weil_push.ml	Section 6: representations of eigenforms	403	0	7	0
+FLT/mg_ip_push_along.ml	Section 6: representations of eigenforms	255	0	7	0
+FLT/mg_ip_dual_push.ml	Section 6: representations of eigenforms	129	0	1	0
+FLT/mg_cover_swap_auto.ml	Section 6: representations of eigenforms	282	0	2	0
+FLT/mg_ip_dual_swap.ml	Section 6: representations of eigenforms	158	0	2	0
+FLT/mg_ip_dual_up.ml	Section 6: representations of eigenforms	479	0	10	0
+FLT/mg_cover_fibre_local.ml	Section 6: representations of eigenforms	3340	0	25	0
+FLT/mg_cover_wild.ml	Section 6: representations of eigenforms	5871	0	45	0
+FLT/mg_norm_reduce.ml	Section 6: representations of eigenforms	1380	0	15	0
+FLT/mg_cover_norm_kummer.ml	Section 6: representations of eigenforms	1509	0	9	0
+FLT/mg_ip_norms.ml	Section 6: representations of eigenforms	279	0	1	0
+FLT/mg_jzero_bound.ml	Section 6: representations of eigenforms	172	2	1	0
+FLT/mg_ip_push.ml	Section 6: representations of eigenforms	543	0	7	0
+FLT/mg_ip_frobfix.ml	Section 6: representations of eigenforms	447	0	5	0
+FLT/mg_ip_count_groups.ml	Section 6: representations of eigenforms	691	0	7	0
+FLT/modcurve_degenpush.ml	Modular curves	657	7	2	2
+FLT/jzerohecke_opcomm.ml	Modular curves	235	2	1	0
+FLT/mg_ip_degen.ml	Section 6: representations of eigenforms	665	1	5	0
+FLT/mg_ip_delta.ml	Section 6: representations of eigenforms	181	0	2	0
+FLT/mg_ip_p8_join.ml	Section 6: representations of eigenforms	147	0	1	0
+FLT/mg_cover_trop.ml	Section 6: representations of eigenforms	1986	0	22	0
+FLT/mg_cover_count.ml	Section 6: representations of eigenforms	644	0	10	0
+FLT/charactermodule.ml	Class field theory, local fields	852	5	18	0
+FLT/reducedtorsionbound2.ml	Commutative algebra, general lemmas	178	0	2	0
+FLT/mg_weil_card.ml	Section 6: representations of eigenforms	315	0	3	0
+FLT/mg_ip_count.ml	Section 6: representations of eigenforms	1149	0	9	0
+FLT/mg_ip_g3line.ml	Section 6: representations of eigenforms	1263	0	3	0
+FLT/ml_p_ectate.ml	Section 5: modularity lifting	1616	0	17	0
+FLT/ml_p_split.ml	Section 5: modularity lifting	1261	0	8	0
+FLT/ml_p_ecfrob.ml	Section 5: modularity lifting	2505	0	40	0
+FLT/valuationtr18.ml	Commutative algebra, general lemmas	80	4	1	1
+FLT/ml_p_flatweights.ml	Section 5: modularity lifting	2674	0	31	0
+FLT/ml_p_level3.ml	Section 5: modularity lifting	2287	0	48	0
+FLT/mg_pa_flat.ml	Section 6: representations of eigenforms	1372	4	13	2
+FLT/ml_rt_chain_data.ml	Section 5: modularity lifting	2739	0	25	0
+FLT/ml_aut_rungsq_tside.ml	Section 5: modularity lifting	1283	0	19	0
+FLT/ml_aut_rungrank.ml	Section 5: modularity lifting	674	0	5	0
+FLT/ml_aut_rungrank_q.ml	Section 5: modularity lifting	2028	0	16	0
+FLT/ml_aut_cornerr.ml	Section 5: modularity lifting	82	0	1	0
+FLT/ml_aut_cornerr_ringlemmas.ml	Section 5: modularity lifting	498	0	2	0
+FLT/ml_p_castspan.ml	Section 5: modularity lifting	1484	0	23	0
+FLT/ml_p_topnil.ml	Section 5: modularity lifting	742	0	12	0
+FLT/ml_aut_cornerhecke.ml	Section 5: modularity lifting	3079	0	32	0
+FLT/ml_aut_dmult.ml	Section 5: modularity lifting	2142	0	19	0
+FLT/ml_p_pointrank.ml	Section 5: modularity lifting	4686	0	43	0
+FLT/ml_aut_cornermult.ml	Section 5: modularity lifting	2746	0	15	0
+FLT/ml_aut_rungsq_tside_step.ml	Section 5: modularity lifting	251	0	0	0
+FLT/ml_aut_cornersign.ml	Section 5: modularity lifting	825	0	4	0
+FLT/ml_rt_chain_rungs.ml	Section 5: modularity lifting	1054	0	10	0
+FLT/ml_rt_chain_flat.ml	Section 5: modularity lifting	127	0	0	0
+FLT/ml_aut_repchi_class.ml	Section 5: modularity lifting	1559	0	17	0
+FLT/ml_aut_repchi_form.ml	Section 5: modularity lifting	3587	0	34	0
+FLT/ml_aut_reducedtq.ml	Section 5: modularity lifting	2061	0	34	0
+FLT/ml_aut_eigenspan.ml	Section 5: modularity lifting	3046	0	42	0
+FLT/ml_q_psiquot.ml	Section 5: modularity lifting	1990	0	17	0
+FLT/ml_aut_eigenspan_transport.ml	Section 5: modularity lifting	3002	0	29	0
+FLT/ml_aut_repchi_untwist.ml	Section 5: modularity lifting	2451	0	39	0
+Library/mat2_algebra.ml	Library directories other than `Elliptic/`	1484	0	27	0
+FLT/mg_fixed_vector_rel.ml	Section 6: representations of eigenforms	143	0	2	0
+FLT/mg_point_ring.ml	Section 6: representations of eigenforms	311	0	1	0
+FLT/mg_det_inertia.ml	Section 6: representations of eigenforms	755	0	7	0
+FLT/mg_det_inertia_hecke.ml	Section 6: representations of eigenforms	894	0	23	0
+FLT/mg_jone_diamond_sum.ml	Section 6: representations of eigenforms	327	0	4	0
+FLT/mg_tie_newform.ml	Section 6: representations of eigenforms	604	0	3	0
+FLT/mg_eigen_primitive.ml	Section 6: representations of eigenforms	360	0	3	0
+FLT/mg_ig_index.ml	Section 6: representations of eigenforms	1003	5	22	2
+FLT/mg_ig_cusps.ml	Section 6: representations of eigenforms	1131	2	17	1
+FLT/mg_ig_ord32.ml	Section 6: representations of eigenforms	2540	9	17	5
+FLT/mg_ig_genus.ml	Section 6: representations of eigenforms	441	5	5	2
+FLT/mg_ig_x1base.ml	Section 6: representations of eigenforms	600	0	22	0
+FLT/mg_ig_x1div.ml	Section 6: representations of eigenforms	418	2	14	1
+FLT/mg_ig_exactfloor.ml	Section 6: representations of eigenforms	909	0	9	0
+FLT/mf_wzeta.ml	Modular forms, Hecke algebras	366	0	12	0
+FLT/mf_wzetarows.ml	Modular forms, Hecke algebras	390	0	17	0
+FLT/mf_eis1g.ml	Modular forms, Hecke algebras	723	0	20	0
+FLT/mf_eis1chi.ml	Modular forms, Hecke algebras	655	1	21	0
+FLT/mf_w1cards.ml	Modular forms, Hecke algebras	318	5	8	4
+FLT/mg_ig_w1form.ml	Section 6: representations of eigenforms	627	8	14	3
+FLT/modcurve_x1curve.ml	Modular curves	316	4	2	1
+FLT/mg_ig_floor.ml	Section 6: representations of eigenforms	857	12	11	3
+FLT/modcurve_alslashp.ml	Modular curves	630	2	0	0
+FLT/mg_ig_alslash.ml	Section 6: representations of eigenforms	647	10	6	2
+FLT/mg_ig_slashbound.ml	Section 6: representations of eigenforms	372	2	5	1
+FLT/mg_ig_thetapow.ml	Section 6: representations of eigenforms	436	2	2	1
+FLT/mg_ig_w1sq.ml	Section 6: representations of eigenforms	763	4	8	2
+FLT/mg_ig_intbasis.ml	Section 6: representations of eigenforms	608	2	5	1
+FLT/mg_ig_dimint.ml	Section 6: representations of eigenforms	287	0	4	0
+FLT/mg_ig_dimrr.ml	Section 6: representations of eigenforms	1371	0	12	0
+FLT/mg_ig_w1place.ml	Section 6: representations of eigenforms	1365	0	13	0
+FLT/mg_ig_w1orders.ml	Section 6: representations of eigenforms	1346	0	12	0
+FLT/mg_ig_w1parity.ml	Section 6: representations of eigenforms	818	3	6	2
+FLT/mg_ig_w1div.ml	Section 6: representations of eigenforms	381	2	2	1
+FLT/mg_ig_dimform.ml	Section 6: representations of eigenforms	151	8	2	2
+FLT/mg_ig_intalg.ml	Section 6: representations of eigenforms	602	0	14	0
+FLT/mg_ig_jint.ml	Section 6: representations of eigenforms	720	2	16	0
+FLT/mg_ig_jnorm.ml	Section 6: representations of eigenforms	617	0	10	0
+FLT/mg_ig_jnorm2.ml	Section 6: representations of eigenforms	893	0	20	0
+FLT/mg_ig_x1tr.ml	Section 6: representations of eigenforms	753	0	16	0
+FLT/mg_ig_x1red.ml	Section 6: representations of eigenforms	151	4	0	0
+FLT/mf_heckeqcoeffap.ml	Modular forms, Hecke algebras	73	1	1	0
+FLT/mg_ig_x1ff.ml	Section 6: representations of eigenforms	383	8	7	4
+FLT/mg_ig_x1width.ml	Section 6: representations of eigenforms	179	0	2	0
+FLT/mg_ig_x1ends.ml	Section 6: representations of eigenforms	709	5	7	2
+FLT/mf_modpforms.ml	Modular forms, Hecke algebras	129	18	0	0
+FLT/modcurve_thetass.ml	Modular curves	968	2	1	0
+FLT/mg_ig_kummer.ml	Section 6: representations of eigenforms	1514	8	18	3
+FLT/mg_g6_gauss.ml	Section 6: representations of eigenforms	1548	0	41	0
+FLT/mg_g6_gauss_bc.ml	Section 6: representations of eigenforms	3261	0	41	0
+FLT/mg_g6_gauss_zb.ml	Section 6: representations of eigenforms	2051	0	29	0
+FLT/mg_ig_gaussres.ml	Section 6: representations of eigenforms	1952	2	24	0
+FLT/mg_g6_gauss_cardbase.ml	Section 6: representations of eigenforms	595	0	9	0
+FLT/modcurve_gaussadjoin.ml	Modular curves	756	2	4	0
+FLT/dedekindnorm.ml	Class field theory, local fields	661	2	9	0
+FLT/valuationtr3.ml	Commutative algebra, general lemmas	1107	2	0	0
+FLT/valuationtr4.ml	Commutative algebra, general lemmas	788	1	0	0
+FLT/mg_ig_valcount.ml	Section 6: representations of eigenforms	1667	0	17	0
+FLT/mg_ig_igusa_sub.ml	Section 6: representations of eigenforms	275	0	4	0
+FLT/mg_ig_igusa_sub3.ml	Section 6: representations of eigenforms	159	0	3	0
+FLT/mg_ig_degrees.ml	Section 6: representations of eigenforms	208	4	2	0
+FLT/mg_ig_sigma_base.ml	Section 6: representations of eigenforms	1393	0	9	0
+FLT/mg_ig_sigma_gauss.ml	Section 6: representations of eigenforms	410	2	4	1
+FLT/mg_ig_sigma.ml	Section 6: representations of eigenforms	240	2	2	1
+FLT/mg_ig_classify.ml	Section 6: representations of eigenforms	636	2	10	1
+FLT/mg_ig_milestone.ml	Section 6: representations of eigenforms	608	4	7	1
+FLT/mg_ig7_base.ml	Section 6: representations of eigenforms	408	0	9	0
+FLT/mg_ig_unr_base.ml	Section 6: representations of eigenforms	656	0	14	0
+FLT/mg_ig_unr.ml	Section 6: representations of eigenforms	685	0	8	0
+FLT/mg_ig7_hur.ml	Section 6: representations of eigenforms	892	6	12	3
+FLT/mg_g6_laurent_bc.ml	Section 6: representations of eigenforms	709	0	5	0
+FLT/mg_g6_laurent_bcdeg.ml	Section 6: representations of eigenforms	479	0	5	0
+FLT/mg_g6_gauss_igdeg.ml	Section 6: representations of eigenforms	342	0	6	0
+FLT/mg_valnorm_split.ml	Section 6: representations of eigenforms	1416	0	8	0
+FLT/mg_valnorm_integral.ml	Section 6: representations of eigenforms	1300	0	12	0
+FLT/mg_valnorm_residues.ml	Section 6: representations of eigenforms	904	0	8	0
+FLT/mg_g6_gauss_ig.ml	Section 6: representations of eigenforms	667	0	7	0
+FLT/mg_g6_dict_local.ml	Section 6: representations of eigenforms	1288	0	27	0
+FLT/mg_g6_dict_ext.ml	Section 6: representations of eigenforms	424	0	5	0
+FLT/mg_g6_dict_rat.ml	Section 6: representations of eigenforms	242	0	3	0
+FLT/mg_g6_dict_data.ml	Section 6: representations of eigenforms	1081	0	9	0
+FLT/modcurve_xonechart.ml	Modular curves	524	5	8	0
+FLT/mg_g6_tq_gauss.ml	Section 6: representations of eigenforms	2773	0	43	0
+FLT/mg_g6_tq_vert.ml	Section 6: representations of eigenforms	371	0	4	0
+FLT/mg_g6_tq_alpha.ml	Section 6: representations of eigenforms	365	0	4	0
+FLT/mg_g6_gauss_dgb1.ml	Section 6: representations of eigenforms	1064	0	12	0
+FLT/mg_g6_tq_normbase.ml	Section 6: representations of eigenforms	168	0	1	0
+FLT/mg_g6_tq_kummer.ml	Section 6: representations of eigenforms	447	0	5	0
+FLT/mg_g6_tq_normmod.ml	Section 6: representations of eigenforms	615	0	4	0
+FLT/mg_g6_end_base.ml	Section 6: representations of eigenforms	1291	0	21	0
+FLT/modcurve_xonecentre.ml	Modular curves	644	4	4	0
+FLT/mg_lift_bundle2.ml	Section 6: representations of eigenforms	998	0	7	0
+FLT/mg_lift_bundle3.ml	Section 6: representations of eigenforms	2912	0	31	0
+Algebra/twisted_sections.ml	Library directories other than `Elliptic/`	698	0	6	0
+FLT/mg_lift_bundle4.ml	Section 6: representations of eigenforms	669	0	8	0
+FLT/mg_g6_kr.ml	Section 6: representations of eigenforms	534	0	3	0
+FLT/mg_g6_tq_norm.ml	Section 6: representations of eigenforms	289	0	1	0
+FLT/mg_g6_dict_mul.ml	Section 6: representations of eigenforms	509	0	13	0
+FLT/mg_g6_tq_hecke.ml	Section 6: representations of eigenforms	1557	0	17	0
+FLT/mg_g6_tq.ml	Section 6: representations of eigenforms	132	0	1	0
+FLT/mg_g6_dict_integral.ml	Section 6: representations of eigenforms	316	0	2	0
+FLT/mg_g6_dict_level.ml	Section 6: representations of eigenforms	797	0	14	0
+FLT/mg_g6_dict_vert.ml	Section 6: representations of eigenforms	218	0	3	0
+FLT/mg_g6_dict_unit.ml	Section 6: representations of eigenforms	533	0	5	0
+FLT/mg_g6_dict_power.ml	Section 6: representations of eigenforms	387	0	4	0
+FLT/mg_g6_dict_divisor.ml	Section 6: representations of eigenforms	179	0	3	0
+FLT/mg_g6_s3_base.ml	Section 6: representations of eigenforms	487	0	5	0
+FLT/mg_g6_dict_yldata.ml	Section 6: representations of eigenforms	547	0	7	0
+FLT/mg_g6_dict_glue.ml	Section 6: representations of eigenforms	312	0	3	0
+FLT/mg_lift_bundle6.ml	Section 6: representations of eigenforms	158	0	2	0
+FLT/mg_lift_bundle7.ml	Section 6: representations of eigenforms	83	0	2	0
+FLT/mg_g6_s3_levels.ml	Section 6: representations of eigenforms	281	0	3	0
+FLT/mg_g6_s3_alg.ml	Section 6: representations of eigenforms	840	0	13	0
+FLT/mg_lift_bundle5.ml	Section 6: representations of eigenforms	3109	0	29	0
+FLT/mg_g6_s3_place.ml	Section 6: representations of eigenforms	1294	0	19	0
+FLT/mg_g6_s3_divisor.ml	Section 6: representations of eigenforms	1158	0	20	0
+FLT/mg_g6_s3_defs.ml	Section 6: representations of eigenforms	75	0	0	0
+FLT/mg_g6_s3_curve.ml	Section 6: representations of eigenforms	704	0	15	0
+FLT/mg_g6_s3_resbase.ml	Section 6: representations of eigenforms	146	0	2	0
+FLT/mg_g6_s3_resfield.ml	Section 6: representations of eigenforms	160	0	0	0
+FLT/mg_g6_s3_resfin.ml	Section 6: representations of eigenforms	114	0	3	0
+FLT/mg_g6_s3_resfield2.ml	Section 6: representations of eigenforms	75	0	0	0
+FLT/mg_g6_s3_point.ml	Section 6: representations of eigenforms	181	0	1	0
+FLT/mg_g6_s3_level.ml	Section 6: representations of eigenforms	771	0	6	0
+FLT/mg_g6_s3_chart.ml	Section 6: representations of eigenforms	938	0	10	0
+FLT/mg_g6_s3_model.ml	Section 6: representations of eigenforms	260	0	1	0
+FLT/mg_g6_s3_coeff.ml	Section 6: representations of eigenforms	264	0	10	0
+FLT/mg_g6_s3_disc.ml	Section 6: representations of eigenforms	524	0	4	0
+FLT/mg_g6_s3_towerlem.ml	Section 6: representations of eigenforms	1514	0	13	0
+FLT/mg_g6_s3_places.ml	Section 6: representations of eigenforms	76	0	3	0
+FLT/mg_g6_s3_tower.ml	Section 6: representations of eigenforms	1126	0	9	0
+FLT/mg_g6_fin_base.ml	Section 6: representations of eigenforms	1442	0	27	0
+FLT/mg_g6_fin.ml	Section 6: representations of eigenforms	901	0	10	0
+FLT/mg_g6_s3.ml	Section 6: representations of eigenforms	364	0	3	0
+FLT/mg_g6_dict_yl.ml	Section 6: representations of eigenforms	1030	0	12	0
+FLT/mg_ig7_half.ml	Section 6: representations of eigenforms	517	0	7	0
+FLT/mg_g6_nfq_base.ml	Section 6: representations of eigenforms	77	0	2	0
+FLT/mg_torsion_growth.ml	Section 6: representations of eigenforms	575	0	13	0
+FLT/mg_pic0_growth.ml	Section 6: representations of eigenforms	282	0	5	0
+FLT/mg_g6_nfq.ml	Section 6: representations of eigenforms	115	0	1	0
+FLT/mg_g6_nf0_base.ml	Section 6: representations of eigenforms	292	0	4	0
+FLT/mg_ig_fd_deg.ml	Section 6: representations of eigenforms	190	0	3	0
+FLT/mg_ig_fd.ml	Section 6: representations of eigenforms	87	0	1	0
+FLT/mg_g6_nf0.ml	Section 6: representations of eigenforms	71	0	1	0
+FLT/mg_g6_gauss_card.ml	Section 6: representations of eigenforms	365	2	1	1
+FLT/mg_g6_dict_dcomm.ml	Section 6: representations of eigenforms	173	0	2	0
+FLT/mg_g6_gauss_dg.ml	Section 6: representations of eigenforms	653	0	3	0
+FLT/mg_g6_gauss_dgb2.ml	Section 6: representations of eigenforms	148	0	4	0
+FLT/mg_g6_gauss_dgb.ml	Section 6: representations of eigenforms	864	0	3	0
+FLT/mg_g6_dict_frob.ml	Section 6: representations of eigenforms	656	0	5	0
+FLT/mg_g6_dict_class.ml	Section 6: representations of eigenforms	266	0	3	0
+FLT/mg_g6_dict_well.ml	Section 6: representations of eigenforms	354	0	3	0
+FLT/mg_g6_dict_down.ml	Section 6: representations of eigenforms	344	0	2	0
+FLT/mg_g6_dict_hom.ml	Section 6: representations of eigenforms	67	0	1	0
+FLT/mg_g6_dict_diamond.ml	Section 6: representations of eigenforms	633	0	5	0
+FLT/mg_g6_dict_rho.ml	Section 6: representations of eigenforms	149	0	1	0
+FLT/mg_g6_sl.ml	Section 6: representations of eigenforms	458	0	7	0
+FLT/mg_det_inertia_tate.ml	Section 6: representations of eigenforms	2130	0	30	0
+FLT/mg_jone_fixed_half.ml	Section 6: representations of eigenforms	3119	0	64	0
+FLT/mg_g6_half_le.ml	Section 6: representations of eigenforms	65	0	0	0
+FLT/mg_g6_end_count.ml	Section 6: representations of eigenforms	1536	0	30	0
+FLT/mg_g6_end.ml	Section 6: representations of eigenforms	1749	0	43	0
+FLT/mg_jone_fixed_count.ml	Section 6: representations of eigenforms	1815	1	24	0
+FLT/mg_jone_fixed_point.ml	Section 6: representations of eigenforms	5081	0	30	0
+FLT/mf_petgamma0.ml	Modular forms, Hecke algebras	427	20	6	0
+FLT/mf_linormsq.ml	Modular forms, Hecke algebras	2959	1	1	0
+FLT/mg_tie_eigenchar.ml	Section 6: representations of eigenforms	1272	0	17	0
+FLT/mg_tie_embed.ml	Section 6: representations of eigenforms	347	0	3	0
+FLT/mg_tie_end.ml	Section 6: representations of eigenforms	1133	0	14	0
+FLT/mg_g6.ml	Section 6: representations of eigenforms	891	0	2	0
+FLT/ml_aut_repchi_pw.ml	Section 5: modularity lifting	991	0	9	0
+FLT/ml_aut_repchi.ml	Section 5: modularity lifting	2738	0	22	0
+FLT/ml_aut_repchi_strict.ml	Section 5: modularity lifting	334	0	2	0
+FLT/ml_aut_frobidem.ml	Section 5: modularity lifting	256	0	4	0
+FLT/ml_aut_t3_alg.ml	Section 5: modularity lifting	860	0	6	0
+FLT/ml_aut_t3_units.ml	Section 5: modularity lifting	1103	0	16	0
+FLT/iatwfreedirect.ml	Section 5: modularity lifting	2825	0	32	0
+FLT/ml_aut_t3_free.ml	Section 5: modularity lifting	1926	0	13	0
+FLT/ml_aut_t3_level0.ml	Section 5: modularity lifting	525	0	3	0
+FLT/ml_frame_tate.ml	Section 5: modularity lifting	639	0	9	0
+FLT/ml_frame_exact_traces.ml	Section 5: modularity lifting	792	0	11	0
+FLT/flatext.ml	Hopf algebras, the flat condition	920	3	3	0
+FLT/padic_tame_level.ml	Hopf algebras, the flat condition	5306	0	52	0
+ANT/dvr_uniformizer_basis.ml	Library directories other than `Elliptic/`	1004	0	10	0
+ANT/dvr_unit_levels.ml	Library directories other than `Elliptic/`	2663	0	52	0
+FLT/flat_points_ramification.ml	Hopf algebras, the flat condition	9620	0	76	0
+FLT/flat_unipotent_kummer.ml	Hopf algebras, the flat condition	2318	0	37	0
+FLT/flat_tame_weights_padic.ml	Hopf algebras, the flat condition	2909	0	14	0
+FLT/flat_unipotent_type.ml	Hopf algebras, the flat condition	3647	0	27	0
+FLT/frobenius_twisted_eigen.ml	Hopf algebras, the flat condition	965	0	6	0
+FLT/flat_unipotent_count.ml	Hopf algebras, the flat condition	7911	0	109	0
+FLT/unipotentflat.ml	Hopf algebras, the flat condition	769	0	4	0
+FLT/ml_frame_lift_old.ml	Section 5: modularity lifting	1712	0	16	0
+FLT/ml_aut_cornerr_build.ml	Section 5: modularity lifting	428	0	3	0
+FLT/ml_aut_cornersp.ml	Section 5: modularity lifting	1511	0	6	0
+FLT/ml_rt_chain_min.ml	Section 5: modularity lifting	326	0	4	0
+FLT/ml_rt_chain_flat_top.ml	Section 5: modularity lifting	99	0	0	0
+FLT/ml_aut_dmult_ln.ml	Section 5: modularity lifting	3206	0	40	0
+FLT/ml_aut_cornermult_ln.ml	Section 5: modularity lifting	3999	0	26	0
+FLT/ml_aut_rungln.ml	Section 5: modularity lifting	2392	0	21	0
+FLT/ml_rt_linecond.ml	Section 5: modularity lifting	405	0	3	0
+FLT/ml_rt_type2.ml	Section 5: modularity lifting	140	0	1	0
+FLT/ml_aut_rungln_tside.ml	Section 5: modularity lifting	1923	0	30	0
+FLT/ml_p_split_ord.ml	Section 5: modularity lifting	283	0	3	0
+FLT/ml_aut_rungln_level.ml	Section 5: modularity lifting	1185	0	4	0
+FLT/ml_rt_line_bound.ml	Section 5: modularity lifting	1017	0	8	0
+FLT/ml_rt_numcrit_le.ml	Section 5: modularity lifting	1896	0	3	0
+FLT/ml_rt_chain2_texts.ml	Section 5: modularity lifting	3406	0	0	0
+FLT/ml_rt_chain2_data.ml	Section 5: modularity lifting	1804	0	16	0
+FLT/ml_rt_chain2_rungs.ml	Section 5: modularity lifting	705	0	9	0
+FLT/ml_rt_chain2_point.ml	Section 5: modularity lifting	933	0	7	0
+FLT/ml_aut_rungln_lines.ml	Section 5: modularity lifting	2614	0	27	0
+FLT/ml_rt_chain2_linerungs.ml	Section 5: modularity lifting	253	0	3	0
+FLT/ml_rt_chain2_flat.ml	Section 5: modularity lifting	196	0	1	0
+FLT/mg_point_residue.ml	Section 6: representations of eigenforms	196	0	2	0
+FLT/gl2_projective_line.ml	Section 4: the six steps	6438	0	90	0
+FLT/gl2_central_sums.ml	Section 5: modularity lifting	3832	0	78	0
+FLT/mf_heckemaxthree.ml	Modular forms, Hecke algebras	45	2	2	0
+FLT/ml_aut_shapiro.ml	Section 5: modularity lifting	4514	0	88	0
+FLT/mg_s_defs.ml	Section 6: representations of eigenforms	516	0	0	0
+FLT/mg_s_phi.ml	Section 6: representations of eigenforms	2481	0	41	0
+FLT/ml_aut_shapiro_prod.ml	Section 5: modularity lifting	2790	0	35	0
+FLT/ml_aut_coeff.ml	Section 5: modularity lifting	4734	0	98	0
+FLT/ml_aut_xi.ml	Section 5: modularity lifting	2010	0	16	0
+FLT/ml_aut_shapiro_recipes.ml	Section 5: modularity lifting	2789	0	29	0
+FLT/ml_aut_xi_up.ml	Section 5: modularity lifting	1173	0	10	0
+FLT/ml_aut_xi_ker.ml	Section 5: modularity lifting	731	0	14	0
+FLT/ml_aut_xi_pos.ml	Section 5: modularity lifting	667	0	8	0
+FLT/ml_aut_xi_positive.ml	Section 5: modularity lifting	2023	0	18	0
+FLT/ml_aut_xi_positive2.ml	Section 5: modularity lifting	3840	0	53	0
+FLT/completedomain.ml	Commutative algebra, general lemmas	43	2	1	0
+FLT/ml_aut_xi_tw.ml	Section 5: modularity lifting	2874	0	29	0
+FLT/ml_aut_xi_tie.ml	Section 5: modularity lifting	344	0	2	0
+FLT/ml_rt_chain2_tie.ml	Section 5: modularity lifting	1080	0	9	0
+FLT/ml_p_sqsub.ml	Section 5: modularity lifting	204	0	3	0
+FLT/ml_p_refine_upper.ml	Section 5: modularity lifting	158	0	1	0
+FLT/ml_p_refine_occ.ml	Section 5: modularity lifting	857	0	4	0
+FLT/ml_rt_chain2_ord.ml	Section 5: modularity lifting	65	0	0	0
+FLT/ml_aut_rungln_tside_p.ml	Section 5: modularity lifting	962	0	6	0
+FLT/ml_aut_rhostrict.ml	Section 5: modularity lifting	1099	0	10	0
+FLT/ml_rt_chain2_datum.ml	Section 5: modularity lifting	158	0	1	0
+FLT/ml_rt_chain2_ordp.ml	Section 5: modularity lifting	746	0	4	0
+FLT/ml_aut_rungln_pline.ml	Section 5: modularity lifting	1058	0	8	0
+FLT/ml_rt_chain2_ord_rungp.ml	Section 5: modularity lifting	323	0	0	0
+FLT/ml_rt_chain2_tiearith.ml	Section 5: modularity lifting	199	0	1	0
+FLT/ml_rt_chain2_ord_top.ml	Section 5: modularity lifting	357	0	0	0
+FLT/ml_aut_cornersignp.ml	Section 5: modularity lifting	646	0	5	0
+Modular/lfunction.ml	Library directories other than `Elliptic/`	1284	0	30	0
+Modular/lfunction_level.ml	Library directories other than `Elliptic/`	2095	0	42	0
+Modular/twists.ml	Library directories other than `Elliptic/`	2033	0	50	0
+FLT/ml_aut_newat.ml	Section 5: modularity lifting	5052	0	38	0
+FLT/ml_rt_chain_strict.ml	Section 5: modularity lifting	713	0	3	0
+FLT/ml_aut_pairing_skew.ml	Section 5: modularity lifting	488	0	4	0
+FLT/ml_aut_cut_alg.ml	Section 5: modularity lifting	1315	0	25	0
+FLT/ml_aut_cut_form.ml	Section 5: modularity lifting	1204	0	15	0
+FLT/ml_aut_cut.ml	Section 5: modularity lifting	694	0	0	0
+FLT/ml_aut_cut_old.ml	Section 5: modularity lifting	500	0	1	0
+FLT/ml_aut_cut_ring.ml	Section 5: modularity lifting	632	0	6	0
+FLT/ml_aut_cut_rank.ml	Section 5: modularity lifting	1384	0	7	0
+FLT/ml_aut_cut_level.ml	Section 5: modularity lifting	380	0	1	0
+FLT/ml_aut_cut_level_rho.ml	Section 5: modularity lifting	197	0	0	0
+FLT/ml_aut_rhostrict_cut.ml	Section 5: modularity lifting	274	0	1	0
+FLT/ml_rt_chain2_strict_data.ml	Section 5: modularity lifting	784	0	4	0
+FLT/ml_rt_chain2_strict_core.ml	Section 5: modularity lifting	473	0	1	0
+FLT/ml_rt_chain2_strict_insert.ml	Section 5: modularity lifting	186	0	1	0
+FLT/ml_rt_chain2_strict_levels.ml	Section 5: modularity lifting	455	0	4	0
+FLT/ml_aut_rungsq_up.ml	Section 5: modularity lifting	1055	0	1	0
+FLT/ml_rt_chain2_strict_point.ml	Section 5: modularity lifting	509	0	0	0
+FLT/ml_rt_chain2_strict_line.ml	Section 5: modularity lifting	879	0	2	0
+FLT/ml_rt_chain2_strict_lpoint.ml	Section 5: modularity lifting	354	0	0	0
+FLT/ml_rt_chain2_strict_end.ml	Section 5: modularity lifting	339	0	4	0
+FLT/ml_frame_lift_good.ml	Section 5: modularity lifting	1140	0	17	0
+FLT/ml_frame_resdata.ml	Section 5: modularity lifting	1407	0	18	0
+FLT/tracelifts.ml	Section 5: modularity lifting	3023	0	41	0
+FLT/tracelifts_ord.ml	Section 5: modularity lifting	683	0	6	0
+FLT/ml_rt_defs.ml	Section 5: modularity lifting	565	0	2	0
+FLT/ml_aut_t3h.ml	Section 5: modularity lifting	2762	0	31	0
+FLT/tracelifts_line.ml	Section 5: modularity lifting	1452	0	19	0
+FLT/ml_rt_types.ml	Section 5: modularity lifting	757	0	10	0
+FLT/ml_rt_chain3_fold.ml	Section 5: modularity lifting	793	0	7	0
+FLT/ml_rt_chain3_min.ml	Section 5: modularity lifting	302	0	0	0
+FLT/gsbound.ml	Section 5: modularity lifting	2096	0	10	0
+FLT/twprimesgw.ml	Section 5: modularity lifting	7481	0	31	0
+FLT/ml_q_psiselmer_local.ml	Section 5: modularity lifting	2297	0	29	0
+FLT/ml_rt_small.ml	Section 5: modularity lifting	132	0	2	0
+FLT/powsertangent.ml	Commutative algebra, general lemmas	935	0	0	0
+FLT/ml_q_psiselmer.ml	Section 5: modularity lifting	2211	0	14	0
+FLT/twcountgw.ml	Section 5: modularity lifting	2195	0	2	0
+FLT/ml_q_psigen.ml	Section 5: modularity lifting	1609	0	2	0
+FLT/ml_rt_chain3_gen.ml	Section 5: modularity lifting	125	0	1	0
+FLT/ml_rt_chain3_flat.ml	Section 5: modularity lifting	459	0	0	0
+FLT/ml_rt_chain3_ord.ml	Section 5: modularity lifting	146	0	0	0
+FLT/ml_rt_min.ml	Section 5: modularity lifting	2389	0	12	0
+FLT/ml_rt_rung_common.ml	Section 5: modularity lifting	2004	0	17	0
+FLT/rungbound_insert.ml	Section 5: modularity lifting	646	0	4	0
+FLT/ml_rt_rung_insert.ml	Section 5: modularity lifting	300	0	2	0
+FLT/rungbound_line.ml	Section 5: modularity lifting	881	0	2	0
+FLT/ml_rt_rung_line.ml	Section 5: modularity lifting	748	0	8	0
+FLT/rungbound_ordline.ml	Section 5: modularity lifting	4513	0	27	0
+FLT/ml_rt_rung_atp.ml	Section 5: modularity lifting	1355	0	13	0
+FLT/ml_rt_top.ml	Section 5: modularity lifting	2051	0	16	0
+FLT/ml_frame_resdata_h.ml	Section 5: modularity lifting	377	0	7	0
+FLT/ml_frame_lift2.ml	Section 5: modularity lifting	2250	0	10	0
+FLT/ml_frame_lift_new.ml	Section 5: modularity lifting	285	0	2	0
+FLT/ml_aut_cut_sep.ml	Section 5: modularity lifting	1124	0	17	0
+FLT/ml_rt_chain2_strict_min.ml	Section 5: modularity lifting	630	0	4	0
+FLT/ml_aut_shapiro_sums.ml	Section 5: modularity lifting	1093	0	12	0
+FLT/ml_aut_xi_levels.ml	Section 5: modularity lifting	1540	0	24	0
+FLT/ml_aut_cut_comm.ml	Section 5: modularity lifting	889	0	7	0
+FLT/ml_aut_cut_comm_sq.ml	Section 5: modularity lifting	649	0	6	0
+FLT/ml_aut_cut_rung_sq.ml	Section 5: modularity lifting	645	0	2	0
+FLT/ml_aut_cut_comm_ln.ml	Section 5: modularity lifting	956	0	9	0
+FLT/ml_aut_cut_rung_ln.ml	Section 5: modularity lifting	543	0	0	0
+FLT/ml_aut_xi_positive3.ml	Section 5: modularity lifting	245	0	1	0
+FLT/ml_aut_cut_positive.ml	Section 5: modularity lifting	764	0	3	0
+FLT/ml_aut_cut_occ.ml	Section 5: modularity lifting	584	0	4	0
+FLT/ml_aut_cut_points.ml	Section 5: modularity lifting	810	0	5	0
+FLT/ml_aut_shapiro_borel.ml	Section 5: modularity lifting	307	0	1	0
+FLT/mg_coset_tower.ml	Section 6: representations of eigenforms	701	0	8	0
+FLT/ml_aut_twlower.ml	Section 5: modularity lifting	1078	0	13	0
+FLT/ml_aut_xi_rm.ml	Section 5: modularity lifting	319	0	3	0
+FLT/ml_aut_dpart_old.ml	Section 5: modularity lifting	210	0	1	0
+FLT/ml_aut_cut_nolow.ml	Section 5: modularity lifting	645	0	2	0
+FLT/ml_aut_rhostrict_cut_p.ml	Section 5: modularity lifting	374	0	0	0
+FLT/ml_aut_cut_opoint.ml	Section 5: modularity lifting	200	0	2	0
+FLT/ml_aut_cut_tie.ml	Section 5: modularity lifting	287	0	1	0
+FLT/ml_rt_chain2_strict_rungs.ml	Section 5: modularity lifting	750	0	5	0
+FLT/ml_rt_chain2_strict.ml	Section 5: modularity lifting	511	0	2	0
+FLT/ml_rt_chain3_min_strict.ml	Section 5: modularity lifting	202	0	0	0
+FLT/ml_rt_chain3_strict.ml	Section 5: modularity lifting	249	0	0	0
+FLT/ml_frame_lift2_new.ml	Section 5: modularity lifting	175	0	0	0
+FLT/mg_loc_field.ml	Section 8: level lowering	1642	0	27	0
+FLT/mg_cover_k0_genus0.ml	Section 8: level lowering	2298	0	16	0
+FLT/mg_cover_k0_levels.ml	Section 8: level lowering	5808	0	42	0
+FLT/mg_cover_div.ml	Section 8: level lowering	2333	0	23	0
+FLT/mg_cover_gp_end.ml	Section 8: level lowering	2680	0	21	0
+FLT/mg_loc_units.ml	Section 8: level lowering	1399	0	17	0
+FLT/mg_cover_kummer_coords.ml	Section 8: level lowering	2130	0	41	0
+FLT/mg_loc_trace.ml	Section 8: level lowering	394	0	5	0
+FLT/mg_loc_hilbert90.ml	Section 8: level lowering	324	0	3	0
+FLT/mg_cover_kummer_trace.ml	Section 8: level lowering	3141	0	42	0
+FLT/mg_cover_kummer_k0.ml	Section 8: level lowering	423	0	2	0
+FLT/mg_cover_gp_plus.ml	Section 8: level lowering	423	0	2	0
+FLT/mg_cover_gp_join.ml	Section 8: level lowering	472	0	2	0
+FLT/mg_ip_joins.ml	Section 8: level lowering	77	0	1	0
+FLT/mg_ip_gp.ml	Section 8: level lowering	107	0	1	0
+FLT/mg_cover_k0_inertia.ml	Section 8: level lowering	695	0	8	0
+FLT/mg_cover_gp_toric.ml	Section 8: level lowering	397	0	4	0
+FLT/mg_ip_fintoric.ml	Section 8: level lowering	217	0	3	0
+FLT/mg_ip_rayk_base.ml	Section 8: level lowering	233	0	1	0
+FLT/mg_ip_rayk.ml	Section 8: level lowering	94	0	1	0
+FLT/mg_ip_core2.ml	Section 8: level lowering	143	0	1	0
+FLT/modcurve_specialization.ml	Modular curves	35	3	0	0
+FLT/blrfrobenius.ml	Galois representations, Galois cohomology	544	5	0	0
+FLT/frobpowerdense.ml	Galois representations, Galois cohomology	740	2	7	0
+FLT/modcurve_cayleydense.ml	Modular curves	277	3	1	1
+FLT/blrdiagonal.ml	Galois representations, Galois cohomology	1129	0	2	0
+FLT/blrembedding.ml	Galois representations, Galois cohomology	694	1	2	0
+FLT/modcurve_blrblock.ml	Modular curves	477	1	4	1
+FLT/frobpowerdenseker.ml	Galois representations, Galois cohomology	189	1	1	1
+FLT/algebra_small_lemmas.ml	Commutative algebra, general lemmas	44	0	1	0
+FLT/eventuallyeisenstein.ml	Section 5: modularity lifting	879	2	7	0
+FLT/mg_g8_join.ml	Section 8: level lowering	324	0	2	0
+FLT/mg_j0_frobquad.ml	Section 8: level lowering	272	2	3	1
+FLT/torsionembedding.ml	Galois representations, Galois cohomology	763	4	4	0
+FLT/mg_rb_real.ml	Section 8: level lowering	499	8	3	0
+FLT/mg_rb_back.ml	Section 8: level lowering	255	0	2	0
+FLT/mg_rb_cayley.ml	Section 8: level lowering	550	0	3	0
+FLT/mg_rb_backgood.ml	Section 8: level lowering	295	1	2	0
+FLT/ectateshape.ml	Elliptic curves, the Tate curve	61	2	0	0
+FLT/ecflatconv.ml	Elliptic curves, the Tate curve	173	1	2	0
+FLT/mg_ribet_stepp.ml	Section 8: level lowering	677	6	5	0
+FLT/mg_cover_swap_unit.ml	Section 6: representations of eigenforms	266	0	2	0
+FLT/mg_jzero_heckefg.ml	Section 6: representations of eigenforms	429	2	6	1
+FLT/mg_glued_divisible.ml	Section 6: representations of eigenforms	109	0	2	0
+FLT/mg_divisible_extend.ml	Section 6: representations of eigenforms	422	0	3	0
+FLT/mg_cover_sp_extend.ml	Section 6: representations of eigenforms	106	0	0	0
+FLT/mg_component_transport.ml	Section 6: representations of eigenforms	371	0	8	0
+FLT/mg_x0inst_ss.ml	Section 6: representations of eigenforms	348	0	3	0
+FLT/mg_x0inst_ssrows.ml	Section 6: representations of eigenforms	342	0	6	0
+FLT/mg_x0inst_reshecke.ml	Section 6: representations of eigenforms	527	0	7	0
+FLT/mg_fg_maximal.ml	Section 6: representations of eigenforms	389	0	9	0
+FLT/mg_x0inst_primetorsion.ml	Section 6: representations of eigenforms	314	2	7	1
+FLT/mg_x0inst_ssjoin.ml	Section 6: representations of eigenforms	176	0	3	0
+FLT/mg_x0inst_ssopen.ml	Section 6: representations of eigenforms	404	0	5	0
+FLT/mg_cover_onto.ml	Section 6: representations of eigenforms	390	0	6	0
+FLT/mg_x0inst_ssfrob.ml	Section 6: representations of eigenforms	784	0	6	0
+FLT/mg_g8_close.ml	Section 8: level lowering	980	9	7	0
+FLT/ml_q_iahead.ml	Section 5: modularity lifting	2900	0	25	0
+FLT/ml_q_psitrace.ml	Section 5: modularity lifting	2396	0	16	0
+FLT/ml_q_psidiam.ml	Section 5: modularity lifting	1644	0	42	0
+FLT/ml_q_psislice.ml	Section 5: modularity lifting	3964	0	58	0
+FLT/ml_q_psislice_top.ml	Section 5: modularity lifting	46	0	1	0
+FLT/slicefree.ml	Section 5: modularity lifting	511	0	7	0
+FLT/ml_q_psirep.ml	Section 5: modularity lifting	1875	0	17	0
+FLT/ml_q_steinberg.ml	Section 5: modularity lifting	3609	0	46	0
+FLT/ml_q_iacurve.ml	Section 5: modularity lifting	2501	0	29	0
+FLT/ecmodlevel.ml	Elliptic curves, the Tate curve	39	5	1	1
+FLT/ml_q_llq.ml	Section 5: modularity lifting	467	0	3	0
+FLT/flt_regular_case_i.ml	Sections 1 to 3: reduction, Frey curve, switch	823	0	8	0
+FLT/flt_regular_case_ii.ml	Sections 1 to 3: reduction, Frey curve, switch	2493	0	15	0
+Library/binomial_lemmas.ml	Library directories other than `Elliptic/`	19	0	1	0
+FLT/herbrand_quotient.ml	Class field theory, local fields	1748	0	15	0
+Library/galois_lemmas.ml	Library directories other than `Elliptic/`	33	0	1	0
+FLT/hilbert94.ml	Class field theory, local fields	1300	0	12	0
+FLT/kummer_lemma.ml	Sections 1 to 3: reduction, Frey curve, switch	1389	0	8	0
+FLT/flt_regular.ml	Sections 1 to 3: reduction, Frey curve, switch	114	0	6	0
+FLT/mazur_frey_small.ml	Sections 1 to 3: reduction, Frey curve, switch	34	4	1	0
+Elliptic/rsgeneric.ml	Sections 1 to 3: reduction, Frey curve, switch	3538	1	66	0
+Elliptic/rspsi3.ml	Sections 1 to 3: reduction, Frey curve, switch	3137	3	74	0
+Elliptic/rsintegral.ml	Sections 1 to 3: reduction, Frey curve, switch	2015	2	58	0
+Elliptic/rshilbert.ml	Sections 1 to 3: reduction, Frey curve, switch	2527	1	70	0
+Elliptic/rsswitch.ml	Sections 1 to 3: reduction, Frey curve, switch	767	2	13	0
+FLT/ecswitch.ml	Sections 1 to 3: reduction, Frey curve, switch	700	2	8	1
+FLT/zbar.ml	Sections 1 to 3: reduction, Frey curve, switch	41	1	1	0
+FLT/frey_notions_bridges.ml	Sections 1 to 3: reduction, Frey curve, switch	173	0	8	0
+FLT/flt_regular_three.ml	Sections 1 to 3: reduction, Frey curve, switch	50	0	2	0
+ANT/complex_embeddings_lemmas.ml	Library directories other than `Elliptic/`	16	0	2	0
+FLT/fermat_reduction.ml	Sections 1 to 3: reduction, Frey curve, switch	176	2	4	1
+FLT/ml_frame_exact.ml	Section 5: modularity lifting	199	0	3	0
+FLT/ml_frame_atpgood.ml	Section 5: modularity lifting	309	0	1	0
+FLT/ml_p_dev3.ml	Section 5: modularity lifting	3006	0	72	0
+FLT/ml_p_level3_join.ml	Section 5: modularity lifting	711	0	11	0
+FLT/ml_frame_top2.ml	Section 5: modularity lifting	663	0	7	0
+FLT/mg_bounded_quotients.ml	Section 7: irreducibility	506	0	14	0
+FLT/mg_selmer_pair.ml	Section 7: irreducibility	2155	0	56	0
+FLT/mg_selmer_pair_flat.ml	Section 7: irreducibility	733	0	17	0
+FLT/mg_kummer_module.ml	Section 7: irreducibility	397	0	2	0
+FLT/mg_flat_inertia_order.ml	Section 7: irreducibility	70	0	1	0
+FLT/mg_acl_kummer.ml	Section 7: irreducibility	195	0	1	0
+FLT/mg_x0door_lib.ml	Section 7: irreducibility	529	0	6	0
+FLT/modcurve_inftyside.ml	Modular curves	715	4	5	2
+FLT/mg_x0door_cusps.ml	Section 7: irreducibility	1048	0	17	0
+FLT/mazurdoor.ml	Section 7: irreducibility	244	2	1	0
+FLT/mg_x0door_kernel.ml	Section 7: irreducibility	739	0	6	0
+FLT/mg_x0door_end.ml	Section 7: irreducibility	370	0	4	0
+FLT/mg_eisenstein_kummer_hecke.ml	Section 7: irreducibility	189	0	4	0
+FLT/mg_eisenstein_kummer_fitting.ml	Section 7: irreducibility	914	0	12	0
+FLT/mg_eisenstein_part.ml	Section 7: irreducibility	256	0	6	0
+FLT/mg_eisenstein_kummer_base.ml	Section 7: irreducibility	383	0	10	0
+FLT/mg_x0good_group.ml	Section 7: irreducibility	396	0	7	0
+FLT/mg_eisenstein_kummer_pair.ml	Section 7: irreducibility	686	0	9	0
+FLT/mg_x0inst_orbits.ml	Section 7: irreducibility	175	0	2	0
+FLT/mg_cover_lift_comp.ml	Section 7: irreducibility	148	0	1	0
+FLT/mg_x0good_cover.ml	Section 7: irreducibility	975	0	9	0
+FLT/mg_cover_isotropy_base.ml	Section 7: irreducibility	413	0	5	0
+FLT/mg_cover_isotropy_weil.ml	Section 7: irreducibility	759	0	5	0
+FLT/mg_cover_isotropy_size.ml	Section 7: irreducibility	692	0	3	0
+FLT/mg_x0good_size.ml	Section 7: irreducibility	627	0	3	0
+FLT/mg_x0good_rational.ml	Section 7: irreducibility	680	0	6	0
+FLT/mg_selmer_pair_inertia.ml	Section 7: irreducibility	463	0	18	0
+FLT/mg_kummer_rational_base.ml	Section 7: irreducibility	706	0	9	0
+FLT/mg_kummer_rational_cocycle.ml	Section 7: irreducibility	678	0	12	0
+FLT/mg_kummer_rational_mu.ml	Section 7: irreducibility	1275	0	8	0
+FLT/mg_flat_unit_two_a.ml	Section 7: irreducibility	1211	0	10	0
+FLT/mg_flat_unit_two_b.ml	Section 7: irreducibility	174	0	1	0
+FLT/mg_kummer_rational_two.ml	Section 7: irreducibility	588	0	5	0
+FLT/mg_galois_unramified_qbar.ml	Section 7: irreducibility	365	0	6	0
+FLT/mg_galois_unramified_cyc.ml	Section 7: irreducibility	115	0	2	0
+FLT/mg_selmer_pair_steps.ml	Section 7: irreducibility	836	0	0	0
+FLT/mg_selmer_pair_count.ml	Section 7: irreducibility	805	0	11	0
+FLT/mg_selmer_pair_typed.ml	Section 7: irreducibility	499	0	10	0
+FLT/mg_selmer_pair_flat_chain.ml	Section 7: irreducibility	400	0	6	0
+FLT/mg_selmer_count_typed.ml	Section 7: irreducibility	352	0	0	0
+FLT/mg_eisenstein_count.ml	Section 7: irreducibility	357	0	1	0
+FLT/mg_eisenstein_chain_group.ml	Section 7: irreducibility	1872	0	20	0
+FLT/mg_eisenstein_chain_setting.ml	Section 7: irreducibility	645	0	10	0
+FLT/mg_eisenstein_chain_main.ml	Section 7: irreducibility	451	0	2	0
+FLT/mg_eisenstein_chain_dual.ml	Section 7: irreducibility	1338	0	19	0
+FLT/etalebasechangepoints_state.ml	Files that set the state of the parser	94	0	0	0
+FLT/hopfreductionkernel.ml	Hopf algebras, the flat condition	400	0	3	0
+FLT/modcurve_multtype.ml	Modular curves	26	0	0	0
+FLT/mg_hopf_kernel_two_a.ml	Section 7: irreducibility	620	0	10	0
+FLT/mg_hopf_kernel_two_b.ml	Section 7: irreducibility	2580	0	23	0
+FLT/mg_hopf_kernel_two_c.ml	Section 7: irreducibility	1267	2	11	0
+FLT/mg_weil_inertia_two.ml	Section 7: irreducibility	740	0	12	0
+FLT/mg_eisenstein_at_q_lib.ml	Section 7: irreducibility	1008	0	12	0
+FLT/mg_eisenstein_at_q_base.ml	Section 7: irreducibility	347	0	3	0
+FLT/mg_eisenstein_at_q_mult.ml	Section 7: irreducibility	1054	0	5	0
+FLT/mg_eisenstein_at_q_size.ml	Section 7: irreducibility	1062	0	11	0
+FLT/mg_x0cusp_class_genus.ml	Section 7: irreducibility	388	2	5	1
+FLT/mg_eisenstein_bound_join.ml	Section 7: irreducibility	848	0	14	0
+FLT/modcurve_tatealgindep.ml	Modular curves	132	2	1	0
+FLT/mg_x0moduli_point_end.ml	Section 7: irreducibility	394	0	3	0
+FLT/tatecuspvelu.ml	Elliptic curves, the Tate curve	354	2	1	1
+FLT/modcurve_arithgeomaut.ml	Modular curves	428	2	1	0
+FLT/modcurve_placespecsurj.ml	Modular curves	291	4	1	1
+FLT/mg_step_three_steps.ml	Section 7: irreducibility	923	0	26	0
+FLT/mg_step_three_bridge.ml	Section 7: irreducibility	1036	0	22	0
+FLT/mg_x0cusp_class_eis.ml	Section 7: irreducibility	289	2	5	1
+FLT/mg_ec_zero_component_order.ml	Section 7: irreducibility	953	0	21	0
+FLT/mg_step_three.ml	Section 7: irreducibility	398	2	2	1
+FLT/freycofix.ml	Sections 1 to 3: reduction, Frey curve, switch	120	6	1	1
+FLT/mg_ec_quotient_datum_j.ml	Section 7: irreducibility	397	0	3	0
+FLT/mg_frey_cofixed_zc.ml	Section 7: irreducibility	499	0	6	0
+FLT/mg_frey_halving.ml	Section 7: irreducibility	1488	0	16	0
+FLT/mg_frey_label_p.ml	Section 7: irreducibility	2348	0	23	0
+FLT/mg_frey_cofixed_torsion.ml	Section 7: irreducibility	783	0	9	0
+FLT/mg_frey_cofixed_tors2.ml	Section 7: irreducibility	510	0	17	0
+FLT/mg_frey_cofixed_label.ml	Section 7: irreducibility	700	0	18	0
+FLT/mg_frey_cofixed_val.ml	Section 7: irreducibility	220	0	3	0
+FLT/mg_frey_endgame_pow.ml	Section 7: irreducibility	592	0	14	0
+FLT/mg_frey_cofixed_int.ml	Section 7: irreducibility	263	0	12	0
+FLT/mg_frey_cofixed_good.ml	Section 7: irreducibility	194	0	1	0
+FLT/mg_frey_endgame_t.ml	Section 7: irreducibility	132	0	4	0
+FLT/mg_frey_cofixed_arith.ml	Section 7: irreducibility	311	0	1	0
+FLT/mg_frey_cofixed_triple.ml	Section 7: irreducibility	543	0	1	0
+FLT/mg_frey_endgame_d.ml	Section 7: irreducibility	537	0	5	0
+FLT/mg_frey_cofixed_endgame.ml	Section 7: irreducibility	96	0	1	0
+FLT/mg_mazur_of_step_three.ml	Section 7: irreducibility	247	0	1	0
+FLT/mg_s_typea.ml	Section 4: the six steps	2730	0	44	0
+FLT/mg_s_class.ml	Section 4: the six steps	2201	0	50	0
+FLT/mg_s_an.ml	Section 4: the six steps	4319	0	39	0
+FLT/mf_nebeneigen.ml	Modular forms, Hecke algebras	474	6	3	0
+FLT/mf_e1chi3.ml	Modular forms, Hecke algebras	1013	4	2	0
+FLT/mf_e1lattice.ml	Modular forms, Hecke algebras	274	1	5	0
+FLT/mg_s_f0.ml	Section 4: the six steps	1303	0	24	0
+FLT/mg_s_galois2.ml	Section 4: the six steps	1492	0	32	0
+FLT/adelicgl2.ml	Analysis on the adeles (under section 4)	1447	11	55	0
+FLT/gltopology.ml	Analysis on the adeles (under section 4)	505	1	13	0
+FLT/localgl2.ml	Analysis on the adeles (under section 4)	13519	30	44	0
+FLT/infinite_adele_mixed.ml	Analysis on the adeles (under section 4)	4061	30	73	1
+FLT/adelic_lattices.ml	Analysis on the adeles (under section 4)	289	12	4	0
+FLT/adelic_strong_approx.ml	Class field theory, local fields	1984	4	34	0
+FLT/adelic_height.ml	Class field theory, local fields	2070	10	37	0
+FLT/automorphic.ml	Analysis on the adeles (under section 4)	5977	52	70	6
+FLT/adele_gltopology.ml	Analysis on the adeles (under section 4)	1858	6	24	0
+Library/products_lemmas.ml	Library directories other than `Elliptic/`	32	0	1	0
+FLT/siegelsets.ml	Analysis on the adeles (under section 4)	9590	25	45	3
+FLT/cinfinity.ml	Analysis on the adeles (under section 4)	1832	9	45	2
+FLT/graphs.ml	Analysis on the adeles (under section 4)	999	4	45	0
+FLT/lattice_tree.ml	Analysis on the adeles (under section 4)	1025	4	40	2
+FLT/bruhat_tits.ml	Analysis on the adeles (under section 4)	3197	9	55	3
+FLT/lattice_orbital.ml	Analysis on the adeles (under section 4)	572	2	26	0
+FLT/bruhat_tits_distance.ml	Analysis on the adeles (under section 4)	1422	9	19	5
+FLT/bruhat_tits_neighbours.ml	Analysis on the adeles (under section 4)	1645	7	20	1
+FLT/bruhat_tits_local.ml	Analysis on the adeles (under section 4)	1266	12	19	2
+FLT/bruhat_tits_actions.ml	Analysis on the adeles (under section 4)	1360	12	23	6
+FLT/bruhat_tits_fixed.ml	Analysis on the adeles (under section 4)	902	3	15	2
+FLT/lattice_unit_orbital.ml	Analysis on the adeles (under section 4)	3574	10	87	4
+FLT/lattice_twisted_count.ml	Analysis on the adeles (under section 4)	18146	3	74	0
+FLT/twistednorm.ml	Analysis on the adeles (under section 4)	1591	11	3	2
+FLT/twistedtopology.ml	Analysis on the adeles (under section 4)	636	1	2	0
+FLT/twistedorbital.ml	Analysis on the adeles (under section 4)	7846	16	16	8
+FLT/archadelic.ml	Analysis on the adeles (under section 4)	249	2	0	0
+FLT/eigensystem.ml	Analysis on the adeles (under section 4)	53	1	0	0
+FLT/cuspspectral.ml	Analysis on the adeles (under section 4)	138	1	0	0
+FLT/archtypes.ml	Analysis on the adeles (under section 4)	146	0	0	0
+FLT/cuspconstituent.ml	Analysis on the adeles (under section 4)	293	5	3	0
+FLT/adelic_box.ml	Analysis on the adeles (under section 4)	1031	3	5	0
+FLT/adelictrace.ml	Analysis on the adeles (under section 4)	772	0	4	0
+FLT/adelicfourier.ml	Analysis on the adeles (under section 4)	4414	20	4	1
+FLT/cusprealization.ml	Analysis on the adeles (under section 4)	263	1	0	0
+FLT/productionpins.ml	Analysis on the adeles (under section 4)	61	4	0	0
+FLT/localfieldhaar.ml	Class field theory, local fields	528	0	14	0
+FLT/haarconstruct.ml	Analysis on the adeles (under section 4)	8310	11	8	0
+Multivariate/realanalysis_lemmas.ml	Library directories other than `Elliptic/`	58	0	4	0
+FLT/adelichaar.ml	Analysis on the adeles (under section 4)	4450	25	4	2
+FLT/adele_haarexist.ml	Analysis on the adeles (under section 4)	2592	0	0	0
+FLT/adele_haarinf.ml	Analysis on the adeles (under section 4)	1133	0	0	0
+FLT/adele_haarprod.ml	Analysis on the adeles (under section 4)	166	0	2	0
+FLT/adele_haargl2.ml	Analysis on the adeles (under section 4)	25	0	1	0
+FLT/tatelocal_fourier.ml	Analysis on the adeles (under section 4)	2342	8	0	0
+FLT/adelicschwartz.ml	Analysis on the adeles (under section 4)	1013	8	3	0
+FLT/adelicpoisson.ml	Analysis on the adeles (under section 4)	5954	13	2	1
+FLT/spectralcore.ml	Analysis on the adeles (under section 4)	701	2	0	0
+FLT/casimirshift.ml	Analysis on the adeles (under section 4)	67	0	0	0
+FLT/archsplitmatch.ml	Analysis on the adeles (under section 4)	429	3	0	0
+FLT/gl2_unimodular.ml	Analysis on the adeles (under section 4)	981	2	3	0
+FLT/spectralconv.ml	Analysis on the adeles (under section 4)	503	12	1	0
+FLT/locconstgroup.ml	Commutative algebra, general lemmas	231	1	0	0
+FLT/spectralsmooth.ml	Analysis on the adeles (under section 4)	108	2	1	0
+FLT/adelic_height_compact.ml	Class field theory, local fields	1263	5	8	0
+FLT/spectralcarrier.ml	Analysis on the adeles (under section 4)	182	2	0	0
+FLT/spectralcusp.ml	Analysis on the adeles (under section 4)	82	2	0	0
+FLT/sigmaadelic.ml	Analysis on the adeles (under section 4)	215	3	4	0
+FLT/cuttrace.ml	Analysis on the adeles (under section 4)	68	1	0	0
+FLT/heckechar.ml	Class field theory, local fields	3726	22	35	3
+FLT/semilocal_ideles.ml	Class field theory, local fields	1258	3	4	0
+FLT/semilocalcomp.ml	Class field theory, local fields	180	7	0	0
+FLT/unitfactor.ml	Analysis on the adeles (under section 4)	159	2	0	0
+FLT/gl2conjcells.ml	Analysis on the adeles (under section 4)	155	6	5	1
+FLT/adelickernel.ml	Analysis on the adeles (under section 4)	65	1	0	0
+FLT/twistednormclass.ml	Analysis on the adeles (under section 4)	70	0	0	0
+FLT/oddvanishing.ml	Analysis on the adeles (under section 4)	109	0	3	0
+FLT/archoccurs.ml	Analysis on the adeles (under section 4)	56	0	0	0
+FLT/localgl2hecke.ml	Analysis on the adeles (under section 4)	250	6	1	0
+FLT/lsxi.ml	Analysis on the adeles (under section 4)	53	2	0	0
+FLT/glinfadeleopen.ml	Analysis on the adeles (under section 4)	197	0	0	0
+FLT/archsmooth.ml	Analysis on the adeles (under section 4)	2297	0	5	0
+FLT/spectralleaves.ml	Analysis on the adeles (under section 4)	4481	4	0	0
+FLT/exactfundomain.ml	Modular forms, Hecke algebras	325	2	0	0
+FLT/idelecharnorm.ml	Class field theory, local fields	335	2	0	0
+FLT/spectralcuspops.ml	Analysis on the adeles (under section 4)	4598	14	0	0
+FLT/siegelvolume.ml	Analysis on the adeles (under section 4)	2159	3	2	1
+FLT/spectralcuspfd.ml	Analysis on the adeles (under section 4)	1276	3	0	0
+FLT/ratidele.ml	Class field theory, local fields	872	3	9	0
+FLT/cft_descent.ml	Class field theory, local fields	2107	0	22	0
+FLT/dirichletidele.ml	Class field theory, local fields	4255	9	3	0
+FLT/ltlines.ml	Section 4: the six steps	90	0	0	0
+FLT/cfunspectral.ml	Analysis on the adeles (under section 4)	442	0	13	0
+FLT/cfunspecop.ml	Analysis on the adeles (under section 4)	411	4	8	0
+FLT/cfunhaarint.ml	Analysis on the adeles (under section 4)	44	2	0	0
+FLT/cbd_hs_defs.ml	Section 4: the six steps	131	0	0	0
+FLT/realmatrices.ml	Commutative algebra, general lemmas	68	0	7	0
+FLT/archcentrhaar.ml	Analysis on the adeles (under section 4)	784	0	18	0
+FLT/archorbreal.ml	Analysis on the adeles (under section 4)	741	0	18	0
+FLT/haargl2.ml	Analysis on the adeles (under section 4)	2460	3	0	0
+FLT/archgl2.ml	Analysis on the adeles (under section 4)	785	3	0	0
+FLT/archorbsplit.ml	Analysis on the adeles (under section 4)	3999	0	79	0
+FLT/archcasimir.ml	Analysis on the adeles (under section 4)	11380	2	45	0
+FLT/archabel.ml	Analysis on the adeles (under section 4)	1093	0	0	0
+FLT/adele_glhaar.ml	Analysis on the adeles (under section 4)	4451	9	14	0
+FLT/archwhitney.ml	Analysis on the adeles (under section 4)	2634	0	0	0
+FLT/archrealise.ml	Analysis on the adeles (under section 4)	3438	0	31	0
+FLT/paramintegral.ml	Commutative algebra, general lemmas	48	0	2	0
+FLT/moebiusint.ml	Commutative algebra, general lemmas	139	10	0	0
+FLT/archpairing.ml	Analysis on the adeles (under section 4)	5279	2	12	0
+FLT/archcasimirmatch.ml	Analysis on the adeles (under section 4)	725	0	1	0
+FLT/cbd_real_defs.ml	Section 4: the six steps	181	0	0	0
+FLT/cbd_inert_defs.ml	Section 4: the six steps	115	0	0	0
+FLT/cbd_defs.ml	Section 4: the six steps	2120	0	1	0
+FLT/cuspgeneral.ml	Analysis on the adeles (under section 4)	25	1	0	0
+FLT/adele_l2box.ml	Analysis on the adeles (under section 4)	5458	0	0	0
+FLT/cuspdescent.ml	Analysis on the adeles (under section 4)	3600	0	46	0
+FLT/cuspheckedescent.ml	Analysis on the adeles (under section 4)	2491	0	28	0
+FLT/mf_weightone.ml	Modular forms, Hecke algebras	621	0	0	0
+FLT/ltresidual.ml	Section 4: the six steps	6133	0	84	0
+FLT/ltcentralchar.ml	Section 4: the six steps	1422	0	22	0
+FLT/cft_artin.ml	Class field theory, local fields	1025	0	3	0
+FLT/cft_local.ml	Class field theory, local fields	831	1	1	0
+FLT/localunitnorm.ml	Class field theory, local fields	2997	0	10	0
+FLT/cft_local_odd.ml	Class field theory, local fields	2579	5	13	0
+FLT/torusfe.ml	Analysis on the adeles (under section 4)	550	0	2	0
+FLT/linepoisson.ml	Analysis on the adeles (under section 4)	469	0	3	0
+FLT/artinabelian.ml	Class field theory, local fields	69	1	0	0
+FLT/ltdihedralgalois.ml	Section 4: the six steps	2602	0	32	0
+FLT/heckecharartin.ml	Section 4: the six steps	2443	0	28	0
+ANT/infinite_places_lemmas.ml	Library directories other than `Elliptic/`	31	0	1	0
+FLT/ltcuberoots.ml	Section 4: the six steps	1130	0	16	0
+FLT/measureconv.ml	Analysis on the adeles (under section 4)	602	15	3	0
+FLT/adelicinversion.ml	Analysis on the adeles (under section 4)	6108	4	1	0
+FLT/shapepoisson.ml	Analysis on the adeles (under section 4)	5948	0	6	0
+FLT/latticepoisson.ml	Analysis on the adeles (under section 4)	7261	2	0	0
+FLT/adelicdual.ml	Analysis on the adeles (under section 4)	559	4	0	0
+FLT/adelicpoissonsum.ml	Analysis on the adeles (under section 4)	5122	1	0	0
+FLT/adelicpoissonsb.ml	Analysis on the adeles (under section 4)	3506	11	63	0
+FLT/thetadatum.ml	Section 4: the six steps	491	0	0	0
+FLT/thetasum.ml	Section 4: the six steps	1964	0	51	0
+FLT/idelenormone.ml	Class field theory, local fields	30	2	1	1
+FLT/idelefundomain.ml	Class field theory, local fields	2569	4	3	1
+FLT/quadideles.ml	Section 4: the six steps	2277	0	43	0
+FLT/thetaaverage.ml	Section 4: the six steps	1768	0	43	0
+FLT/thetalift.ml	Section 4: the six steps	3605	0	72	0
+FLT/thetahecke.ml	Section 4: the six steps	3374	0	53	0
+FLT/thetawhittaker.ml	Section 4: the six steps	4467	0	72	0
+FLT/thetasiegel.ml	Section 4: the six steps	3348	0	43	0
+FLT/idele_haarexist.ml	Class field theory, local fields	1331	0	0	0
+FLT/funspanbasis.ml	Analysis on the adeles (under section 4)	253	0	4	0
+FLT/archtestconv.ml	Analysis on the adeles (under section 4)	3921	1	0	0
+FLT/cuspcyclic.ml	Analysis on the adeles (under section 4)	235	1	0	0
+FLT/archmaxcompact.ml	Analysis on the adeles (under section 4)	655	0	0	0
+FLT/cuspconvolution.ml	Analysis on the adeles (under section 4)	91	4	0	0
+FLT/spectralcuspadj.ml	Analysis on the adeles (under section 4)	4103	4	0	0
+FLT/spectralcuspintegral.ml	Analysis on the adeles (under section 4)	2583	3	48	0
+FLT/convantiinvol.ml	Analysis on the adeles (under section 4)	1552	0	31	0
+FLT/convslabhaar.ml	Analysis on the adeles (under section 4)	1121	0	23	0
+FLT/convslabassembly.ml	Analysis on the adeles (under section 4)	751	0	10	0
+FLT/convlevelcore.ml	Analysis on the adeles (under section 4)	1392	0	19	0
+FLT/thetarealization.ml	Section 4: the six steps	1234	0	15	0
+FLT/weildatum.ml	Section 4: the six steps	353	0	0	0
+FLT/tatelocal_psi.ml	Analysis on the adeles (under section 4)	829	3	0	0
+FLT/tatelocal_conductor.ml	Analysis on the adeles (under section 4)	103	14	0	0
+FLT/thetakernel.ml	Section 4: the six steps	371	0	0	0
+FLT/weillattice.ml	Section 4: the six steps	2653	0	62	0
+FLT/weilfourier.ml	Section 4: the six steps	3826	0	72	0
+FLT/tatelocal_level.ml	Analysis on the adeles (under section 4)	1358	2	0	0
+FLT/tatelocal_selfdual.ml	Analysis on the adeles (under section 4)	1828	5	0	0
+FLT/tatelocal_zetaone.ml	Analysis on the adeles (under section 4)	278	2	0	0
+FLT/tatelocal_gauss.ml	Analysis on the adeles (under section 4)	570	3	0	0
+FLT/tatelocal_psitrace.ml	Analysis on the adeles (under section 4)	2092	3	0	0
+ANT/dedekind_absolute_lemmas.ml	Library directories other than `Elliptic/`	45	0	1	0
+FLT/weilfibre.ml	Section 4: the six steps	4258	0	67	0
+Multivariate/complex_ring_lemmas.ml	Library directories other than `Elliptic/`	19	0	1	0
+FLT/weilplaces.ml	Section 4: the six steps	2717	0	42	0
+FLT/thetaplaces.ml	Section 4: the six steps	1270	0	32	0
+FLT/thetainfinite.ml	Section 4: the six steps	1500	0	19	0
+FLT/weilconst.ml	Section 4: the six steps	4924	0	77	0
+FLT/weilrep.ml	Section 4: the six steps	3293	0	70	0
+FLT/weilvectors.ml	Section 4: the six steps	3006	0	49	0
+FLT/archseedc1.ml	Analysis on the adeles (under section 4)	1123	3	4	0
+FLT/weilarch.ml	Section 4: the six steps	1599	0	42	0
+FLT/thetaaction.ml	Section 4: the six steps	1673	0	40	0
+FLT/thetalevel.ml	Section 4: the six steps	2091	0	45	0
+FLT/thetalocalhecke.ml	Section 4: the six steps	2564	0	43	0
+FLT/thetabounds.ml	Section 4: the six steps	3409	0	80	0
+FLT/thetaweylfinite.ml	Section 4: the six steps	4239	0	62	0
+FLT/thetaweyl.ml	Section 4: the six steps	2418	0	25	0
+FLT/thetapoisson.ml	Section 4: the six steps	2191	0	41	0
+FLT/thetadihedral.ml	Section 4: the six steps	111	0	1	0
+FLT/ltdihedralform.ml	Section 4: the six steps	587	0	7	0
+FLT/cbd_tower.ml	Section 4: the six steps	1502	0	20	0
+FLT/cbd_tower_join.ml	Section 4: the six steps	99	0	1	0
+FLT/cbd_gps_defs.ml	Section 4: the six steps	169	0	0	0
+FLT/adelicheckecoset.ml	Analysis on the adeles (under section 4)	212	1	6	0
+FLT/adeliclevelhecke.ml	Analysis on the adeles (under section 4)	250	6	4	0
+FLT/idelemaxcompact.ml	Class field theory, local fields	139	2	1	0
+FLT/measurel2hilbert.ml	Analysis on the adeles (under section 4)	837	0	23	0
+FLT/measurel2operator.ml	Analysis on the adeles (under section 4)	133	0	5	0
+FLT/spectralcuspliftconv.ml	Analysis on the adeles (under section 4)	487	5	8	0
+FLT/heckeseams.ml	Modular forms, Hecke algebras	117	3	1	0
+FLT/measurelp2.ml	Analysis on the adeles (under section 4)	1428	21	0	0
+FLT/cbd_hs_kernel.ml	Section 4: the six steps	1356	0	30	0
+FLT/cbd_gps_domain.ml	Section 4: the six steps	4468	0	82	0
+FLT/spectralcuspcosetsum.ml	Analysis on the adeles (under section 4)	387	1	3	0
+FLT/archsplittheta.ml	Analysis on the adeles (under section 4)	2146	0	10	0
+FLT/archsplitcouple.ml	Analysis on the adeles (under section 4)	1806	0	6	0
+FLT/archsplitfam.ml	Analysis on the adeles (under section 4)	451	0	2	0
+FLT/archsplitorbit.ml	Analysis on the adeles (under section 4)	4496	0	15	0
+FLT/archsplitrealconj.ml	Analysis on the adeles (under section 4)	398	0	1	0
+FLT/archsplitk3.ml	Analysis on the adeles (under section 4)	493	0	7	0
+FLT/adelicprincipalunit.ml	Analysis on the adeles (under section 4)	912	5	0	0
+FLT/convbiisotypic.ml	Analysis on the adeles (under section 4)	2615	0	49	0
+FLT/convcomm.ml	Analysis on the adeles (under section 4)	1775	1	21	0
+FLT/localbasechange.ml	Class field theory, local fields	685	3	1	0
+FLT/orbscalar.ml	Analysis on the adeles (under section 4)	894	7	16	0
+FLT/localhaar.ml	Analysis on the adeles (under section 4)	545	1	11	0
+FLT/cbd_gps_kernel.ml	Section 4: the six steps	6816	0	146	0
+FLT/cbd_stf_testfn.ml	Section 4: the six steps	6070	0	113	0
+FLT/cbd_gps_levels.ml	Section 4: the six steps	1683	0	38	0
+FLT/cbd_tower_bc.ml	Section 4: the six steps	731	0	7	0
+FLT/cbd_tower_bc_join.ml	Section 4: the six steps	91	0	1	0
+FLT/cbd_real_iwasawa.ml	Section 4: the six steps	1907	0	64	0
+FLT/cbd_real_twisted.ml	Section 4: the six steps	2257	0	59	0
+FLT/cbd_real_abel.ml	Section 4: the six steps	2058	0	48	0
+FLT/cbd_real_twistedorb.ml	Section 4: the six steps	4008	0	85	0
+FLT/cbd_real_orbell.ml	Section 4: the six steps	2451	0	49	0
+FLT/cbd_real_conv.ml	Section 4: the six steps	3693	0	79	0
+FLT/cbd_real_elliptic.ml	Section 4: the six steps	1186	0	16	0
+FLT/orbitalcover.ml	Analysis on the adeles (under section 4)	981	1	15	0
+FLT/twistedsum.ml	Analysis on the adeles (under section 4)	1564	2	28	0
+FLT/cbd_real_matching.ml	Section 4: the six steps	2359	0	44	0
+FLT/cbd_real_adelic.ml	Section 4: the six steps	7856	0	120	0
+FLT/casimirtranslate.ml	Analysis on the adeles (under section 4)	251	4	1	0
+FLT/adeliclevelarch.ml	Analysis on the adeles (under section 4)	94	1	1	0
+FLT/cbd_real_casimir.ml	Section 4: the six steps	4777	0	64	0
+FLT/cbd_chi3.ml	Section 4: the six steps	210	0	4	0
+FLT/cbd_gps_unit.ml	Section 4: the six steps	2815	0	45	0
+FLT/cbd_ann_defs.ml	Section 4: the six steps	63	0	0	0
+FLT/splitfibre.ml	Section 4: the six steps	1947	0	26	0
+FLT/cbd_split_tensor.ml	Section 4: the six steps	7032	0	96	0
+Multivariate/iterated_differences.ml	Library directories other than `Elliptic/`	141	0	4	0
+FLT/cbd_real_conv_assoc.ml	Section 4: the six steps	496	0	11	0
+FLT/cbd_split_tensors.ml	Section 4: the six steps	5088	0	95	0
+FLT/cbd_ann_cutoff.ml	Section 4: the six steps	5635	0	132	0
+FLT/cbd_twist_bc.ml	Section 4: the six steps	862	0	11	0
+FLT/cbd_twist.ml	Section 4: the six steps	3279	0	56	0
+FLT/cbd_end_real.ml	Section 4: the six steps	610	0	15	0
+FLT/cbd_real_partner.ml	Section 4: the six steps	2256	0	54	0
+FLT/haaropensub.ml	Analysis on the adeles (under section 4)	132	0	0	0
+FLT/cbd_orb_measure.ml	Section 4: the six steps	5472	0	93	0
+FLT/cbd_stf_convolution.ml	Section 4: the six steps	4283	0	67	0
+FLT/archcomplex.ml	Analysis on the adeles (under section 4)	171	1	4	0
+FLT/cbd_split_casimir.ml	Section 4: the six steps	1912	0	43	0
+FLT/cbd_split_arch.ml	Section 4: the six steps	4991	0	44	0
+FLT/cbd_split_arch_partner.ml	Section 4: the six steps	85	0	1	0
+FLT/cbd_real_flat_smooth.ml	Section 4: the six steps	851	0	16	0
+FLT/cbd_split_arch_accepted.ml	Section 4: the six steps	1229	0	21	0
+ANT/frobenius_congruence_lemmas.ml	Library directories other than `Elliptic/`	171	0	2	0
+FLT/cbd_aux_primes.ml	Section 4: the six steps	514	0	6	0
+FLT/cbd_aux_primes_folded.ml	Section 4: the six steps	42	0	1	0
+FLT/cfuncompactop.ml	Analysis on the adeles (under section 4)	1271	4	5	0
+FLT/twistedcutshift.ml	Analysis on the adeles (under section 4)	564	2	0	0
+FLT/oddvanishingnorm.ml	Analysis on the adeles (under section 4)	65	0	1	0
+FLT/cbd_rs_defs.ml	Section 4: the six steps	173	0	0	0
+FLT/cuspunfold.ml	Analysis on the adeles (under section 4)	1938	0	25	0
+FLT/idelespart.ml	Class field theory, local fields	643	5	12	0
+FLT/idelespart2.ml	Class field theory, local fields	1752	1	12	0
+FLT/idelespart3.ml	Class field theory, local fields	3289	3	19	0
+Modular/horocycle_coefficients.ml	Library directories other than `Elliptic/`	2495	0	99	0
+Modular/hecke_mean_square.ml	Library directories other than `Elliptic/`	3576	0	39	0
+FLT/cbd_fib_conjugate.ml	Section 4: the six steps	4619	0	69	0
+FLT/cbd_stf_twisted.ml	Section 4: the six steps	2130	0	42	0
+FLT/cbd_split_transport.ml	Section 4: the six steps	1353	0	36	0
+FLT/cbd_descent_levels.ml	Section 4: the six steps	2166	0	26	0
+FLT/localgl2iwahori.ml	Section 4: the six steps	3571	0	54	0
+FLT/cbd_orb_normclass.ml	Section 4: the six steps	3432	0	66	0
+FLT/cbd_reg_vanish.ml	Section 4: the six steps	6556	0	105	0
+FLT/cbd_orb_integrable.ml	Section 4: the six steps	4988	0	78	0
+FLT/fundomain_unfold.ml	Section 4: the six steps	1720	0	22	0
+FLT/cbd_orb_unfold.ml	Section 4: the six steps	8550	0	60	0
+FLT/cbd_orb_characters.ml	Section 4: the six steps	2441	0	42	0
+FLT/cbd_orb_matalgebra.ml	Section 4: the six steps	745	0	9	0
+FLT/cbd_orb_localglobal.ml	Section 4: the six steps	4098	0	51	0
+FLT/basechangeresidue.ml	Class field theory, local fields	1034	3	3	1
+FLT/basechangetensor.ml	Class field theory, local fields	1714	2	0	0
+FLT/higher_unit_norms.ml	Class field theory, local fields	1665	4	0	0
+FLT/tatelocal_normcond.ml	Analysis on the adeles (under section 4)	193	3	0	0
+FLT/basechangenorm.ml	Class field theory, local fields	1670	1	17	1
+FLT/basechangeinert.ml	Class field theory, local fields	2997	3	26	3
+FLT/cbd_inert_place.ml	Section 4: the six steps	1359	0	18	0
+FLT/cbd_orb_good.ml	Section 4: the six steps	4245	0	59	0
+FLT/cbd_inert_orbits.ml	Section 4: the six steps	4563	0	54	0
+FLT/cbd_inert_hecke.ml	Section 4: the six steps	4751	0	59	0
+FLT/cbd_inert_elliptic.ml	Section 4: the six steps	2586	0	41	0
+FLT/cbd_inert_hyperbolic.ml	Section 4: the six steps	5784	0	126	0
+FLT/cbd_inert_matching.ml	Section 4: the six steps	2503	0	32	0
+FLT/cbd_split_corollaries.ml	Section 4: the six steps	3325	0	51	0
+FLT/cbd_bad_defs.ml	Section 4: the six steps	169	0	0	0
+FLT/cbd_bad_localpair.ml	Section 4: the six steps	2165	0	33	0
+FLT/cbd_bad_root.ml	Section 4: the six steps	3103	0	56	0
+FLT/cbd_bad_normclass.ml	Section 4: the six steps	1925	0	31	0
+FLT/cbd_orb_twisted_compact.ml	Section 4: the six steps	5064	0	73	0
+FLT/cbd_orb_adelic.ml	Section 4: the six steps	15229	0	152	0
+FLT/cbd_orb_torus.ml	Section 4: the six steps	3081	0	43	0
+FLT/cbd_orb_volume.ml	Section 4: the six steps	14539	0	133	0
+FLT/cbd_orb_elliptic.ml	Section 4: the six steps	1216	0	10	0
+FLT/cbd_seed_frob.ml	Section 4: the six steps	1057	0	13	0
+FLT/cbd_ann_radial.ml	Section 4: the six steps	2112	0	75	0
+FLT/cbd_ann_smear.ml	Section 4: the six steps	877	0	17	0
+FLT/cbd_ann_approx_unit.ml	Section 4: the six steps	2291	0	26	0
+FLT/cbd_ann_selberg.ml	Section 4: the six steps	5928	0	122	0
+FLT/cbd_fib_table.ml	Section 4: the six steps	1397	0	20	0
+FLT/cbd_a1_lift.ml	Section 4: the six steps	2316	0	42	0
+FLT/cbd_a1_dihedral.ml	Section 4: the six steps	529	0	2	0
+FLT/cbd_a1_weilcasimir.ml	Section 4: the six steps	1702	0	43	0
+FLT/cbd_a1_casimir.ml	Section 4: the six steps	8872	0	191	0
+FLT/cbd_a1_theta_form.ml	Section 4: the six steps	206	0	1	0
+FLT/cbd_seed_class.ml	Section 4: the six steps	3325	0	53	0
+FLT/cbd_split_k3_join.ml	Section 4: the six steps	190	0	4	0
+FLT/cbd_real_wave.ml	Section 4: the six steps	611	0	14	0
+FLT/cbd_real_wavekernel.ml	Section 4: the six steps	2231	0	43	0
+FLT/cbd_ann_complex.ml	Section 4: the six steps	5832	0	115	0
+FLT/cbd_split_arch_wave.ml	Section 4: the six steps	1134	0	18	0
+FLT/cbd_split_arch_casimir.ml	Section 4: the six steps	1570	0	16	0
+FLT/cbd_descent_casimir.ml	Section 4: the six steps	645	0	8	0
+FLT/cbd_rs_orthtranslates.ml	Section 4: the six steps	3330	0	49	0
+FLT/cbd_rs_parseval.ml	Section 4: the six steps	6413	0	80	0
+FLT/cbd_rs_whittaker.ml	Section 4: the six steps	1706	0	39	0
+FLT/cbd_stf_action.ml	Section 4: the six steps	9793	0	126	0
+FLT/cbd_stf_translate.ml	Section 4: the six steps	1580	0	16	0
+FLT/cbd_rs_localwhittaker.ml	Section 4: the six steps	1352	0	30	0
+FLT/cbd_rs_unramified.ml	Section 4: the six steps	3294	0	51	0
+FLT/cbd_hs_inner.ml	Section 4: the six steps	2303	0	64	0
+FLT/cbd_hs_findim.ml	Section 4: the six steps	1640	0	23	0
+FLT/cbd_gps_kernel_folded.ml	Section 4: the six steps	346	0	10	0
+FLT/unipotentslice.ml	Analysis on the adeles (under section 4)	1680	3	9	0
+FLT/cbd_gps_slice.ml	Section 4: the six steps	8793	0	58	0
+FLT/cbd_gps_decay.ml	Section 4: the six steps	7937	0	134	0
+FLT/cbd_gps_class.ml	Section 4: the six steps	2414	0	30	0
+FLT/cbd_rs_cutoff.ml	Section 4: the six steps	3791	0	39	0
+FLT/cbd_end_level.ml	Section 4: the six steps	5257	0	92	0
+FLT/cbd_hs_compact.ml	Section 4: the six steps	1299	0	32	0
+FLT/cbd_hs_trace.ml	Section 4: the six steps	2157	0	14	0
+FLT/cbd_stf_operator.ml	Section 4: the six steps	2400	0	37	0
+FLT/cbd_stf_forms.ml	Section 4: the six steps	3867	0	50	0
+FLT/cbd_stf_trace.ml	Section 4: the six steps	1970	0	21	0
+Library/symmetric_sums_lemmas.ml	Library directories other than `Elliptic/`	117	0	3	0
+FLT/cbd_ann_algebra.ml	Section 4: the six steps	390	0	13	0
+FLT/cbd_ann_finite.ml	Section 4: the six steps	2930	0	50	0
+FLT/cbd_reg_eigen.ml	Section 4: the six steps	7624	0	107	0
+FLT/cbd_lp_class.ml	Section 4: the six steps	2710	0	23	0
+FLT/cbd_ann_companion.ml	Section 4: the six steps	2808	0	65	0
+FLT/adelehaarscale.ml	Analysis on the adeles (under section 4)	354	0	0	0
+FLT/cbd_ann_kernel.ml	Section 4: the six steps	1455	0	29	0
+FLT/cbd_ann_finite_kernel.ml	Section 4: the six steps	2300	0	29	0
+FLT/cbd_ann_horocycle_principal.ml	Section 4: the six steps	2329	0	26	0
+FLT/cbd_ann_companion_kernel.ml	Section 4: the six steps	4312	0	98	0
+FLT/cbd_ann_spherical.ml	Section 4: the six steps	4822	0	81	0
+FLT/cbd_aux_generic.ml	Section 4: the six steps	1063	0	28	0
+Library/endomorphism_algebras.ml	Library directories other than `Elliptic/`	6443	0	61	0
+FLT/cbd_stf_doublecoset.ml	Section 4: the six steps	1851	0	18	0
+FLT/cbd_split_above.ml	Section 4: the six steps	2689	0	37	0
+FLT/cbd_split_transport_pure.ml	Section 4: the six steps	1149	0	20	0
+FLT/cbd_descent_trace.ml	Section 4: the six steps	2495	0	48	0
+FLT/cbd_descent_tensor.ml	Section 4: the six steps	2728	0	26	0
+FLT/cbd_bad_descent.ml	Section 4: the six steps	2662	0	40	0
+FLT/cbd_bad_quat.ml	Section 4: the six steps	3132	0	57	0
+FLT/cbd_bad_orbcalc.ml	Section 4: the six steps	4078	0	34	0
+FLT/cbd_bad_slice.ml	Section 4: the six steps	6749	0	68	0
+FLT/cbd_bad_matchreg.ml	Section 4: the six steps	3394	0	28	0
+FLT/cbd_bad_matchcentral.ml	Section 4: the six steps	1644	0	11	0
+FLT/cbd_bad_eulerpoincare.ml	Section 4: the six steps	3792	0	65	0
+FLT/cbd_bad_matchquat.ml	Section 4: the six steps	4601	0	32	0
+FLT/cbd_bad_matchnonsplit.ml	Section 4: the six steps	873	0	10	0
+FLT/cbd_descent_local.ml	Section 4: the six steps	1609	0	22	0
+FLT/cbd_stf_twisted_member.ml	Section 4: the six steps	1428	0	19	0
+FLT/cbd_stf_twisted_kernel.ml	Section 4: the six steps	1611	0	24	0
+FLT/cbd_stf_twisted_spectral.ml	Section 4: the six steps	1982	0	15	0
+Multivariate/exponential_sums.ml	Library directories other than `Elliptic/`	1917	0	27	0
+FLT/cbd_sep.ml	Section 4: the six steps	152	0	2	0
+FLT/cbd_split_section.ml	Section 4: the six steps	1723	0	17	0
+FLT/cbd_lp_unique.ml	Section 4: the six steps	1770	0	16	0
+FLT/cbd_lp_pullback.ml	Section 4: the six steps	501	0	14	0
+FLT/cbd_lp_transport.ml	Section 4: the six steps	3152	0	31	0
+FLT/cbd_lp_partner.ml	Section 4: the six steps	1727	0	24	0
+FLT/cbd_ann_lower.ml	Section 4: the six steps	2927	0	59	0
+FLT/cbd_real_wavezero.ml	Section 4: the six steps	257	0	6	0
+FLT/cbd_ann_horocycle_real.ml	Section 4: the six steps	762	0	7	0
+FLT/cbd_ann_lower_kernel.ml	Section 4: the six steps	4452	0	65	0
+FLT/cbd_cmp_lower.ml	Section 4: the six steps	4711	0	78	0
+FLT/cbd_cmp_regular.ml	Section 4: the six steps	4602	0	59	0
+FLT/cbd_cmp_family_star.ml	Section 4: the six steps	2198	0	38	0
+FLT/cbd_cmp_sep_n.ml	Section 4: the six steps	4931	0	77	0
+FLT/cbd_cmp_tables_leaves.ml	Section 4: the six steps	2410	0	41	0
+FLT/cbd_cmp_tables.ml	Section 4: the six steps	5259	0	83	0
+FLT/cbd_rs_unfold.ml	Section 4: the six steps	7478	0	69	0
+FLT/cbd_rs_lattice.ml	Section 4: the six steps	10875	0	180	0
+FLT/cbd_rs_eisenstein.ml	Section 4: the six steps	4474	0	116	0
+FLT/cbd_rs_eisbound.ml	Section 4: the six steps	2933	0	60	0
+FLT/cbd_rs_orthogonal.ml	Section 4: the six steps	1494	0	18	0
+FLT/adelic_maxcompact_haar.ml	Section 4: the six steps	1702	0	16	0
+FLT/cbd_rs_whittaker_base.ml	Section 4: the six steps	1199	0	24	0
+FLT/cbd_rs_casimir.ml	Section 4: the six steps	2777	0	59	0
+FLT/cbd_rs_arch.ml	Section 4: the six steps	4446	0	72	0
+FLT/cbd_rs_compactintegral.ml	Section 4: the six steps	2931	0	49	0
+FLT/cbd_rs_euler.ml	Section 4: the six steps	1872	0	27	0
+Multivariate/euler_factors.ml	Library directories other than `Elliptic/`	362	0	11	0
+FLT/cbd_rs_localseries.ml	Section 4: the six steps	149	0	1	0
+FLT/cbd_rs_torusintegrals.ml	Section 4: the six steps	8657	0	130	0
+FLT/cbd_rs_unfold_converse.ml	Section 4: the six steps	3048	0	28	0
+FLT/cbd_rs_zeta.ml	Section 4: the six steps	7783	0	57	0
+FLT/cbd_rs_factorization.ml	Section 4: the six steps	2386	0	27	0
+FLT/cbd_rs_archbound.ml	Section 4: the six steps	1238	0	22	0
+FLT/cbd_rs_inequality.ml	Section 4: the six steps	442	0	5	0
+FLT/cbd_seed.ml	Section 4: the six steps	1446	0	20	0
+FLT/cbd_rs_orth.ml	Section 4: the six steps	222	0	3	0
+FLT/cbd_fib_fibre.ml	Section 4: the six steps	4387	0	78	0
+FLT/cbd_descent_invariant.ml	Section 4: the six steps	812	0	13	0
+FLT/cbd_descent_star.ml	Section 4: the six steps	985	0	10	0
+FLT/mf_newform_li.ml	Modular forms, Hecke algebras	153	0	3	0
+FLT/artincoeff.ml	Analysis on the adeles (under section 4)	1264	2	5	0
+FLT/dseulerfe.ml	Galois representations, Galois cohomology	2876	1	0	0
+FLT/gl2f3induced.ml	Section 4: the six steps	833	0	4	0
+FLT/inducedinertia.ml	Galois representations, Galois cohomology	1267	0	0	0
+FLT/artinlmul.ml	Analysis on the adeles (under section 4)	3859	3	6	0
+FLT/artinlinduced.ml	Analysis on the adeles (under section 4)	3329	1	0	0
+FLT/artinidele.ml	Section 4: the six steps	745	0	19	0
+FLT/idelenormint.ml	Section 4: the six steps	74	2	1	1
+FLT/tateglobal_zeta.ml	Section 4: the six steps	2282	0	33	0
+FLT/tateglobal_standard.ml	Section 4: the six steps	3988	0	50	0
+FLT/tateglobal_euler.ml	Section 4: the six steps	2382	0	22	0
+FLT/artinfe.ml	Section 4: the six steps	1430	0	14	0
+FLT/inducedtame.ml	Galois representations, Galois cohomology	690	0	0	0
+FLT/artinltwist.ml	Analysis on the adeles (under section 4)	7702	0	102	0
+FLT/dstamelevel.ml	Galois representations, Galois cohomology	4548	2	68	0
+FLT/dstamefam.ml	Galois representations, Galois cohomology	374	2	4	0
+FLT/ltwt1assembly.ml	Section 4: the six steps	352	0	5	0
+FLT/lthltreduction.ml	Section 4: the six steps	322	0	0	0
+FLT/ltweightoneform.ml	Section 4: the six steps	904	0	14	0
+FLT/ltheckechar.ml	Section 4: the six steps	1714	2	28	0
+FLT/ltdescentweight.ml	Section 4: the six steps	1900	0	28	0
+FLT/lte3rep.ml	Section 4: the six steps	357	3	4	0
+FLT/ltstar.ml	Section 4: the six steps	1301	0	26	0
+FLT/ltheckepointwise.ml	Section 4: the six steps	1211	0	16	0
+Modular/harmonic_weight_one.ml	Library directories other than `Elliptic/`	2906	0	71	0
+FLT/ltcasimirlaplace.ml	Section 4: the six steps	1617	1	39	0
+Modular/horocycle_decay.ml	Library directories other than `Elliptic/`	2039	0	33	0
+Modular/maass_forms.ml	Library directories other than `Elliptic/`	3840	0	142	0
+Modular/maass_holomorphic.ml	Library directories other than `Elliptic/`	3169	0	51	0
+FLT/ltclassicalform.ml	Section 4: the six steps	1206	0	16	0
+FLT/ltlinesproof.ml	Section 4: the six steps	1130	0	12	0
+FLT/ltdescentjoin.ml	Section 4: the six steps	40	0	0	0
+FLT/mf_eigennormal.ml	Modular forms, Hecke algebras	180	0	1	0
+FLT/rds_weightraise.ml	Section 4: the six steps	1912	0	18	0
+FLT/rds_ltresidual.ml	Section 4: the six steps	202	0	1	0
+FLT/ltgaloisrepjoin.ml	Section 4: the six steps	58	0	0	0
+FLT/mg_s_ltdata.ml	Section 4: the six steps	1544	0	12	0
+FLT/mg_s_ltjoin.ml	Section 4: the six steps	1478	1	6	1
+FLT/ml_aut_coeffquot.ml	Section 4: the six steps	1984	0	25	0
+FLT/gl2_torus_modules.ml	Section 4: the six steps	6164	0	62	0
+FLT/gl2_torus_rational.ml	Section 4: the six steps	678	0	6	0
+FLT/gl2_torus_lattices.ml	Section 4: the six steps	274	0	6	0
+FLT/gl2_torus_spherical.ml	Section 4: the six steps	3230	0	20	0
+FLT/gl2_torus_principal.ml	Section 4: the six steps	4757	0	39	0
+FLT/gl2_torus_types.ml	Section 4: the six steps	1479	0	18	0
+FLT/mg_s_propd.ml	Section 4: the six steps	675	0	10	0
+FLT/mg_s_excl3.ml	Section 4: the six steps	1475	0	22	0
+FLT/mg_s_propd_two.ml	Section 4: the six steps	881	0	14	0
+FLT/mg_s_ratlib.ml	Section 4: the six steps	2278	0	45	0
+FLT/mg_s_rational.ml	Section 4: the six steps	3376	0	59	0
+FLT/mg_s_rings.ml	Section 4: the six steps	1265	0	45	0
+FLT/mg_s_quot2.ml	Section 4: the six steps	2017	0	22	0
+FLT/mg_s_excl2.ml	Section 4: the six steps	1169	0	12	0
+FLT/mg_s_theoremt.ml	Section 4: the six steps	259	0	6	0
+FLT/mg_s_rm.ml	Section 4: the six steps	196	0	2	0
+FLT/mg_s_tensor.ml	Section 4: the six steps	3950	0	76	0
+FLT/mg_s_tensor_maps.ml	Section 4: the six steps	468	0	4	0
+FLT/mg_s_box.ml	Section 4: the six steps	863	0	17	0
+FLT/mg_s_rmjoin.ml	Section 4: the six steps	169	0	1	0
+FLT/ml_q_rmtype.ml	Section 4: the six steps	556	0	8	0
+FLT/mg_ribet_join.ml	Section 8: level lowering	322	2	3	0
+FLT/fermat_reduction_sqf.ml	Sections 1 to 3: reduction, Frey curve, switch	496	0	4	0
+FLT/fermat_last_theorem.ml	Sections 1 to 3: reduction, Frey curve, switch	84	2	1	1

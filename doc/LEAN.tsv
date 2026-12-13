@@ -1,0 +1,30 @@
+what is counted in the Lean proof	number	how it is counted
+theorem files	29511	files Theorems/Thm_*.lean
+definition modules	1450	files Definitions/*.lean
+theorems whose name begins with ModularCurve	7711	file names Thm_ModularCurve_*.lean
+theorems whose name begins with AlgebraicGeometry	3322	file names Thm_AlgebraicGeometry_*.lean
+theorems whose name begins with CerednikDrinfeld	2376	file names Thm_CerednikDrinfeld_*.lean
+theorems whose name begins with AutomorphicForm	2336	file names Thm_AutomorphicForm_*.lean
+theorems whose name begins with AlgebraicCurve	1577	file names Thm_AlgebraicCurve_*.lean
+theorems whose name begins with LanglandsTunnell	1543	file names Thm_LanglandsTunnell_*.lean
+theorems whose name begins with WeierstrassCurve	1003	file names Thm_WeierstrassCurve_*.lean
+theorems whose name begins with GoodReductionJacobian	674	file names Thm_GoodReductionJacobian_*.lean
+theorems whose name begins with HopfAlgebra	333	file names Thm_HopfAlgebra_*.lean
+theorems whose name begins with QuaternionAlgebra	302	file names Thm_QuaternionAlgebra_*.lean
+theorems whose name begins with MvFormalGroup	166	file names Thm_MvFormalGroup_*.lean
+theorems whose name begins with PDivisibleGroup	138	file names Thm_PDivisibleGroup_*.lean
+theorems whose name begins with FreyPackage	59	file names Thm_FreyPackage_*.lean
+definition modules with the word Scheme	236	search for the word in each module
+theorems ModularCurve.. whose statement has the word Scheme	1021	search behind the word theorem in each file
+theorems AlgebraicGeometry.. whose statement has the word Scheme	3145	search behind the word theorem in each file
+theorems GoodReductionJacobian.. whose statement has the word Scheme	671	search behind the word theorem in each file
+theorems with Converse in the name	174	file names, letters of either case
+theorems with RankinSelberg in the name	360	file names, letters of either case
+theorems with Shimura in the name	36	file names, letters of either case
+theorems with Neron in the name	477	file names, letters of either case
+theorems with MordellWeil in the name	0	file names, letters of either case
+theorems with Dieudonne in the name	47	file names, letters of either case
+theorems with Honda in the name	34	file names, letters of either case
+theorems with PoitouTate in the name	0	file names, letters of either case
+theorems with UniversalDeformation in the name	0	file names, letters of either case
+theorems with Theta in the name	282	file names, letters of either case

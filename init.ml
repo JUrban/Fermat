@@ -1,0 +1,21 @@
+(* ========================================================================= *)
+(* Fermat's Last Theorem in HOL Light: load the proof as HOL Light starts.   *)
+(*                                                                           *)
+(* From the root directory of this repository:                               *)
+(*                                                                           *)
+(*   HOL_ML_PATH=$PWD/init.ml /path/to/hol-light/hol.sh                      *)
+(*                                                                           *)
+(* hol.sh then reads this file in the place of HOL Light's own start file    *)
+(* hol.ml: HOL Light is loaded first and then the proof (check.ml), before   *)
+(* the loop of the OCaml toplevel begins; when the load has ended, the       *)
+(* theorem is printed and the session is ready.                              *)
+(*                                                                           *)
+(* Why a second way to load: a load made in a running session, by the        *)
+(* phrase loadt "check.ml";; is one phrase of the toplevel's loop, and the   *)
+(* toplevel keeps the typing information of everything that a phrase loads   *)
+(* until that phrase has ended. A load made here is no phrase of the loop:   *)
+(* it needs much less memory, and it prints no value of the files it reads.  *)
+(* ========================================================================= *)
+
+#use "hol.ml";;
+loadt "check.ml";;

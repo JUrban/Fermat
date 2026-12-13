@@ -1,0 +1,112 @@
+THE TEST OF "NO SCHEME THEORY". The files of this repository: 2834; they define 3158 constants and types.
+
+T1  NAMES OF DEFINED CONSTANTS AND TYPES THAT HOLD A WORD OF THE VOCABULARY
+    words: scheme sheaf sheaves presheaf spec zariski stalk ringed etale fppf neron picard proj affine fibre_product fiber_product gluing morphism smooth proper formal_group dieudonne honda witt divisible_group hopf cartier
+    scheme           0  
+    sheaf            0  
+    sheaves          0  
+    presheaf         0  
+    spec            32  curve_speciality_index[curveadeles] ec_fspec[ectors] jzero_semistable_specialization[toricdichotomy] place_spec_d0_j[modcurve_placespecdef] place_spec_d0_j_pole[modcurve_placespecdef] place_spec_d0_jn[modcurve_placespecdef] place_spec_d0_jn_pole[modcurve_placespecdef] place_spec_d1[modcurve_placespecdef] place_spec_d2[modcurve_placespecdef] place_spec_d4[modcurve_placespecdef] place_spec_d5[modcurve_placespecdef] place_spec_d6_frobenius[modcurve_placespecdef] place_spec_d6_inertia[modcurve_placespecdef] place_spec_d7_dict_infty[modcurve_placespecdef] place_spec_d7_dict_zero[modcurve_placespecdef] place_spec_has_coordinates[mg_x0model_defs] place_spec_is_cuspidal[modcurve_chartfst] place_spec_is_infty_side[modcurve_chartfst] place_spec_reduce_fst[modcurve_gluedata] place_spec_reduce_snd[modcurve_gluedata] place_spec_reduces_divisors[mg_x0model_defs] place_spec_sp_pic0_compat[modcurve_placespecdef] place_spec_strict_fst[modcurve_gluedata] place_spec_strict_snd[modcurve_gluedata] place_spec_t_infty[modcurve_chartfst] place_specialization[modcurve_placespecdef] projective_special_linear_group[matrix_groups] special_linear_group[matrix_groups] spectrum_flat[spectralcusp] spectrum_pairing[spectralcusp] spectrum_to_carrier[spectralcusp] spectrum_weight[spectralcarrier]
+    zariski          0  
+    stalk            0  
+    ringed           0  
+    etale            0  
+    fppf             0  
+    neron            0  
+    picard           0  
+    proj            11  character_component_proj[ribbon] charproj[mf_character] cuspidal_projline[cohshapiroind] ec_proj[ecaddlaws] gamma0_hecke_proj[mf_heckeproj] gamma0_hecke_proj_gen[mf_heckeproj] group_dimension_shift_projection[group_cohomology] hecke_local_projection[heckelocal] module_fitting_projection[ml_aut_cut_alg] projective_general_linear_group[matrix_groups] projective_module[flatness]
+    affine           6  gl2_affine_subgroup[gl2_central_sums] gl2_affine_sum[gl2_central_sums] gl2_affine_sums[gl2_central_sums] is_affine_geom_place[mf_fldefs] modular_affinebase_fin[modcurve_fibremodel] modular_affinebase_inf[modcurve_fibremodel]
+    fibre_product    1  fibre_product_ring[artinlocal]
+    fiber_product    0  
+    gluing           1  curve_gluing_group[curvegluedpic0]
+    morphism        25  algebra_homomorphism[algebras] algebra_isomorphism[algebras] component_chart_morphism[mg_cover_corr_defs] continuous_crossed_homomorphisms[contcohomology] continuous_group_homomorphisms[pfiniteness] crossed_homomorphisms[group_cohomology] curve_cover_automorphism[mg_cover_group_defs] curve_cover_coordinate_automorphism[mg_cover_k0] curve_cover_morphism[mg_cover_corr_defs] endomorphism_commutant[endomorphism_algebras] endomorphism_matrix_units[endomorphism_algebras] endomorphism_minimal_polynomial[linear_algebra] endomorphism_module[linear_algebra] endomorphism_subalgebra[endomorphism_algebras] group_module_homomorphism[group_cohomology] hopf_homomorphism[hopf] irreducible_endomorphisms[endomorphism_algebras] module_automorphism_group[modules] module_epimorphism[modules] module_homomorphism[modules] module_isomorphism[modules] module_monomorphism[modules] partial_homeomorphism[riemannsurface] powser_morphism[schlessinger] principal_crossed_homomorphisms[group_cohomology]
+    smooth          11  a1c_smooth[cbd_a1_casimir] arch_smooth_at[archadelic] cbd_ann_smooth[cbd_ann_cutoff] is_arch_smooth_at_complex[archcomplex] is_kf_smooth[spectralsmooth] prolong_tuple_smooth_local_ring_fst[mg_x0model_defs] prolong_tuple_smooth_local_ring_snd[mg_x0model_defs] smooth_compact_gl2c[archgl2] smooth_compact_gl2r[archgl2] smooth_cusp_realization_at[cusprealization] smooth_on[cinfinity]
+    proper           0  
+    formal_group     0  
+    dieudonne        0  
+    honda            0  
+    witt             0  
+    divisible_group   0  
+    hopf            17  hopf_algebra[hopf] hopf_cocommutative[hopf] hopf_conv[hopf] hopf_ideal[finflat] hopf_invariants[finflat] hopf_order[hopforders] hopf_point_action[finflat] hopf_point_group[hopf] hopf_points[hopf] hopf_quotient_antipode[finflat] hopf_quotient_comul[finflat] hopf_quotient_counit[finflat] hopf_tensor_antipode[finflat] hopf_tensor_comul[finflat] hopf_tensor_counit[finflat] hopf_translation[hopf] hopf_vanishing_ideal[finflat]
+    cartier          3  cartier_comul[hopf] cartier_ring[hopf] cartier_value_filtration[hopf_point_lifting]
+
+T2  THE WORDS IN THE TEXT OF THE FILES (comments included; case kept as listed)
+    'scheme'         in   20 files; outside comments in   0: 
+    'sheaf'          in    1 files; outside comments in   0: 
+    'sheaves'        in    1 files; outside comments in   0: 
+    'Zariski'        in    3 files; outside comments in   0: 
+    'stalk'          in    2 files; outside comments in   0: 
+    'locally ringed' in    1 files; outside comments in   0: 
+    'Neron'          in    8 files; outside comments in   0: 
+    'Picard scheme'  in    0 files; outside comments in   0: 
+    'Picard functor' in    0 files; outside comments in   0: 
+    'fppf'           in    0 files; outside comments in   0: 
+    'etale'          in    5 files; outside comments in   3: etalebasechangepoints_state.ml hopfreductionkernel.ml mg_hopf_kernel_two_c.ml
+    'Spec '          in    3 files; outside comments in   0: 
+    'Proj '          in    0 files; outside comments in   0: 
+    THE FILES, word by word (the words stand in comments):
+    'scheme': Algebra/hopf.ml FLT/finflat.ml FLT/fibreproducts.ml Elliptic/ecaddlocal.ml FLT/valuation_algebra_lemmas.ml FLT/twochart.ml FLT/twochartfibre.ml FLT/module_scalars_lemmas.ml FLT/smoothcurves.ml FLT/mg_pa_defs.ml FLT/fvectschemes.ml FLT/mg_pa_kernel.ml FLT/hopf_point_lifting.ml FLT/mg_lift_bundle3.ml FLT/flat_points_ramification.ml FLT/flat_unipotent_kummer.ml FLT/flat_unipotent_count.ml FLT/unipotentflat.ml FLT/mg_selmer_pair_inertia.ml FLT/cbd_a1_weilcasimir.ml
+    'sheaf': FLT/mg_lift_bundle2.ml
+    'sheaves': FLT/module_scalars_lemmas.ml
+    'Zariski': Algebra/nullstellensatz.ml FLT/curvebcalgclosed.ml FLT/fielddegree.ml
+    'stalk': FLT/twochartfibre.ml FLT/smoothcurves.ml
+    'locally ringed': FLT/fibreproducts.ml
+    'Neron': Elliptic/canheight.ml FLT/mg_ribet_jzero.ml FLT/mg_cover_parts.ml FLT/mg_ip_joins.ml FLT/mg_ip_core2.ml FLT/mg_ribet_stepp.ml FLT/mg_g8_close.ml FLT/fermat_reduction_sqf.ml
+    'etale': Algebra/completion.ml FLT/flatcases.ml FLT/etalebasechangepoints_state.ml FLT/hopfreductionkernel.ml FLT/mg_hopf_kernel_two_c.ml
+    'Spec ': FLT/fibreproducts.ml FLT/twochart.ml FLT/smoothcurves.ml
+    THE LETTERS scheme INSIDE A LONGER NAME, in files without the word: 4 files: FLT/chartringspan.ml (IGUSA_SCHEME_CHART_RING_LE_SPAN_COEFF_EMB_CHART_ALG); FLT/flatkummer.ml (FLT/fvectschemes.ml fvectschemes.ml); FLT/ml_p_flatweights.ml (FLT/fvectschemes.ml fvectschemes.ml); FLT/raynaud.ml (FLT/fvectschemes.ml fvectschemes.ml)
+    THE LETTERS scheme OUTSIDE COMMENTS: 3 files: FLT/flatkummer.ml (FLT/fvectschemes.ml); FLT/ml_p_flatweights.ml (FLT/fvectschemes.ml); FLT/raynaud.ml (FLT/fvectschemes.ml)
+
+T3  EVERY LINE WITH THE WORD scheme (all in comments), BY THE SENSE OF THE WORD
+    files with the word: 20
+    10 of the 20 files: the finite flat group schemes of the printed proofs, which are Hopf algebras here
+       Algebra/hopf.ml:2: (* Hopf algebras, affine and finite flat group schemes, and Cartier duality. *)
+       Algebra/hopf.ml:4: (* Hopf algebras and affine group schemes (Waterhouse, chapters 1 and 2): a  *)
+       Algebra/hopf.ml:12: (* 1.6), finite flat group schemes, free over a PID                          *)
+       Algebra/hopf.ml:35: (* Hopf algebras and affine group schemes (Waterhouse, chapters 1 and 2).    *)
+       Algebra/hopf.ml:4736: (* Base change of Hopf algebras, finite flat group schemes, and the          *)
+       Algebra/hopf.ml:4741: (* finite flat group scheme is a Hopf algebra that is finite and flat over   *)
+       Algebra/hopf.ml:5406: (* Finite flat group schemes: Hopf algebras that are finite (finitely        *)
+       FLT/finflat.ml:2: (* Finite flat group schemes as Hopf algebras. The Hopf core over a ring r,  *)
+       FLT/finflat.ml:65: (* action, through the constant group scheme (FLAT_GALOIS_MODULE_CONSTANT),  *)
+       FLT/finflat.ml:828: (* Tensor products of Hopf algebras, the products of group schemes. For Hopf *)
+       FLT/finflat.ml:8881: (* algebra module of the constant group scheme cgroup_ring r G is the free   *)
+       FLT/fvectschemes.ml:2: (* F-vector space schemes: the uniqueness of their Hopf orders.              *)
+       FLT/mg_pa_kernel.ml:2: (* Points in the kernel of reduction of a finite flat group scheme over      *)
+       FLT/hopf_point_lifting.ml:2: (* Lifting of points of group schemes killed by a prime p.                   *)
+       FLT/hopf_point_lifting.ml:14: (* finite flat group schemes killed by p (Invent. Math. 81 (1985), at level  *)
+       FLT/hopf_point_lifting.ml:2074: (* (multiplication by k on the group scheme). So if [k] is trivial, the      *)
+       FLT/flat_points_ramification.ml:3: (* finite flat group schemes killed by p over Z_p.                           *)
+       FLT/flat_unipotent_kummer.ml:41: (* is the Galois module of a finite flat group scheme over Z_p, then z has   *)
+       FLT/flat_unipotent_count.ml:14: (* which is the module of points of a finite flat group scheme over Z_p with *)
+       FLT/unipotentflat.ml:8: (* and which is the module of points of a finite flat group scheme over Z_p  *)
+       FLT/mg_selmer_pair_inertia.ml:34: (*   ml_p_flatconn.ml: a finite flat group scheme over Z_(q), q odd, has no  *)
+    4 of the 20 files: a comment of a cut-down file on theorems on schemes that the file no longer holds
+       FLT/fibreproducts.ml: the line under its head comment: none of 133 theorems of this file is kept;
+       FLT/fibreproducts.ml:13: (* spaces, not only schemes. The universal property for one test space is    *)
+       FLT/fibreproducts.ml:37: (* scheme when the charts are (FIBRE_GLUE_SCHEME). Hence schemes X and Y     *)
+       FLT/fibreproducts.ml:38: (* over an affine scheme Spec r have a fibre product X x_S Y which is a      *)
+       FLT/fibreproducts.ml:39: (* scheme (AFFINE_BASE_FIBRE_PRODUCT). Base changes compose                  *)
+       FLT/fibreproducts.ml:41: (* r_p / p r_p (FIELD_RESIDUE_FIELD), the fibre of an affine scheme over a   *)
+       FLT/fibreproducts.ml:49: (* form a scheme (WEIERSTRASS_CURVE_SCHEME). The curve maps to Spec r        *)
+       FLT/fibreproducts.ml:51: (* reduction mod m, exist and are schemes (WEIERSTRASS_BASE_CHANGE,          *)
+       FLT/twochart.ml: the line under its head comment: 16 of the 99 theorems of this file are kept.
+       FLT/twochart.ml:950: (* The two-chart scheme: Spec of the chart algebras {j} (INL) and {1/j}     *)
+       FLT/twochartfibre.ml: the line under its head comment: 4 of the 49 theorems of this file are kept.
+       FLT/twochartfibre.ml:6: (* INTEGRAL_SCHEME_AFFINE_SECTIONS_INTEGRALLY_CLOSED: on an integral scheme  *)
+       FLT/smoothcurves.ml: the line under its head comment: 1 of the 48 theorems of this file is kept.
+       FLT/smoothcurves.ml:5: (* Here X is an integral scheme, smooth of relative dimension 1 over Spec k  *)
+       FLT/smoothcurves.ml:26: (* Morphisms and places: a morphism of integral schemes sending the generic  *)
+    4 of the 20 files: a pointer to the files on schemes, which this repository lacks or holds cut down
+       Elliptic/ecaddlocal.ml:3: (* vocabulary of the scheme files, with the ring-level facts it needs (part  *)
+       Elliptic/ecaddlocal.ml:548: (* Points over local rings in the vocabulary of the scheme files.            *)
+       Elliptic/ecaddlocal.ml:552: (* The cubic form of the scheme files and ours; small general lemmas.       *)
+       FLT/valuation_algebra_lemmas.ml:18: (* The same lemmas stand under the same names in the files on schemes where  *)
+       FLT/valuation_algebra_lemmas.ml:19: (* they were first proved (FLT/schememorphisms.ml,                           *)
+       FLT/valuation_algebra_lemmas.ml:21: (* them to users that need no schemes. It needs Library/ringtheory.ml,       *)
+       FLT/module_scalars_lemmas.ml:16: (* schemes. It needs Library/modules.ml and the restriction of scalars of    *)
+       FLT/mg_pa_defs.ml:34: (* (gamma0_hecke_algebra), relgrouplaw.ml, schememorphisms.ml and            *)
+       FLT/mg_pa_defs.ml:49: (* (schememorphisms.ml among its files) and smoothmorphisms.ml.              *)
+    2 of the 20 files: a remark on the meaning of a statement on rings, or another sense of the word
+       FLT/mg_lift_bundle3.ml:723: (* over r (the zero scheme of the section is finite over r; here the two     *)
+       FLT/cbd_a1_weilcasimir.ml:60: (* rules WCAS_VD_* through WCAS_VDIFF_TAC (the scheme of COMPLEX_DIFF_TAC of *)

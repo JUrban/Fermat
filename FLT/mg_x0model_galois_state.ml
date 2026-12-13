@@ -1,0 +1,117 @@
+(* ========================================================================= *)
+(* The load lines and the parser settings of FLT/mg_x0model_galois.ml        *)
+(* (numeral priorities, the flag for invented type variables, interface      *)
+(* lines) without its definitions and theorems. Files that were written to   *)
+(* be read after mg_x0model_galois.ml and use none of its theorems load this *)
+(* file in its place and are read in the same parser state.                  *)
+(* ========================================================================= *)
+
+let mg_x0model_galois_state_saved_tie = !type_invention_error;;
+type_invention_error := false;;
+needs "FLT/mg_x0model_kronecker.ml";;
+prioritize_int();;
+prioritize_real();;
+prioritize_complex();;
+prioritize_num();;
+type_invention_error := false;;
+needs "FLT/modcurve_spplaced7inf_state.ml";;
+prioritize_complex();;
+prioritize_int();;
+prioritize_num();;
+prioritize_real();;
+type_invention_error := false;;
+needs "FLT/valuationtr14.ml";;
+prioritize_int();;
+prioritize_num();;
+prioritize_complex();;
+prioritize_real();;
+type_invention_error := false;;
+needs "Library/agm.ml";;
+needs "FLT/modcurve_coeffprim_state.ml";;
+type_invention_error := false;;
+prioritize_int();;
+prioritize_num();;
+prioritize_complex();;
+prioritize_real();;
+needs "FLT/jonetorsion.ml";;
+type_invention_error := false;;
+prioritize_int();;
+prioritize_num();;
+prioritize_real();;
+prioritize_complex();;
+needs "FLT/modcurve_frickefullprime.ml";;
+type_invention_error := false;;
+prioritize_int();;
+prioritize_num();;
+prioritize_real();;
+prioritize_complex();;
+needs "FLT/modcurve_cuspinftybar.ml";;
+type_invention_error := false;;
+prioritize_int();;
+prioritize_num();;
+prioritize_real();;
+prioritize_complex();;
+needs "FLT/modcurve_gaussx1.ml";;
+type_invention_error := false;;
+prioritize_int();;
+prioritize_num();;
+prioritize_real();;
+prioritize_complex();;
+needs "FLT/modcurve_gaussvaluation.ml";;
+type_invention_error := false;;
+prioritize_int();;
+prioritize_num();;
+prioritize_real();;
+prioritize_complex();;
+needs "FLT/ratfuncadjoin.ml";;
+type_invention_error := false;;
+prioritize_int();;
+prioritize_num();;
+prioritize_real();;
+prioritize_complex();;
+needs "FLT/modcurve_basechangefix.ml";;
+type_invention_error := false;;
+needs "FLT/modcurve_affinebaseinfcoeffs_state.ml";;
+type_invention_error := false;;
+needs "Library/agm.ml";;
+type_invention_error := false;;
+prioritize_complex();;
+prioritize_int();;
+prioritize_real();;
+prioritize_num();;
+needs "FLT/smoothcurves.ml";;
+type_invention_error := false;;
+prioritize_complex();;
+prioritize_int();;
+prioritize_real();;
+prioritize_num();;
+needs "FLT/curveholomorphy.ml";;
+prioritize_int();;
+prioritize_complex();;
+prioritize_real();;
+prioritize_num();;
+type_invention_error := false;;
+needs "FLT/fibremodelplaceeq.ml";;
+type_invention_error := false;;
+needs "FLT/modcurve_spplacejpole_state.ml";;
+type_invention_error := false;;
+needs "FLT/modcurve_frobsqcoeff_state.ml";;
+type_invention_error := false;;
+prioritize_int();;
+prioritize_complex();;
+prioritize_real();;
+prioritize_num();;
+needs "FLT/modcurve_valltonefin_state.ml";;
+type_invention_error := false;;
+(* Priorities and flag as mg_x0bar_value_maximal_inf.ml set them here. *)
+let mg_x0model_galois_state_saved_tie_1 = !type_invention_error;;
+type_invention_error := false;;
+needs "FLT/modcurve_valltoneinf.ml";;
+(* Priorities and flag as mg_x0bar_value_maximal_inf.ml set them here. *)
+type_invention_error := mg_x0model_galois_state_saved_tie_1;;
+prioritize_int();;
+prioritize_num();;
+prioritize_real();;
+prioritize_complex();;
+type_invention_error := true;;
+type_invention_error := mg_x0model_galois_state_saved_tie;;
