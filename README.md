@@ -116,6 +116,17 @@ a proof in Lean 4 from which part of this proof was ported (`doc/DIFFERENCES.md`
 repository (4.06 million lines; `doc/LAYOUT.md`) and 180 files of HOL Light's own library.
 The top theorem depends on 3.71 million lines of definitions and proofs.
 
+## Independent re-checking
+
+`holtrace/` re-checks the whole proof with [HOLTrace](https://holtrace.cr.yp.to/) (D. J. Bernstein):
+one session of HOL Light loads the proof while a tracer records the inferences of the kernel, cut
+into 20 segments (6.4 GB, 207,528,356 inferences). HOLTrace's C checker, which is independent of HOL
+Light, verified every segment; one fresh session of HOL Light with its kernel unchanged replayed all
+segments through that kernel and restored `FERMAT_LAST_THEOREM` without hypotheses, with the
+statement above as parsed in that session, and with the three axioms only; a link check without HOL
+Light joined the segments for the C checker. Method, results and the command to repeat it:
+`holtrace/README.md`.
+
 ## What is in the repository
 
 - `FLT/`: the files of the proof itself (2,589 files); 1,229 of them are cut down to
@@ -126,6 +137,8 @@ The top theorem depends on 3.71 million lines of definitions and proofs.
   at the paths that they would have in HOL Light.
 - `make.ml` loads the proof; `check.ml` loads it and prints the theorem, its hypotheses and
   the axioms; `init.ml` does the same while HOL Light starts.
+- `holtrace/`: the scripts that re-check the whole proof with HOLTrace, and their results;
+  see `holtrace/README.md`.
 - `doc/PROOF.md`: the structure of the proof, block by block, with the names of the main
   theorems and their files. `doc/DIFFERENCES.md`: how the proof differs from the proof in
   Lean 4 from which part of it was ported and from the proofs in print. `doc/LAYOUT.md`:
