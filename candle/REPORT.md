@@ -63,7 +63,7 @@ For Fermat itself the branch further (`a0d84e9`, `36d092c`, `b7cbfe3`):
 Parser limits met on the way and not (yet) changed: constructor names with digits (`R1`) are rejected, type
 variables are not allowed in type annotations, chains of record projections need parentheses, `;|]` is
 lexed as one symbol, `e <- if ...` needs parentheses around the `if`, and there are no quoted strings
-`{|...|}`.  Only the last occurs in Fermat's sources (one file, converted in its Candle version).
+`{|...|}` (the `;|]` limit was removed later, below).  Only the last occurs in Fermat's sources (one file, converted in its Candle version).
 
 ## Survey (first results, 2026-12-14)
 
@@ -123,6 +123,16 @@ piece.  `tools/fm_slane.py` loads the pieces one after the other (`loads`), from
 (heap 56,000 MB), with a checkpoint about every 1,800 s of HOL Light time; each phrase then runs in the
 state in which HOL Light runs it.  The final check is a load of `candle/make.ml` itself.
 
-Fixed so far by loading: the order for `SEMIRING_NORMALIZERS_CONV` in the new
-`Multivariate/complex_algebra.ml` (`(<)` passed as an argument; Candle's `Multivariate/complexes.ml` had the
-same fix).
+Fixed so far by loading:
+* Candle branch: the order for `SEMIRING_NORMALIZERS_CONV` in the new `Multivariate/complex_algebra.ml` (`(<)`
+  passed as an argument; Candle's `Multivariate/complexes.ml` had the same fix, `6272acf`); the lexer read `;`
+  followed by an operator character as one operator, so `[1;-1]` did not parse (`FLT/cyclotomic_class.ml`, 91
+  times; `acb7add`, which also removes the `;|]` limit above);
+* Candle versions: `Elliptic/ectors.ml`, a local function that only fails (`term -> 'a` in OCaml) used for a
+  string and for a theorem (CakeML does not generalize local `let`s); `Elliptic/ecmultred.ml`, a top-level
+  value whose type has a variable that OCaml leaves weak and CakeML rejects (the value restriction): the
+  assumption list `asl` is given its type.
+
+A restored session keeps the parser that it was started with, and the lane's checkpoints were made before
+`acb7add`; for the lane only, `tools/fm_seg.py` writes `; -` for `;-` in the pieces of `FLT/cyclotomic_class.ml`
+(`LANE_FIXES`).  The final load, in a new session, reads the file itself.

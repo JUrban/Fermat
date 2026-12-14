@@ -15,6 +15,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from codescan import blank
 LOAD_RE = re.compile(r'\b(needs|loads|loadt)\s+"([^"]+)"')
 
+# Fixes for the lane only, whose sessions are restored from checkpoints made before a fix of Candle's lexer (a
+# restored session keeps the parser it was started with): file -> [(regex on code, replacement)].
+#   ;- in FLT/cyclotomic_class.ml ([1;-1]): Candle read ;- as one operator before hol-light-18bf208 acb7add
+LANE_FIXES = {"FLT/cyclotomic_class.ml": [(r";(?=-)", "; ")]}
+
+def lane_fix(name, text):
+    for pat, rep in LANE_FIXES.get(name, []):
+        b = blank(text)
+        for m in reversed(list(re.finditer(pat, b))):
+            text = text[:m.start()] + rep + text[m.end():]
+    return text
+
 def main():
     root, top, out = sys.argv[1:4]
     os.makedirs(out, exist_ok=True)
@@ -29,6 +41,7 @@ def main():
             text = text[:x - a] + re.sub(r"[^\n]", " ", text[x - a:y - a]) + text[y - a:]
         if not re.sub(r";;", "", blank(text)).strip():
             return
+        text = lane_fix(name, text)
         sid = "s%05d" % len(rows)
         open(os.path.join(out, sid + ".ml"), "w").write(text)
         rows.append((sid, name, part, src.count("\n", 0, a) + 1, len(text.encode()), size))
