@@ -5,7 +5,7 @@ Candle's REPL splits its input into phrases with a lexer of its own before parsi
 loop of cakeml candle/prover/candle_boot.ml, ported here).  It differs from OCaml's: for example a run of symbol
 characters is one token, and "(" and "*" are symbol characters, so in "[(* ... *)" Candle sees no comment and
 counts the words of the comment.  An "end" there lowers the nesting level, and then no ";;" ends a phrase: Candle
-waits for input forever.  This compares, for each file, Candle's phrase ends, directives (needs, loads, #use) and
+waits for input forever.  This compares, for each file, Candle's phrase ends, directives (needs, loads, loadt, #use) and
 quotations with those of an OCaml-like lexer, and reports every difference.  Exit code 1 if any file differs.
 (Written by an independent review of the port, replacing a heuristic check.)"""
 import sys
@@ -16,7 +16,8 @@ def digit(c): return '0' <= c <= '9'
 def namec(c): return alpha(c) or digit(c) or c == '_' or c == "'"
 def intc(c): return digit(c) or c in "_lLn"
 def space(c): return c in " \t\n\r\x0b\x0c"
-KW = {"begin": "begin", "end": "end", "struct": "struct", "sig": "sig", "#use": "dir", "needs": "dir", "loads": "dir"}
+KW = {"begin": "begin", "end": "end", "struct": "struct", "sig": "sig", "#use": "dir", "needs": "dir", "loads": "dir",
+      "loadt": "dir"}
 
 class S:
     def __init__(s, b): s.b, s.i = b, 0
@@ -191,7 +192,7 @@ def ocaml_tokens(src):
             j = i
             while j < n and namec(src[j]): j += 1
             w = src[i:j]
-            if w in ("needs", "loads") and level == 0: dirs.append(i)
+            if w in ("needs", "loads", "loadt") and level == 0: dirs.append(i)
             elif w in ("begin", "struct", "sig", "object"): level += 1
             elif w == "end": level -= 1
             i = j

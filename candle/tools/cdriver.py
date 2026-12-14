@@ -108,6 +108,11 @@ def main():
     ap.add_argument("--keep-going", action="store_true",
                     help="after an error in a phrase (not a timeout, an idle Candle or a dead process), log FAIL and "
                          "go on with the next item")
+    ap.add_argument("--ckpt-every", type=float, default=0,
+                    help="also checkpoint after an item when this many seconds have passed since the start or the "
+                         "last checkpoint, alternating between the two names of --ckpt-names (starting with the one "
+                         "not restored); the checkpoint's LAST_ITEM file holds the item done last")
+    ap.add_argument("--ckpt-names", default="")
     ap.add_argument("items", nargs="*")
     a = ap.parse_args()
     env = dict(os.environ)
@@ -159,29 +164,41 @@ def main():
             log("BOOT FAILED"); return 2
         items = ([] if a.nohol else ["hol.ml"]) + a.items
     p.delaybeforesend = None
+    def take_ckpt(name, last):
+        t = time.time()
+        ck = name if name.startswith("/") else os.path.join(CKROOT, name)
+        tmp = sess
+        for f in glob.glob(sess + "/*"):
+            os.remove(f)
+        r = subprocess.run([DM + "/dmtcp_command", "--coord-port", port,
+                            "--bcheckpoint"],
+                           capture_output=True, text=True)
+        # make sure the REPL is responsive again
+        p.sendline('print_string "CKPTDONE\\n";;')
+        p.expect("CKPTDONE\r?\n", timeout=600)
+        p.expect(r'\n# ', timeout=60)
+        if r.returncode != 0 or not glob.glob(tmp + "/ckpt_*.dmtcp"):
+            log("CHECKPOINT FAILED rc=%d %s" % (r.returncode, r.stderr[-300:]))
+            return False
+        shutil.rmtree(ck, ignore_errors=True)
+        os.makedirs(ck)
+        for f in glob.glob(sess + "/ckpt_*.dmtcp"):
+            os.rename(f, os.path.join(ck, os.path.basename(f)))
+        with open(os.path.join(ck, "LAST_ITEM"), "w") as f:
+            f.write(last + "\n")
+        log("CKPT %-49s %8.1fs  (total %.1fs) after %s" % (ck, time.time() - t, time.time() - t0, last[:80]))
+        return True
+
+    names = [n for n in a.ckpt_names.split(",") if n]
+    k = 1 if names and a.restore and os.path.basename(a.restore.rstrip("/")) == names[0] else 0
+    last_ck = time.time()
+    last_item = "(start)"
     for it in items:
         t = time.time()
         if it.startswith("ckpt:"):
-            name = it[5:]
-            ck = name if name.startswith("/") else os.path.join(CKROOT, name)
-            tmp = sess
-            for f in glob.glob(sess + "/*"):
-                os.remove(f)
-            r = subprocess.run([DM + "/dmtcp_command", "--coord-port", port,
-                                "--bcheckpoint"],
-                               capture_output=True, text=True)
-            # make sure the REPL is responsive again
-            p.sendline('print_string "CKPTDONE\\n";;')
-            p.expect("CKPTDONE\r?\n", timeout=600)
-            p.expect(r'\n# ', timeout=60)
-            if r.returncode != 0 or not glob.glob(tmp + "/ckpt_*.dmtcp"):
-                log("CHECKPOINT FAILED rc=%d %s" % (r.returncode, r.stderr[-300:]))
+            if not take_ckpt(it[5:], last_item):
                 return 3
-            shutil.rmtree(ck, ignore_errors=True)
-            os.makedirs(ck)
-            for f in glob.glob(sess + "/ckpt_*.dmtcp"):
-                os.rename(f, os.path.join(ck, os.path.basename(f)))
-            log("CKPT %-49s %8.1fs  (total %.1fs)" % (ck, time.time() - t, time.time() - t0))
+            last_ck = time.time()
             continue
         if it.startswith("cmd:"):
             cmd = it[4:]
@@ -278,6 +295,12 @@ def main():
             return 1
         log("OK   %-50s %8.1fs  (total %.1fs)" % (label, dt, time.time() - t0))
         log_buffers(p)
+        last_item = it
+        if a.ckpt_every and names and time.time() - last_ck >= a.ckpt_every:
+            if not take_ckpt(names[k % 2], last_item):
+                return 3
+            k += 1
+            last_ck = time.time()
     if a.keep:
         p.interact()
     p.sendline("exit 0;;")
