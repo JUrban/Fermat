@@ -51,11 +51,27 @@ REPLACE = {
     "FLT/ml_rt_chain2_strict_rungs.ml": [STRCMP_AB + (1,)],
     "FLT/ml_rt_chain3_min_strict.ml": [STRCMP_AB + (1,)],
     # HOL Light's needs keeps the list loaded_files, which this file edits so that the next needs of agm.ml
-    # loads it again; Candle keeps that list to itself.  The next needs of agm.ml in the order of loading is
-    # the one of FLT/modcurve_cuspmap.ml (tools: FORGET in loadorder.py), which loads it instead.
+    # loads it again; Candle keeps that list to itself.  The next needs of agm.ml in the order of loading of
+    # make.ml is the one of FLT/modcurve_cuspmap.ml (tools: FORGET in loadorder.py), which loads it instead.
+    # (So this holds for loading make.ml; a target that reaches cuspmap without ecdensity before it would
+    # load agm.ml once more, where HOL Light would not.)
     "Elliptic/ecdensity.ml": [(
         'loaded_files := filter (fun (b,_) -> b <> "agm.ml") !loaded_files;;',
         '(* Candle: FLT/modcurve_cuspmap.ml loads agm.ml again in the place of this *)', 1)],
+    # Candle's needs is a directive, a phrase of its own; here floor.ml is loaded long before (as HOL Light
+    # does the needs, it does nothing), and the phrases below do the same
+    "Elliptic/qheight.ml": [(
+        """let () =
+  let tie = !type_invention_error in
+  type_invention_error := false;
+  (try needs "Library/floor.ml"
+   with e -> type_invention_error := tie; raise e);
+  type_invention_error := tie;;""",
+        """(* Candle: needs is a phrase of its own *)
+let qheight_floor_tie = !type_invention_error;;
+type_invention_error := false;;
+needs "Library/floor.ml";;
+type_invention_error := qheight_floor_tie;;""", 1)],
     "FLT/modcurve_cuspmap.ml": [(
         'needs "Library/agm.ml";;',
         '(* Candle: loads, as needs would in HOL Light after Elliptic/ecdensity.ml *)\nloads "Library/agm.ml";;', 1)],
