@@ -4,8 +4,8 @@ Status (2026-12-14, late evening): step 1 done: on the Candle branch `hol-light-
 HOL Light `18bf208` (with `sat.ml` and `smt.ml`) loads completely, in 73 s (HOL Light `18bf208`, OCaml 4.14
 bytecode: 55 s).  Step 2 done as far as a static survey goes: what Fermat and its library files need that
 Candle lacked is added to the Candle branch (below) or to Candle versions of 36 of Fermat's files
-(`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Step 3 started: the file-by-file load from a
-checkpoint of `hol.ml` (`tools/fm_lane.py`).
+(`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Step 3 started: the load piece by piece from a
+checkpoint of `hol.ml` (`tools/fm_slane.py`, below).
 
 ## Plan
 
@@ -104,3 +104,25 @@ originals by the edits it lists, each with the number of places where it must ap
 
 `candle/make.ml` and `candle/check.ml` are `make.ml` and `check.ml` for Candle (`loads "fm/candle/check.ml"`
 from the Candle root).
+
+## Loading piece by piece (step 3)
+
+A load of the whole proof takes hours, and stops at the first error; so, as for Poincare, the proof is
+loaded in a Candle session driven item by item (`tools/cdriver.py` of the Poincare port), with checkpoints of
+the session (DMTCP) every half hour or so of HOL Light time, from which the load resumes after a fix.  For
+Poincare the items were the files of its flat `make.ml`.  Fermat's files load one another (`needs`), and 1,539
+of them change the state of the session (`type_invention_error`, the interface, hidden constants, ...)
+before their `needs`, to restore it at their end: loading the files one by one at top level, even in the
+order in which HOL Light finishes them, runs many of them in another state than HOL Light does (pointed out
+by an independent review, which also found the `needs` inside an expression in `Elliptic/qheight.ml`).
+
+So `tools/fm_seg.py` cuts every file at the statements that load another file, and lists the pieces in the
+order in which HOL Light executes them (a piece, then the file loaded, recursively, then the next piece): 4,808
+pieces of 3,014 files.  A `needs` of a file loaded before does nothing in HOL Light and is blanked out of its
+piece.  `tools/fm_slane.py` loads the pieces one after the other (`loads`), from a checkpoint of `hol.ml`
+(heap 56,000 MB), with a checkpoint about every 1,800 s of HOL Light time; each phrase then runs in the
+state in which HOL Light runs it.  The final check is a load of `candle/make.ml` itself.
+
+Fixed so far by loading: the order for `SEMIRING_NORMALIZERS_CONV` in the new
+`Multivariate/complex_algebra.ml` (`(<)` passed as an argument; Candle's `Multivariate/complexes.ml` had the
+same fix).
