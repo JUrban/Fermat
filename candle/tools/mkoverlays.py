@@ -76,6 +76,17 @@ type_invention_error := qheight_floor_tie;;""", 1)],
     "Elliptic/ectors.ml": [(
         "let nm = try fst(dest_const op) with Failure _ -> fail_on tm in",
         "let nm = try fst(dest_const op) with Failure _ ->\n        failwith (\"EC_FAT_RULE: no value for \"^string_of_term tm) in", 1)],
+    # value restriction: CakeML rejects a type variable left open at top level (the labels of asl), where
+    # OCaml makes it weak; asl is the assumption list of a goal
+    "Elliptic/ecmultred.ml": [(
+        """let MRC_VAL_RULES =
+  let is_c s t = try fst(dest_const(fst(strip_comb t))) = s
+                 with Failure _ -> false in
+  fun asl ->""",
+        """let MRC_VAL_RULES =
+  let is_c s t = try fst(dest_const(fst(strip_comb t))) = s
+                 with Failure _ -> false in
+  fun (asl:(string*thm)list) ->""", 1)],
     "FLT/modcurve_cuspmap.ml": [(
         'needs "Library/agm.ml";;',
         '(* Candle: loads, as needs would in HOL Light after Elliptic/ecdensity.ml *)\nloads "Library/agm.ml";;', 1)],
