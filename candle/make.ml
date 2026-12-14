@@ -1,0 +1,15 @@
+(* ========================================================================= *)
+(* Fermat's Last Theorem on Candle: load the whole proof (make.ml of the     *)
+(* root directory, for Candle).                                              *)
+(*                                                                           *)
+(* After candle/setup.sh CANDLE_ROOT, start Candle (candle.sh in CANDLE_ROOT,*)
+(* whose directory is then the current one) and say                         *)
+(*                                                                           *)
+(*   loads "fm/candle/make.ml";;                                             *)
+(*                                                                           *)
+(* Candle looks for a file only in the current directory, where setup.sh put *)
+(* FLT/, Elliptic/, Modular/, Algebra/ and this repository's files of        *)
+(* Library/, ANT/, Multivariate/ and 100/ next to HOL Light's.               *)
+(* ========================================================================= *)
+
+loads "FLT/fermat_last_theorem.ml";;
