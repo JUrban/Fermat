@@ -1,12 +1,13 @@
 # Fermat on Candle: interim report
 
-Status (2026-12-14, night): step 1 done: on the Candle branch `hol-light-18bf208`, `#use "hol.ml"` of
+Status (2026-12-14, midnight): step 1 done: on the Candle branch `hol-light-18bf208`, `#use "hol.ml"` of
 HOL Light `18bf208` (with `sat.ml` and `smt.ml`) loads completely, in 73 s (HOL Light `18bf208`, OCaml 4.14
 bytecode: 55 s).  Step 2 done as far as a static survey goes: what Fermat and its library files need that
-Candle lacked is added to the Candle branch (below) or to Candle versions of 38 of Fermat's files
+Candle lacked is added to the Candle branch (below) or to Candle versions of 39 of Fermat's files
 (`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Step 3 under way: the load piece by piece from a
-checkpoint of `hol.ml` (`tools/fm_slane.py`, below) has passed 1,372 of 4,808 pieces, with five fixes found by loading so far;
-every theorem it printed that HOL Light printed too has the same statement (below, "Checking the parser").
+checkpoint of `hol.ml` (`tools/fm_slane.py`, below) has passed 2,233 of 4,808 pieces, with six fixes found by
+loading so far (one of them by the scout, below), and a seventh found by testing the parser; every theorem it
+printed up to piece 1,372 that HOL Light printed too has the same statement (below, "Checking the parser").
 
 ## Plan
 
@@ -121,8 +122,12 @@ So `tools/fm_seg.py` cuts every file at the statements that load another file, a
 order in which HOL Light executes them (a piece, then the file loaded, recursively, then the next piece): 4,808
 pieces of 3,014 files.  A `needs` of a file loaded before does nothing in HOL Light and is blanked out of its
 piece.  `tools/fm_slane.py` loads the pieces one after the other (`loads`), from a checkpoint of `hol.ml`
-(heap 56,000 MB), with a checkpoint about every 1,800 s of HOL Light time; each phrase then runs in the
-state in which HOL Light runs it.  The final check is a load of `candle/make.ml` itself.
+(heap 56,000 MB); each phrase then runs in the state in which HOL Light runs it.  The checkpoints were first
+placed by the HOL Light time of the pieces (about every 1,800 s), but Candle's time per piece varies too much
+for that (for pieces 797 to 1,375, 2,323 s estimated, 3,263 s taken), and a failure cost up to an hour of
+reloading; now `cdriver.py --ckpt-every 1200` checkpoints after the first piece that ends 1,200 s after the
+last checkpoint, alternately to two checkpoints (each about 57 GB on disk, written in 1.5 to 3 minutes,
+restored in one to two), and writes in each the last piece done, from which `fm_slane.py --restore` goes on.  The final check is a load of `candle/make.ml` itself.
 
 Fixed so far by loading:
 * Candle branch: the order for `SEMIRING_NORMALIZERS_CONV` in the new `Multivariate/complex_algebra.ml` (`(<)`
@@ -130,15 +135,30 @@ Fixed so far by loading:
   followed by an operator character as one operator, so `[1;-1]` did not parse (`FLT/cyclotomic_class.ml`, 91
   times; `acb7add`, which also removes the `;|]` limit above); a sequence could not end with `;` (OCaml allows
   `e; in`, `e; )`, ...; `FLT/ectorsred.ml` and `FLT/tatelocal_fourier.ml`, 35 times; `808824c`);
-* Candle versions: `Elliptic/ectors.ml`, a local function that only fails (`term -> 'a` in OCaml) used for a
+* Candle versions: `FLT/mg_x0moduli_base.ml`, `fun (asl,w) as gl -> ...`: HOL Light's camlp5 reads it as
+  `fun ((asl,w) as gl) -> ...`, OCaml and Candle reject it (the only such site; found by the scout);
+  `Elliptic/ectors.ml`, a local function that only fails (`term -> 'a` in OCaml) used for a
   string and for a theorem (CakeML does not generalize local `let`s); `Elliptic/ecmultred.ml`, a top-level
   value whose type has a variable that OCaml leaves weak and CakeML rejects (the value restriction): the
   assumption list `asl` is given its type.
+
+Found by testing (while checking the parser, below), not by loading: Candle's phrase scanner (which finds
+the `;;` that ends a phrase) read brackets and commas as part of a symbol, so a comment that starts right
+after one (`[(*`, `[|(*`, `,(*`) was not seen as a comment, and a comment end in it made the scanner wait
+for a `;;` that never came: inside a `loads`, the rest of the file was dropped without a message.  And
+neither the scanner nor the lexer read strings inside comments as OCaml does, so `(* "*)" *)` ended early.
+None of Fermat's 3,014 files is affected (checked with `tools/prelex.py`, a model of the scanner, and a
+comparison of comment ends with OCaml's); fixed in `4013599`, with tests.
 
 A restored session keeps the parser that it was started with, and the lane's checkpoints were made before
 `acb7add` and `808824c`; for the lane only, `tools/fm_seg.py` writes `; -` for `;-` in the pieces of
 `FLT/cyclotomic_class.ml` and drops the `;` of `e; in` in the two files above (`LANE_FIXES`).  The final load,
 in a new session, reads the files themselves.
+
+The lane reads each piece when it reaches it, so a fix to a later file needs only `fm_seg.py` again (with
+the same cuts), not a restart.  `fm_seg.py` removed all pieces before writing them again, and the lane once
+reached a piece in that moment (No such file); it now replaces a changed piece at once (written aside, then
+renamed) and leaves the others alone.
 
 ## Checking the parser
 
@@ -162,11 +182,26 @@ other code that still type-checks) matters only if it changes a theorem, so the 
 * `tools/fm_scout.py` runs ahead of the lane to find rejections early: a fresh Candle loads `hol.ml`, then
   `prove` is redefined to make its goal an axiom (no proof runs, but every phrase is parsed, typed and run),
   then all pieces are loaded, going on after errors (`cdriver.py --keep-going`).  Its failures must be
-  confirmed (an axiom can make a `prove` succeed that should fail).
+  confirmed (an axiom can make a `prove` succeed that should fail).  It is only about twice as fast as the
+  lane (Candle compiles every phrase, tactic proofs included, before it runs it); after 2,315 pieces it has
+  found one failure (`FLT/mg_x0moduli_base.ml`, above).
 * The driver already catches the silent hang found in the Poincare port (Candle's phrase scanner not seeing
   the end of a phrase): after each item it runs a marker phrase, and an idle Candle is an error.
 * The final check compares `FERMAT_LAST_THEOREM`, its hypotheses and the axioms with HOL Light's.
 
 A check of the parser itself, against OCaml's parser on all of Fermat's and HOL Light's code (Candle's
 `candle/boot/candle_to_sexp.cml` prints what Candle parses), would find misparses that change no theorem
-too; that is useful for Candle, but not needed for the result.
+too; that is useful for Candle, but not needed for the result.  Two cheaper checks were run on all of
+Fermat's 3,014 files: `tools/prelex.py` models Candle's phrase scanner and OCaml's, and finds no file where
+they split phrases differently or where a load statement is read differently (689 comments that the scanner
+before `4013599` did not see as comments, none of which changes where a phrase ends); and a comparison of
+where Candle's lexer and OCaml's end each comment finds no difference.
+
+## Time
+
+From the faithful HOL Light run so far (`tools/timecmp.py`, each file's own time without the files it
+loads, against the sum of its pieces in the lane): on the first 192 files in both, Candle took 2,586 s and
+HOL Light 3,415 s (Candle / HOL Light 0.76); for the 54 files of 10 s or more in HOL Light the ratio has
+median 0.84 and ranges from 0.34 to 1.21.  HOL Light here runs on OCaml 4.14, bytecode (Fermat's
+`README.md`: OCaml 5.4.0, bytecode); Candle compiles each phrase to machine code.  The earlier ratios from the unfaithful run are
+not used.
