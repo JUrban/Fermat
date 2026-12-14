@@ -190,7 +190,8 @@ def main():
         return True
 
     names = [n for n in a.ckpt_names.split(",") if n]
-    k = 1 if names and a.restore and os.path.basename(a.restore.rstrip("/")) == names[0] else 0
+    # the number of timed checkpoints taken (k is the loop's pexpect index: not that)
+    nck = 1 if names and a.restore and os.path.basename(a.restore.rstrip("/")) == names[0] else 0
     last_ck = time.time()
     last_item = "(start)"
     for it in items:
@@ -297,9 +298,9 @@ def main():
         log_buffers(p)
         last_item = it
         if a.ckpt_every and names and time.time() - last_ck >= a.ckpt_every:
-            if not take_ckpt(names[k % 2], last_item):
+            if not take_ckpt(names[nck % 2], last_item):
                 return 3
-            k += 1
+            nck += 1
             last_ck = time.time()
     if a.keep:
         p.interact()
