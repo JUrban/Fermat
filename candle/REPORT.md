@@ -5,7 +5,7 @@ HOL Light `18bf208` (with `sat.ml` and `smt.ml`) loads completely, in 73 s (HOL 
 bytecode: 55 s).  Step 2 done as far as a static survey goes: what Fermat and its library files need that
 Candle lacked is added to the Candle branch (below) or to Candle versions of 38 of Fermat's files
 (`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Step 3 under way: the load piece by piece from a
-checkpoint of `hol.ml` (`tools/fm_slane.py`, below) has passed 1,372 of 4,808 pieces, with six fixes so far;
+checkpoint of `hol.ml` (`tools/fm_slane.py`, below) has passed 1,372 of 4,808 pieces, with five fixes found by loading so far;
 every theorem it printed that HOL Light printed too has the same statement (below, "Checking the parser").
 
 ## Plan
