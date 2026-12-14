@@ -467,7 +467,8 @@ other files hold what is different here:
 
 **Size.** The files of modularity lifting itself: 257 files of `FLT/` with 402,000 lines
 (the Hecke side 102 files and 172,000 lines; the rings of traces and the ladder 60 files and
-57,000; patching, the Taylor-Wiles primes and the numerical criterion 34 files and 62,000).
+57,000; patching, the Taylor-Wiles primes and the numerical criterion 34 files and 62,000;
+the other 61 files have 112,000 lines).
 Under them, shared with section 8 and in part with section 4: Galois representations,
 deformation conditions and Galois cohomology (95 files, 248,000 lines), class field theory
 (113 files, 290,000) and the Hopf algebras of the flat condition (31 files, 115,000). The
@@ -591,7 +592,8 @@ files that were written against the Lean proof:
 **Size.** 659 files of `FLT/` with 516,000 lines: existence (104 files, 77,000 lines), `p`
 outside the level (24 files, 33,000), `q` once in the level with the theory of the coverings
 (334 files, 255,000), `p` once in the level (42 files, 32,000), the ramified character (151
-files, 116,000). Under them: curves as function fields with their class groups (136 files,
+files, 116,000), and four files that these parts share (4,000 lines). Under them: curves as
+function fields with their class groups (136 files,
 214,000 lines), the modular curves (310 files, 204,000), modular forms, Hecke algebras and
 the cohomology of the modular groups (263 files, 191,000), and elliptic curves with the Tate
 curve (109 files, 233,000, most of them the library `Elliptic/`). The larger part of these

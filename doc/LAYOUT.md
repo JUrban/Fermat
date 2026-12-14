@@ -56,7 +56,10 @@ theorems and holds the reduction to them.
 
 The files are flat in one directory; the first part of a name is its group. The table goes
 by the sections of `PROOF.md` (the number in parentheses). "Lines" are the lines of the
-files as they stand here.
+files as they stand here. The groups follow the names of the files; the table in section
+10 of `PROOF.md` counts by subject, so the counts of the two tables differ (class field
+theory, for one, is two rows here, with 63 and 33 files, and one block of 113 files
+there).
 
 | group (the main names) | files | lines | what it holds (section) |
 |---|---:|---:|---|

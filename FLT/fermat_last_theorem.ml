@@ -43,8 +43,8 @@
 
 let fermat_last_theorem_saved_tie = !type_invention_error;;
 type_invention_error := false;;
-(* FERMAT_PRIME_EXPONENT_SQF; its lines read the files of FLT_3_REGULAR,     *)
-(* FLT4_INT, FERMAT_EXPONENT_DIVISOR and                                     *)
+(* The file of FERMAT_PRIME_EXPONENT_SQF; its lines read the files of        *)
+(* FLT_3_REGULAR, FLT4_INT, FERMAT_EXPONENT_DIVISOR and                      *)
 (* DIVIDES_FOUR_THREE_OR_PRIME_GE_FIVE.                                      *)
 needs "FLT/fermat_reduction_sqf.ml";;
 type_invention_error := fermat_last_theorem_saved_tie;;
