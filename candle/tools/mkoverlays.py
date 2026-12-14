@@ -72,6 +72,10 @@ let qheight_floor_tie = !type_invention_error;;
 type_invention_error := false;;
 needs "Library/floor.ml";;
 type_invention_error := qheight_floor_tie;;""", 1)],
+    # CakeML does not generalize local lets: fail_on (term -> 'a in OCaml) is used for a string and for a thm
+    "Elliptic/ectors.ml": [(
+        "let nm = try fst(dest_const op) with Failure _ -> fail_on tm in",
+        "let nm = try fst(dest_const op) with Failure _ ->\n        failwith (\"EC_FAT_RULE: no value for \"^string_of_term tm) in", 1)],
     "FLT/modcurve_cuspmap.ml": [(
         'needs "Library/agm.ml";;',
         '(* Candle: loads, as needs would in HOL Light after Elliptic/ecdensity.ml *)\nloads "Library/agm.ml";;', 1)],

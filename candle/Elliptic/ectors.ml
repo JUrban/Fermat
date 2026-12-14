@@ -1138,7 +1138,8 @@ let EC_FAT_RULE_AT =
       try find (fun th -> rand(rator(concl th)) = tm) atoms
       with Failure _ ->
       let op,args = strip_comb tm in
-      let nm = try fst(dest_const op) with Failure _ -> fail_on tm in
+      let nm = try fst(dest_const op) with Failure _ ->
+        failwith ("EC_FAT_RULE: no value for "^string_of_term tm) in
       match nm,args with
         "ring_add",[_;z;w] -> MATCH_MP EC_FAT_ADD (ante [rule z; rule w])
       | "ring_sub",[_;z;w] -> MATCH_MP EC_FAT_SUB (ante [rule z; rule w])

@@ -7,10 +7,26 @@ hl, ca = {}, {}
 for l in open(sys.argv[1], errors="replace"):
     if l.startswith("TIMING\t"):
         _, f, cpu, wall = l.rstrip("\n").split("\t"); hl[f] = (float(cpu), float(wall))
+seg = {}
+try:
+    for l in open("/project/work/fm/seg/index.tsv"):
+        r = l.split("\t"); seg[r[0]] = r[1]
+except OSError:
+    pass
 for lane in sys.argv[2:]:
+    segt = {}
     for l in open(lane, errors="replace"):
         m = re.match(r"OK\s+(\S+\.ml)\s+([\d.]+)s", l)
         if m: ca[m.group(1)] = float(m.group(2))
+        m = re.match(r'OK\s+cmd loads "\S*/(s\d+)\.ml";;\s+([\d.]+)s', l)
+        if m: segt[m.group(1)] = float(m.group(2))
+    # a file's time is the sum of its segments' (only files whose segments have all been loaded)
+    files = {}
+    for sid, f in seg.items():
+        files.setdefault(f, []).append(sid)
+    for f, sids in files.items():
+        if all(x in segt for x in sids):
+            ca[f] = sum(segt[x] for x in sids)
 both = [f for f in ca if f in hl]
 if not both:
     print("no files in both"); sys.exit(0)

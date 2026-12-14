@@ -5,7 +5,7 @@ checkpoint CK (default fm_base: hol.ml loaded in fm-run).  Each segment is a dri
 A checkpoint (alternately fm_s_a and fm_s_b) follows about every SEG s of HOL Light time (a file's time from
 logs/fm/hltime/out where known, else 60 s per MB, shared among its segments by size).  Then
 candle/check_results.ml and the checkpoint fm_s_done.  Items are numbered (logs/fm/slane_items.txt);
---from N resumes at item N."""
+--from N resumes at item N of that list (as it was written by the run from item 0)."""
 import os, subprocess, sys
 SEGDIR = "/project/work/fm/seg/"
 SEG = float(os.environ.get("SEG", "1800"))
@@ -28,9 +28,14 @@ args = sys.argv[1:]
 restore = args[args.index("--restore") + 1] if "--restore" in args else "fm_base"
 start = int(args[args.index("--from") + 1]) if "--from" in args else 0
 heap = args[args.index("--heap") + 1] if "--heap" in args else "56000"
-with open("/project/work/logs/fm/slane_items.txt", "w") as f:
-    for i, it in enumerate(items):
-        f.write("%5d %s\n" % (i, it))
+ITEMS = "/project/work/logs/fm/slane_items.txt"
+if start > 0:
+    # resuming: the numbering of the run that made the checkpoint (newer timings would move the checkpoints)
+    items = [l.rstrip("\n")[6:] for l in open(ITEMS)]
+else:
+    with open(ITEMS, "w") as f:
+        for i, it in enumerate(items):
+            f.write("%5d %s\n" % (i, it))
 if "--dry" in args:
     print(len(items), "items;", sum(i.startswith("ckpt:") for i in items), "checkpoints"); sys.exit(0)
 os.chdir("/project/work")
