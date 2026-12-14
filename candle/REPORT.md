@@ -1,11 +1,12 @@
 # Fermat on Candle: interim report
 
-Status (2026-12-14, late evening): step 1 done: on the Candle branch `hol-light-18bf208`, `#use "hol.ml"` of
+Status (2026-12-14, night): step 1 done: on the Candle branch `hol-light-18bf208`, `#use "hol.ml"` of
 HOL Light `18bf208` (with `sat.ml` and `smt.ml`) loads completely, in 73 s (HOL Light `18bf208`, OCaml 4.14
 bytecode: 55 s).  Step 2 done as far as a static survey goes: what Fermat and its library files need that
-Candle lacked is added to the Candle branch (below) or to Candle versions of 36 of Fermat's files
-(`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Step 3 started: the load piece by piece from a
-checkpoint of `hol.ml` (`tools/fm_slane.py`, below).
+Candle lacked is added to the Candle branch (below) or to Candle versions of 38 of Fermat's files
+(`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Step 3 under way: the load piece by piece from a
+checkpoint of `hol.ml` (`tools/fm_slane.py`, below) has passed 1,372 of 4,808 pieces, with six fixes so far;
+every theorem it printed that HOL Light printed too has the same statement (below, "Checking the parser").
 
 ## Plan
 
@@ -127,12 +128,45 @@ Fixed so far by loading:
 * Candle branch: the order for `SEMIRING_NORMALIZERS_CONV` in the new `Multivariate/complex_algebra.ml` (`(<)`
   passed as an argument; Candle's `Multivariate/complexes.ml` had the same fix, `6272acf`); the lexer read `;`
   followed by an operator character as one operator, so `[1;-1]` did not parse (`FLT/cyclotomic_class.ml`, 91
-  times; `acb7add`, which also removes the `;|]` limit above);
+  times; `acb7add`, which also removes the `;|]` limit above); a sequence could not end with `;` (OCaml allows
+  `e; in`, `e; )`, ...; `FLT/ectorsred.ml` and `FLT/tatelocal_fourier.ml`, 35 times; `808824c`);
 * Candle versions: `Elliptic/ectors.ml`, a local function that only fails (`term -> 'a` in OCaml) used for a
   string and for a theorem (CakeML does not generalize local `let`s); `Elliptic/ecmultred.ml`, a top-level
   value whose type has a variable that OCaml leaves weak and CakeML rejects (the value restriction): the
   assumption list `asl` is given its type.
 
 A restored session keeps the parser that it was started with, and the lane's checkpoints were made before
-`acb7add`; for the lane only, `tools/fm_seg.py` writes `; -` for `;-` in the pieces of `FLT/cyclotomic_class.ml`
-(`LANE_FIXES`).  The final load, in a new session, reads the file itself.
+`acb7add` and `808824c`; for the lane only, `tools/fm_seg.py` writes `; -` for `;-` in the pieces of
+`FLT/cyclotomic_class.ml` and drops the `;` of `e; in` in the two files above (`LANE_FIXES`).  The final load,
+in a new session, reads the files themselves.
+
+## Checking the parser
+
+Magnus warns that the new lexer and parser "might have plenty of minor bugs".  The kernel decides what is a
+theorem, so a parser bug cannot make a false theorem; what it can do is change which ML code runs.  A
+rejection (a parse or type error) shows at once and is fixed as above.  A silent misparse (OCaml read as
+other code that still type-checks) matters only if it changes a theorem, so the check is at the output:
+
+* `tools/thmcmp.py` compares every theorem that the two systems print at top level (`val NAME : thm = ...`),
+  by name, after normalizing colours, white space and the numbers of generated type variables (the printers
+  also differ in where they break lines).  For the first 1,372 pieces (to `FLT/ectorsred.ml`): of 52,808
+  (name, statement) pairs printed by Candle, 46,543 are the same in HOL Light (58 of them up to white space),
+  6,261 names were not printed by HOL Light, and 4 differ, all names bound twice whose second binding HOL
+  Light did not print (next item).  To be repeated on the whole proof against the run below.
+* The HOL Light run used for this, and for the timings so far (`tools/hl_time.sh`), loaded whole files in
+  the order in which HOL Light finishes them: like the first lane, it is not faithful, and it reports 1,185
+  errors (`100/dirichlet.ml`, `EC/misc.ml`, `Multivariate/gamma.ml`, ... fail in type inference, and the
+  files after them cascade).  Its timings are therefore too low where files failed.  It is replaced by
+  `tools/hl_make.sh`: HOL Light loads `check.ml` as Fermat's `README.md` says, with HOL Light's `file_loader`
+  wrapped to print the start and end of every file (so each file's own time follows).
+* `tools/fm_scout.py` runs ahead of the lane to find rejections early: a fresh Candle loads `hol.ml`, then
+  `prove` is redefined to make its goal an axiom (no proof runs, but every phrase is parsed, typed and run),
+  then all pieces are loaded, going on after errors (`cdriver.py --keep-going`).  Its failures must be
+  confirmed (an axiom can make a `prove` succeed that should fail).
+* The driver already catches the silent hang found in the Poincare port (Candle's phrase scanner not seeing
+  the end of a phrase): after each item it runs a marker phrase, and an idle Candle is an error.
+* The final check compares `FERMAT_LAST_THEOREM`, its hypotheses and the axioms with HOL Light's.
+
+A check of the parser itself, against OCaml's parser on all of Fermat's and HOL Light's code (Candle's
+`candle/boot/candle_to_sexp.cml` prints what Candle parses), would find misparses that change no theorem
+too; that is useful for Candle, but not needed for the result.

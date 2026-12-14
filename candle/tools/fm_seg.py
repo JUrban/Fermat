@@ -18,7 +18,10 @@ LOAD_RE = re.compile(r'\b(needs|loads|loadt)\s+"([^"]+)"')
 # Fixes for the lane only, whose sessions are restored from checkpoints made before a fix of Candle's lexer (a
 # restored session keeps the parser it was started with): file -> [(regex on code, replacement)].
 #   ;- in FLT/cyclotomic_class.ml ([1;-1]): Candle read ;- as one operator before hol-light-18bf208 acb7add
-LANE_FIXES = {"FLT/cyclotomic_class.ml": [(r";(?=-)", "; ")]}
+#   e; in in FLT/ectorsred.ml and FLT/tatelocal_fourier.ml: a sequence ending with ; parses since 808824c
+LANE_FIXES = {"FLT/cyclotomic_class.ml": [(r";(?=-)", "; ")],
+              "FLT/ectorsred.ml": [(r"(?<!;);(?=\s*in\b)", "")],
+              "FLT/tatelocal_fourier.ml": [(r"(?<!;);(?=\s*in\b)", "")]}
 
 def lane_fix(name, text):
     for pat, rep in LANE_FIXES.get(name, []):
