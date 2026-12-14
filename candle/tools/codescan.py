@@ -37,4 +37,4 @@ def main():
         if cnt[k]: print("%-14s files %4d  occurrences %6d   e.g. %s" % (k, cnt[k], occ[k], " ".join(where[k][:6])))
     if len(sys.argv) > 4:
         import json; json.dump(where, open(sys.argv[4], "w"), indent=1)
-main()
+if __name__ == "__main__": main()
