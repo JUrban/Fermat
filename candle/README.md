@@ -62,3 +62,4 @@ proof without that output, use `loads "fm/candle/make.ml";;`.
 | `make.ml`, `check.ml`, `check_results.ml` | `make.ml` and `check.ml` of the root directory, for Candle (no `Printf`) |
 | `REPORT.md` | what was changed and why, the results, and how they were checked |
 | `tools/` | the scripts behind the work in `REPORT.md`; paths are those of the machine they ran on |
+| `notes/native-stt.md` | not part of the port: does this proof use simple type theory directly, or emulate the Lean proof? (from reading the sources) |
