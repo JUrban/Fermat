@@ -1,8 +1,11 @@
 # Fermat on Candle: interim report
 
-Status (2026-12-14, evening): step 1 done: on the Candle branch `hol-light-18bf208`, `#use "hol.ml"` of HOL
-Light `18bf208` (with `sat.ml` and `smt.ml`) loads completely, in 73 s (HOL Light `18bf208`, OCaml 4.14
-bytecode: 55 s).  Next: the library files, then Fermat's own (steps 2 and 3).
+Status (2026-12-14, late evening): step 1 done: on the Candle branch `hol-light-18bf208`, `#use "hol.ml"` of
+HOL Light `18bf208` (with `sat.ml` and `smt.ml`) loads completely, in 73 s (HOL Light `18bf208`, OCaml 4.14
+bytecode: 55 s).  Step 2 done as far as a static survey goes: what Fermat and its library files need that
+Candle lacked is added to the Candle branch (below) or to Candle versions of 36 of Fermat's files
+(`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Step 3 started: the file-by-file load from a
+checkpoint of `hol.ml` (`tools/fm_lane.py`).
 
 ## Plan
 
@@ -48,10 +51,19 @@ The `hol-light-18bf208` branch therefore (all done; commits on the branch):
   in `simp.ml`, `share` in `ind_types.ml`, `mix`, `memo` and `fresh` in `calc_rat.ml`, `add` in `smt.ml`);
   a plain record in `meson.ml` made a datatype; `Div`/`Bind` for `Division_by_zero`/`Match_failure`.
 
+For Fermat itself the branch further (`a0d84e9`, `36d092c`, `b7cbfe3`):
+* reads `loadt` as `loads` (`candle/boot/repl_glue.cml`; HOL Light's name, used by Fermat's top files and by
+  `Elliptic/ecdensity.ml`);
+* lexes a backslash at the end of a line in a string as OCaml does, skipping the newline and the blanks that
+  begin the next line (`candle/boot/lexer.cml`; Fermat does this 343 times in 64 files);
+* adds `String.index`, `String.contains`, a `Buffer` module, `Stdlib.sqrt`/`string_of_int`/`float_of_int` and
+  `string_of_bool` to `candle/ocaml.ml`;
+* gives the new `setify` of `Multivariate/complex_algebra.ml` an order.
+
 Parser limits met on the way and not (yet) changed: constructor names with digits (`R1`) are rejected, type
 variables are not allowed in type annotations, chains of record projections need parentheses, `;|]` is
-lexed as one symbol, and `e <- if ...` needs parentheses around the `if`.  None of these occurs in Fermat's
-sources as far as the survey goes, except as fixed above.
+lexed as one symbol, `e <- if ...` needs parentheses around the `if`, and there are no quoted strings
+`{|...|}`.  Only the last occurs in Fermat's sources (one file, converted in its Candle version).
 
 ## Survey (first results, 2026-12-14)
 
@@ -61,3 +73,34 @@ Counted outside comments, strings and quotations (`tools/codescan.py`):
   19, sorting in 16, `compare` in 3, `loadt` in 4.  No records, arrays, `lazy` or floats to speak of.
 * The 180 HOL Light library files: `setify` in 3, sorting in 3, finite functions (`|->`) in 1
   (`Multivariate/vectors.ml`).
+
+How the survey was done: every identifier that Fermat's files and the 180 library files use and do not bind
+at top level (1,857) was evaluated in a Candle session after `hol.ml` and in HOL Light `18bf208`; 14 were
+defined in HOL Light only (`Printf.*`, `Buffer.*`, `String.index`/`contains`, `Stdlib.*`, `loaded_files`,
+and the directives `needs`/`loadt`).  Order-dependent calls (`setify`, `sort`, `max`/`min`, `compare`,
+finite functions) were listed with `tools/sites.py` and read one by one: all of Fermat's `setify` calls are on
+terms, its `sort (<)` calls on lists of variables, and `<` on strings occurs in five sorts (made `compare`,
+whose order on strings is OCaml's).  Lexer and parser gaps were looked for in the same way.  What a static
+survey cannot see (types: a local function used at two types, `<` on other types than `int`) shows when
+the files are loaded.
+
+## Candle versions of Fermat's files
+
+`candle/setup.sh CANDLE_ROOT` makes this repository visible from a Candle root, since Candle looks for files
+in the current directory only: `FLT/`, `Elliptic/`, `Algebra/` and `Modular/` there become directories of links
+to this repository's files, and this repository's files of `Library/`, `ANT/`, `Multivariate/` and `100/` are
+linked next to HOL Light's (no name is in both).  A file with a Candle version `candle/<dir>/<file>` is linked in
+place of the original; the originals are not changed.  `tools/mkoverlays.py` makes the Candle versions from the
+originals by the edits it lists, each with the number of places where it must apply (`--check` compares):
+
+| What | Files | Candle version |
+| --- | --- | --- |
+| `setify l` (Candle's takes an order) | 18 | `setify Term.(<=) l` (all these lists are of terms) |
+| `sort (<) (frees t)` | 3 | `sort Term.(<)` (`Term.compare` orders variables as OCaml's `compare`) |
+| `sort (fun a b -> fst(dest_var a) < fst(dest_var b))` (`<` is on `int` only) | 5 | `compare ... < 0` |
+| `Printf.printf`/`sprintf` with `%d`, `%s`, `%b` | 8 | `print_string (... ^ string_of_int (a) ^ ...)` |
+| `{|...|}` strings | 1 | ordinary strings |
+| `loaded_files := filter ...` (`Elliptic/ecdensity.ml`, so that the next `needs` of `Library/agm.ml` loads it again) | 2 | removed, and the next such `needs` in the order of loading (`FLT/modcurve_cuspmap.ml`, found by `tools/loadorder.py` with `FORGET`) is a `loads` |
+
+`candle/make.ml` and `candle/check.ml` are `make.ml` and `check.ml` for Candle (`loads "fm/candle/check.ml"`
+from the Candle root).
