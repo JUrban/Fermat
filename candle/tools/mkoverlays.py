@@ -87,6 +87,9 @@ type_invention_error := qheight_floor_tie;;""", 1)],
   let is_c s t = try fst(dest_const(fst(strip_comb t))) = s
                  with Failure _ -> false in
   fun (asl:(string*thm)list) ->""", 1)],
+    # camlp5 (HOL Light) reads "fun p as x ->" as "fun (p as x) ->"; OCaml and Candle need the parentheses
+    "FLT/mg_x0moduli_base.ml": [(
+        "  fun (asl,w) as gl ->\n", "  fun ((asl,w) as gl) ->\n", 1)],
     "FLT/modcurve_cuspmap.ml": [(
         'needs "Library/agm.ml";;',
         '(* Candle: loads, as needs would in HOL Light after Elliptic/ecdensity.ml *)\nloads "Library/agm.ml";;', 1)],

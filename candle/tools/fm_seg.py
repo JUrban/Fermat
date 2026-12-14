@@ -32,10 +32,9 @@ def lane_fix(name, text):
 
 def main():
     root, top, out = sys.argv[1:4]
+    # A running lane reads each piece when it reaches it: nothing is removed before the end, and a changed piece is
+    # replaced at once (written aside, then renamed)
     os.makedirs(out, exist_ok=True)
-    for f in os.listdir(out):
-        if re.match(r"s\d+\.ml$", f) or f == "index.tsv":
-            os.remove(os.path.join(out, f))
     loaded, rows = set(), []
     sys.setrecursionlimit(100000)
     def emit(name, part, src, a, e, size, holes):
@@ -46,7 +45,15 @@ def main():
             return
         text = lane_fix(name, text)
         sid = "s%05d" % len(rows)
-        open(os.path.join(out, sid + ".ml"), "w").write(text)
+        # write only what changed: a running lane may be reading a piece (it reads each when it reaches it)
+        path = os.path.join(out, sid + ".ml")
+        try:
+            same = open(path).read() == text
+        except OSError:
+            same = False
+        if not same:
+            open(path + ".tmp", "w").write(text)
+            os.replace(path + ".tmp", path)
         rows.append((sid, name, part, src.count("\n", 0, a) + 1, len(text.encode()), size))
     def visit(name, how):
         path = os.path.join(root, name)
@@ -75,9 +82,15 @@ def main():
             prev = m.end() + t.end()
         emit(name, part, src, prev, len(src), size, holes)
     visit(top, "loads")
-    with open(os.path.join(out, "index.tsv"), "w") as f:
+    with open(os.path.join(out, "index.tsv.tmp"), "w") as f:
         for r in rows:
             f.write("\t".join(map(str, r)) + "\n")
+    os.replace(os.path.join(out, "index.tsv.tmp"), os.path.join(out, "index.tsv"))
+    # only now the pieces that are no longer made
+    keep = {r[0] + ".ml" for r in rows}
+    for f in os.listdir(out):
+        if re.match(r"s\d+\.ml$", f) and f not in keep:
+            os.remove(os.path.join(out, f))
     print("%d segments of %d files" % (len(rows), len(loaded)))
 
 if __name__ == "__main__":
