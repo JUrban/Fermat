@@ -1,12 +1,28 @@
 #!/usr/bin/env python3
-"""timecmp.py HLTIME_OUT LANE_OUT...: compare the per-file times of HOL Light on this machine (hl_time.sh) with those
+"""timecmp.py HL_OUT LANE_OUT...: compare the per-file times of HOL Light on this machine (hl_make.sh: each file's own
+time, without the files it loads; or the TIMING lines of the older hl_time.sh) with those
 of the Candle lane (cdriver's 'OK file time' lines; with several lane logs the later ones win), on the files present
 in both: totals, by directory, the ratio's spread over the files of 10 s or more, and the highest ratios."""
 import re, sys, statistics
 hl, ca = {}, {}
+ROOTS = ("/project/repos/Fermat/", "/project/work/hl18/")
+stack = []  # HLBEGIN/HLEND of hl_make.sh: [file, cpu0, wall0, children's cpu, children's wall]
 for l in open(sys.argv[1], errors="replace"):
     if l.startswith("TIMING\t"):
         _, f, cpu, wall = l.rstrip("\n").split("\t"); hl[f] = (float(cpu), float(wall))
+    elif l.startswith("HLBEGIN\t"):
+        _, f, cpu, wall = l.rstrip("\n").split("\t")[:4]
+        stack.append([f, float(cpu), float(wall), 0.0, 0.0])
+    elif l.startswith("HLEND\t") and stack:
+        _, f, cpu, wall = l.rstrip("\n").split("\t")[:4]
+        g, c0, w0, cc, cw = stack.pop()
+        dc, dw = float(cpu) - c0, float(wall) - w0
+        if stack:
+            stack[-1][3] += dc; stack[-1][4] += dw
+        for r in ROOTS:
+            if g.startswith(r): g = g[len(r):]
+        # a file's own time, without the files that it loads; a file loaded twice counts twice
+        a = hl.get(g, (0.0, 0.0)); hl[g] = (a[0] + dc - cc, a[1] + dw - cw)
 seg = {}
 try:
     for l in open("/project/work/fm/seg/index.tsv"):
