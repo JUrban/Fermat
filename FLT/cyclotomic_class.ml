@@ -687,9 +687,9 @@ let CYCLOTOMIC_HERMITE_BOUND_RULE p b =
         REWRITE_TAC[REAL_POS; REAL_OF_NUM_LE] THEN
         ASM_ARITH_TAC]]);;
 
-let cyclotomic_isqrt n = let r = int_of_float(Stdlib.sqrt(float_of_int n)) in
-  let rec fix r = if (r + 1) * (r + 1) <= n then fix (r + 1)
-                  else if r * r > n then fix (r - 1) else r in fix r;;
+let cyclotomic_isqrt n =
+  let rec fix r = if (r + 1) * (r + 1) <= n then fix (r + 1) else r in
+  fix 0;;
 
 (* The disjunction q = q1 \/ ... (F for the empty list).                    *)
 let cyclotomic_qdisj l =

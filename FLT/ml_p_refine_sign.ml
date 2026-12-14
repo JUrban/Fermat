@@ -1687,84 +1687,84 @@ let MLRR_SPAN_KERNEL_TRANSFER =
   let tm = mlrr_parser (vs @
     [mk_var("hmo",type_of hmot); mk_var("hmf",type_of hmft);
      mk_var("bc",type_of bct); uv; wv]) in
-  let zt = tm {|IMAGE U {w | w IN group_carrier(FST bc) /\
-                     base_change_map (ro,fa) h (hmo,hmo) pe w = w}|} in
+  let zt = tm "IMAGE U {w | w IN group_carrier(FST bc) /\\
+                     base_change_map (ro,fa) h (hmo,hmo) pe w = w}" in
   let facts l = USE_THEN l (fun th ->
     let f = MATCH_MP MLRC_MODULE_HOMOMORPHISM_FACTS th in
     ASSUME_TAC(CONJUNCT1 f) THEN ASSUME_TAC(last(CONJUNCTS f))) in
   let bcm (u,l1,l2) =
     MP_TAC(REWRITE_RULE[PAIR] (ISPECL
-     [tm {|ro|}; tm {|fa|}; tm {|h|};
-      tm {|FST(cohcarrier_h1 M H (ring_module ro))|};
-      tm {|SND(cohcarrier_h1 M H (ring_module ro))|};
-      tm {|FST(cohcarrier_h1 M H (ring_module ro))|};
-      tm {|SND(cohcarrier_h1 M H (ring_module ro))|}; u] BASE_CHANGE_MAP)) THEN
+     [tm "ro"; tm "fa"; tm "h";
+      tm "FST(cohcarrier_h1 M H (ring_module ro))";
+      tm "SND(cohcarrier_h1 M H (ring_module ro))";
+      tm "FST(cohcarrier_h1 M H (ring_module ro))";
+      tm "SND(cohcarrier_h1 M H (ring_module ro))"; u] BASE_CHANGE_MAP)) THEN
     ANTS_TAC THENL [ASM_REWRITE_TAC[]; ALL_TAC] THEN
     DISCH_THEN(CONJUNCTS_THEN2 (LABEL_TAC l1) (LABEL_TAC l2)) in
   prove(stm,
   REPEAT GEN_TAC THEN STRIP_TAC THEN
   FIRST_ASSUM(ASSUME_TAC o MATCH_MP RING_MONOMORPHISM_IMP_HOMOMORPHISM) THEN
-  SUBGOAL_THEN (tm {|module ro (cohcarrier_h1 M H (ring_module ro)) /\
-                     module fa (cohcarrier_h1 M H (ring_module fa))|})
+  SUBGOAL_THEN (tm "module ro (cohcarrier_h1 M H (ring_module ro)) /\\
+                     module fa (cohcarrier_h1 M H (ring_module fa))")
   STRIP_ASSUME_TAC THENL
    [CONJ_TAC THEN MATCH_MP_TAC MODULE_COHCARRIER_H1 THEN
     ASM_REWRITE_TAC[MODULE_RING_MODULE];
     ALL_TAC] THEN
-  SUBGOAL_THEN (tm {|module fa (base_change_module (ro,fa) h
-                       (cohcarrier_h1 M H (ring_module ro)))|})
+  SUBGOAL_THEN (tm "module fa (base_change_module (ro,fa) h
+                       (cohcarrier_h1 M H (ring_module ro)))")
   ASSUME_TAC THENL
    [MATCH_MP_TAC MODULE_BASE_CHANGE_MODULE THEN ASM_REWRITE_TAC[];
     ALL_TAC] THEN
-  MP_TAC(ISPECL [tm {|ro|}; tm {|fa|}; tm {|h|}; tm {|M|}; tm {|H|}]
+  MP_TAC(ISPECL [tm "ro"; tm "fa"; tm "h"; tm "M"; tm "H"]
     COHCARRIER_BASE_CHANGE_COEFF_MAP) THEN
   ANTS_TAC THENL [ASM_REWRITE_TAC[]; ALL_TAC] THEN
   DISCH_THEN(X_CHOOSE_THEN uv
    (CONJUNCTS_THEN2 (LABEL_TAC "uh") (CONJUNCTS_THEN2 (LABEL_TAC "ui")
      (CONJUNCTS_THEN2 (LABEL_TAC "ut") (LABEL_TAC "uw"))))) THEN
-  bcm (tm {|pe|},"beh","bet") THEN bcm (tm {|pa|},"bah","bat") THEN
-  bcm (tm {|pt|},"bth","btt") THEN
+  bcm (tm "pe","beh","bet") THEN bcm (tm "pa","bah","bat") THEN
+  bcm (tm "pt","bth","btt") THEN
   (* the tensors c (x) y are elements of the base change *)
   MP_TAC(REWRITE_RULE[PAIR] (ISPECL
-   [tm {|ro|}; tm {|FST(algebra_module (ro,fa) h)|};
-    tm {|SND(algebra_module (ro,fa) h)|};
-    tm {|FST(cohcarrier_h1 M H (ring_module ro))|};
-    tm {|SND(cohcarrier_h1 M H (ring_module ro))|}]
+   [tm "ro"; tm "FST(algebra_module (ro,fa) h)";
+    tm "SND(algebra_module (ro,fa) h)";
+    tm "FST(cohcarrier_h1 M H (ring_module ro))";
+    tm "SND(cohcarrier_h1 M H (ring_module ro))"]
    MODULE_TENSOR_BILINEAR)) THEN
   ANTS_TAC THENL [ASM_SIMP_TAC[MODULE_ALGEBRA_MODULE]; ALL_TAC] THEN
   REWRITE_TAC[GSYM BASE_CHANGE_MODULE; ALGEBRA_MODULE;
               RING_ADDITIVE_GROUP] THEN
   DISCH_THEN(LABEL_TAC "tin" o CONJUNCT1) THEN
-  ABBREV_TAC (tm {|hmo = cohcarrier_h1 M H (ring_module ro)|}) THEN
-  ABBREV_TAC (tm {|hmf = cohcarrier_h1 M H (ring_module fa)|}) THEN
-  ABBREV_TAC (tm {|bc = base_change_module (ro,fa) h hmo|}) THEN
+  ABBREV_TAC (tm "hmo = cohcarrier_h1 M H (ring_module ro)") THEN
+  ABBREV_TAC (tm "hmf = cohcarrier_h1 M H (ring_module fa)") THEN
+  ABBREV_TAC (tm "bc = base_change_module (ro,fa) h hmo") THEN
   facts "uh" THEN facts "beh" THEN facts "bah" THEN facts "bth" THEN
   (* the image under U of the part fixed by the base change of pe *)
-  SUBGOAL_THEN (mk_comb(tm {|submodule fa hmf|},zt)) ASSUME_TAC THENL
+  SUBGOAL_THEN (mk_comb(tm "submodule fa hmf",zt)) ASSUME_TAC THENL
    [MATCH_MP_TAC SUBMODULE_HOMOMORPHIC_IMAGE THEN
-    EXISTS_TAC (tm {|bc|}) THEN ASM_REWRITE_TAC[] THEN
+    EXISTS_TAC (tm "bc") THEN ASM_REWRITE_TAC[] THEN
     MATCH_MP_TAC SUBMODULE_EQUALIZER THEN
-    EXISTS_TAC (tm {|bc|}) THEN
+    EXISTS_TAC (tm "bc") THEN
     ASM_REWRITE_TAC[MODULE_HOMOMORPHISM_ID; ETA_AX];
     ALL_TAC] THEN
-  SUBGOAL_THEN (mk_comb(tm {|(IN) c|},zt)) MP_TAC THENL
+  SUBGOAL_THEN (mk_comb(tm "(IN) c",zt)) MP_TAC THENL
    [MP_TAC(REWRITE_RULE[PAIR] (ISPECL
-     [tm {|fa|}; tm {|FST hmf|}; tm {|SND hmf|};
-      tm {|IMAGE (cohcarrier_coeff_map M H h) W|}; zt]
+     [tm "fa"; tm "FST hmf"; tm "SND hmf";
+      tm "IMAGE (cohcarrier_coeff_map M H h) W"; zt]
      MODULE_SPAN_MINIMAL)) THEN
     ANTS_TAC THENL
      [ALL_TAC;
-      REWRITE_TAC[SUBSET] THEN DISCH_THEN(MP_TAC o SPEC (tm {|c|})) THEN
+      REWRITE_TAC[SUBSET] THEN DISCH_THEN(MP_TAC o SPEC (tm "c")) THEN
       ASM_REWRITE_TAC[]] THEN
     ASM_REWRITE_TAC[] THEN
     MATCH_MP_TAC(SET_RULE
    `(s:A->bool) SUBSET t ==> u INTER s SUBSET t`) THEN
     REWRITE_TAC[SUBSET; FORALL_IN_IMAGE] THEN
-    X_GEN_TAC (tm {|w0:int^2^2->R|}) THEN DISCH_TAC THEN
-    SUBGOAL_THEN (tm {|(w0:int^2^2->R) IN group_carrier(FST hmo)|})
+    X_GEN_TAC (tm "w0:int^2^2->R") THEN DISCH_TAC THEN
+    SUBGOAL_THEN (tm "(w0:int^2^2->R) IN group_carrier(FST hmo)")
     ASSUME_TAC THENL [ASM SET_TAC[]; ALL_TAC] THEN
     REWRITE_TAC[IN_IMAGE; IN_ELIM_THM] THEN
-    EXISTS_TAC (tm {|module_tensor ro (algebra_module (ro,fa) h,hmo)
-                       (ring_1 fa) (w0:int^2^2->R)|}) THEN
+    EXISTS_TAC (tm "module_tensor ro (algebra_module (ro,fa) h,hmo)
+                       (ring_1 fa) (w0:int^2^2->R)") THEN
     REPEAT CONJ_TAC THENL
      [CONV_TAC SYM_CONV THEN USE_THEN "ut" MATCH_MP_TAC THEN
       ASM_REWRITE_TAC[];
@@ -1775,36 +1775,36 @@ let MLRR_SPAN_KERNEL_TRANSFER =
   DISCH_THEN(X_CHOOSE_THEN wv
    (CONJUNCTS_THEN2 SUBST_ALL_TAC STRIP_ASSUME_TAC)) THEN
   (* the base change of pa kills w' *)
-  USE_THEN "uw" (MP_TAC o SPECL [tm {|pa|}; tm {|ps|}]) THEN
+  USE_THEN "uw" (MP_TAC o SPECL [tm "pa"; tm "ps"]) THEN
   ANTS_TAC THENL [ASM_REWRITE_TAC[]; ALL_TAC] THEN
   DISCH_THEN(MP_TAC o SPEC wv) THEN ASM_REWRITE_TAC[] THEN DISCH_TAC THEN
   SUBGOAL_THEN
-   (tm {|base_change_map (ro,fa) h (hmo,hmo) pa w' = group_id(FST bc)|})
+   (tm "base_change_map (ro,fa) h (hmo,hmo) pa w' = group_id(FST bc)")
   ASSUME_TAC THENL
    [USE_THEN "ui" MATCH_MP_TAC THEN ASM_SIMP_TAC[]; ALL_TAC] THEN
   (* pt o pa o pe = pe, and base change respects composition *)
-  SUBGOAL_THEN (tm {|module_homomorphism ro (hmo,hmo) (pa o pe) /\
-                     module_homomorphism ro (hmo,hmo) (pt o pa o pe)|})
+  SUBGOAL_THEN (tm "module_homomorphism ro (hmo,hmo) (pa o pe) /\\
+                     module_homomorphism ro (hmo,hmo) (pt o pa o pe)")
   STRIP_ASSUME_TAC THENL
    [CONJ_TAC THENL
      [ALL_TAC;
       MATCH_MP_TAC MODULE_HOMOMORPHISM_COMPOSE THEN
-      EXISTS_TAC (tm {|hmo|}) THEN ASM_REWRITE_TAC[]] THEN
+      EXISTS_TAC (tm "hmo") THEN ASM_REWRITE_TAC[]] THEN
     MATCH_MP_TAC MODULE_HOMOMORPHISM_COMPOSE THEN
-    EXISTS_TAC (tm {|hmo|}) THEN ASM_REWRITE_TAC[];
+    EXISTS_TAC (tm "hmo") THEN ASM_REWRITE_TAC[];
     ALL_TAC] THEN
-  MP_TAC(ISPECL [tm {|ro|}; tm {|fa|}; tm {|h|}; tm {|hmo|}; tm {|hmo|};
-                 tm {|hmo|}; tm {|pe|}; tm {|pa|}]
+  MP_TAC(ISPECL [tm "ro"; tm "fa"; tm "h"; tm "hmo"; tm "hmo";
+                 tm "hmo"; tm "pe"; tm "pa"]
     BASE_CHANGE_MAP_COMPOSE) THEN
   ANTS_TAC THENL [ASM_REWRITE_TAC[]; ALL_TAC] THEN
   DISCH_THEN(MP_TAC o SPEC wv) THEN ASM_REWRITE_TAC[] THEN DISCH_TAC THEN
-  MP_TAC(ISPECL [tm {|ro|}; tm {|fa|}; tm {|h|}; tm {|hmo|}; tm {|hmo|};
-                 tm {|hmo|}; tm {|pa o pe|}; tm {|pt|}]
+  MP_TAC(ISPECL [tm "ro"; tm "fa"; tm "h"; tm "hmo"; tm "hmo";
+                 tm "hmo"; tm "pa o pe"; tm "pt"]
     BASE_CHANGE_MAP_COMPOSE) THEN
   ANTS_TAC THENL [ASM_REWRITE_TAC[]; ALL_TAC] THEN
   DISCH_THEN(MP_TAC o SPEC wv) THEN ASM_REWRITE_TAC[] THEN DISCH_TAC THEN
-  MP_TAC(ISPECL [tm {|ro|}; tm {|fa|}; tm {|h|}; tm {|hmo|}; tm {|hmo|};
-                 tm {|pt o pa o pe|}; tm {|pe|}] BASE_CHANGE_MAP_EQ) THEN
+  MP_TAC(ISPECL [tm "ro"; tm "fa"; tm "h"; tm "hmo"; tm "hmo";
+                 tm "pt o pa o pe"; tm "pe"] BASE_CHANGE_MAP_EQ) THEN
   ANTS_TAC THENL [ASM_REWRITE_TAC[o_THM]; ALL_TAC] THEN
   DISCH_THEN(MP_TAC o SPEC wv) THEN ASM_REWRITE_TAC[] THEN
   DISCH_THEN(SUBST_ALL_TAC o SYM) THEN ASM_REWRITE_TAC[]);;
@@ -1857,17 +1857,17 @@ let MLRR_CORNER_TRANSFER =
   let tm = mlrr_parser (vs @
     [mk_var("hm",type_of hmt); mk_var("hmf",type_of hft);
      `t0:(int^2^2->B)->int^2^2->B`; `f:int^2^2->B`]) in
-  let mta = ASSUME(tm {|module ta (FST hm,I)|}) in
+  let mta = ASSUME(tm "module ta (FST hm,I)") in
   let tmul = REWRITE_RULE[I_THM] (MATCH_MP MODULE_MUL_SMUL mta)
   and tsm = REWRITE_RULE[I_THM] (MATCH_MP MODULE_SMUL mta)
   and tsub = REWRITE_RULE[I_THM] (MATCH_MP MODULE_SUB_SMUL mta) in
-  let at = tm {|ring_sub ta tq (sc s)|} in
-  let pst = tm {|\z. group_div (FST hmf)
+  let at = tm "ring_sub ta tq (sc s)" in
+  let pst = tm "\\z. group_div (FST hmf)
                       (cohcarrier_hecke_t L H0 q (ring_module fa) z)
-                      (SND hmf (h s) z)|} in
+                      (SND hmf (h s) z)" in
   let lin a_tm =
     MP_TAC(PURE_REWRITE_RULE[PAIR] (ISPECL
-     [tm {|O|}; tm {|ta|}; tm {|sc|}; tm {|FST hm|}; tm {|SND hm|}; a_tm]
+     [tm "O"; tm "ta"; tm "sc"; tm "FST hm"; tm "SND hm"; a_tm]
      MLRR_RING_ACTION_LINEAR)) THEN
     ANTS_TAC THENL [ASM_REWRITE_TAC[]; DISCH_TAC] in
   prove(stm,
@@ -1875,9 +1875,9 @@ let MLRR_CORNER_TRANSFER =
   DISCH_THEN(fun th -> MAP_EVERY ASSUME_TAC (CONJUNCTS th)) THEN
   FIRST_ASSUM(ASSUME_TAC o MATCH_MP RING_MONOMORPHISM_IMP_HOMOMORPHISM) THEN
   SUBGOAL_THEN
-   (tm {|module O (ring_module O) /\ module fa (ring_module fa) /\
-         module O (cohcarrier_h1 L H0 (ring_module O)) /\
-         module fa (cohcarrier_h1 L H0 (ring_module fa))|})
+   (tm "module O (ring_module O) /\\ module fa (ring_module fa) /\\
+         module O (cohcarrier_h1 L H0 (ring_module O)) /\\
+         module fa (cohcarrier_h1 L H0 (ring_module fa))")
   STRIP_ASSUME_TAC THENL
    [REWRITE_TAC[MODULE_RING_MODULE] THEN CONJ_TAC THEN
     MATCH_MP_TAC MODULE_COHCARRIER_H1 THEN
@@ -1885,110 +1885,110 @@ let MLRR_CORNER_TRANSFER =
     ALL_TAC] THEN
   (* the coefficient map along h *)
   SUBGOAL_THEN
-   (tm {|group_homomorphism (FST(ring_module O),FST(ring_module fa)) h|})
+   (tm "group_homomorphism (FST(ring_module O),FST(ring_module fa)) h")
   ASSUME_TAC THENL
    [REWRITE_TAC[ring_module; FST] THEN
     MATCH_MP_TAC MLRR_RING_HOMOMORPHISM_ADDITIVE THEN ASM_REWRITE_TAC[];
     ALL_TAC] THEN
-  MP_TAC(ISPECL [tm {|O|}; tm {|fa|}; tm {|L|}; tm {|H0|};
-                 tm {|ring_module O|}; tm {|ring_module fa|}; tm {|h|}]
+  MP_TAC(ISPECL [tm "O"; tm "fa"; tm "L"; tm "H0";
+                 tm "ring_module O"; tm "ring_module fa"; tm "h"]
     MLLIFT_COEFF_MAP_GROUP_HOMOMORPHISM) THEN
   ANTS_TAC THENL [ASM_REWRITE_TAC[]; DISCH_THEN(LABEL_TAC "cmh")] THEN
   SUBGOAL_THEN
-   (tm {|!y. y IN group_carrier(FST(cohcarrier_h1 L H0 (ring_module O)))
+   (tm "!y. y IN group_carrier(FST(cohcarrier_h1 L H0 (ring_module O)))
              ==> cohcarrier_hecke_t L H0 q (ring_module fa)
                    (cohcarrier_coeff_map L H0 h y) =
                  cohcarrier_coeff_map L H0 h
-                   (cohcarrier_hecke_t L H0 q (ring_module O) y)|})
+                   (cohcarrier_hecke_t L H0 q (ring_module O) y)")
   (LABEL_TAC "cmt") THENL
    [REPEAT STRIP_TAC THEN MATCH_MP_TAC MLLIFT_COEFF_MAP_HECKE_T THEN
-    MAP_EVERY EXISTS_TAC [tm {|O|}; tm {|fa|}] THEN ASM_REWRITE_TAC[];
+    MAP_EVERY EXISTS_TAC [tm "O"; tm "fa"] THEN ASM_REWRITE_TAC[];
     ALL_TAC] THEN
   SUBGOAL_THEN
-   (tm {|!y. y IN group_carrier(FST(cohcarrier_h1 L H0 (ring_module O)))
+   (tm "!y. y IN group_carrier(FST(cohcarrier_h1 L H0 (ring_module O)))
              ==> cohcarrier_coeff_map L H0 h
                    (SND(cohcarrier_h1 L H0 (ring_module O)) s y) =
                  SND(cohcarrier_h1 L H0 (ring_module fa)) (h s)
-                   (cohcarrier_coeff_map L H0 h y)|})
+                   (cohcarrier_coeff_map L H0 h y)")
   (LABEL_TAC "cms") THENL
    [REPEAT STRIP_TAC THEN MATCH_MP_TAC MLLIFT_COEFF_MAP_SMUL THEN
-    EXISTS_TAC (tm {|O|}) THEN ASM_REWRITE_TAC[] THEN
+    EXISTS_TAC (tm "O") THEN ASM_REWRITE_TAC[] THEN
     REWRITE_TAC[ring_module; FST; SND; RING_ADDITIVE_GROUP] THEN
     REPEAT STRIP_TAC THEN
     FIRST_ASSUM(MATCH_MP_TAC o MATCH_MP RING_HOMOMORPHISM_MUL) THEN
     ASM_REWRITE_TAC[];
     ALL_TAC] THEN
   SUBGOAL_THEN
-   (tm {|module_homomorphism fa
+   (tm "module_homomorphism fa
           (cohcarrier_h1 L H0 (ring_module fa),
            cohcarrier_h1 L H0 (ring_module fa))
-          (cohcarrier_hecke_t L H0 q (ring_module fa)) /\
+          (cohcarrier_hecke_t L H0 q (ring_module fa)) /\\
          module_homomorphism O
           (cohcarrier_h1 L H0 (ring_module O),
            cohcarrier_h1 L H0 (ring_module O))
-          (cohcarrier_hecke_t L H0 q (ring_module O))|})
+          (cohcarrier_hecke_t L H0 q (ring_module O))")
   STRIP_ASSUME_TAC THENL
    [CONJ_TAC THENL
      [MP_TAC(PURE_REWRITE_RULE[PAIR] (ISPECL
-       [tm {|fa|}; tm {|L|}; tm {|H0|}; tm {|q|}; tm {|FST(ring_module fa)|};
-        tm {|SND(ring_module fa)|}] COHCARRIER_HECKE_T_HOMOMORPHISM));
+       [tm "fa"; tm "L"; tm "H0"; tm "q"; tm "FST(ring_module fa)";
+        tm "SND(ring_module fa)"] COHCARRIER_HECKE_T_HOMOMORPHISM));
       MP_TAC(PURE_REWRITE_RULE[PAIR] (ISPECL
-       [tm {|O|}; tm {|L|}; tm {|H0|}; tm {|q|}; tm {|FST(ring_module O)|};
-        tm {|SND(ring_module O)|}] COHCARRIER_HECKE_T_HOMOMORPHISM))] THEN
+       [tm "O"; tm "L"; tm "H0"; tm "q"; tm "FST(ring_module O)";
+        tm "SND(ring_module O)"] COHCARRIER_HECKE_T_HOMOMORPHISM))] THEN
     ASM_REWRITE_TAC[];
     ALL_TAC] THEN
-  ABBREV_TAC (tm {|hm = cohcarrier_h1 L H0 (ring_module O)|}) THEN
-  ABBREV_TAC (tm {|hmf = cohcarrier_h1 L H0 (ring_module fa)|}) THEN
+  ABBREV_TAC (tm "hm = cohcarrier_h1 L H0 (ring_module O)") THEN
+  ABBREV_TAC (tm "hmf = cohcarrier_h1 L H0 (ring_module fa)") THEN
   FIRST_ASSUM(fun th ->
     let cs = CONJUNCTS(GEN_REWRITE_RULE I [ihara_idempotent_splitting] th) in
-    STRIP_ASSUME_TAC(MATCH_MP (el 0 cs) (ASSUME(tm {|i < n|})))) THEN
-  SUBGOAL_THEN (tm {|sc s IN ring_carrier ta /\ h s IN ring_carrier fa|})
+    STRIP_ASSUME_TAC(MATCH_MP (el 0 cs) (ASSUME(tm "i < n")))) THEN
+  SUBGOAL_THEN (tm "sc s IN ring_carrier ta /\\ h s IN ring_carrier fa")
   STRIP_ASSUME_TAC THENL
    [CONJ_TAC THEN MATCH_MP_TAC RING_HOMOMORPHISM_IN_CARRIER THEN
-    EXISTS_TAC (tm {|O|}) THEN ASM_REWRITE_TAC[];
+    EXISTS_TAC (tm "O") THEN ASM_REWRITE_TAC[];
     ALL_TAC] THEN
-  SUBGOAL_THEN (tm {|ring_sub ta tq (sc s) IN ring_carrier ta|})
+  SUBGOAL_THEN (tm "ring_sub ta tq (sc s) IN ring_carrier ta")
   ASSUME_TAC THENL [ASM_SIMP_TAC[RING_SUB]; ALL_TAC] THEN
   MATCH_MP_TAC(TAUT `(~p ==> F) ==> p`) THEN DISCH_TAC THEN
-  MP_TAC(ISPECL [tm {|ta|}; tm {|n|}; tm {|es|}; tm {|ms|}; tm {|i|}; at]
+  MP_TAC(ISPECL [tm "ta"; tm "n"; tm "es"; tm "ms"; tm "i"; at]
     MLRR_SPLITTING_UNIT) THEN
   ANTS_TAC THENL [ASM_REWRITE_TAC[]; ALL_TAC] THEN
-  DISCH_THEN(X_CHOOSE_THEN (tm {|t0|}) STRIP_ASSUME_TAC) THEN
-  lin (tm {|es i|}) THEN lin at THEN lin (tm {|t0|}) THEN
+  DISCH_THEN(X_CHOOSE_THEN (tm "t0") STRIP_ASSUME_TAC) THEN
+  lin (tm "es i") THEN lin at THEN lin (tm "t0") THEN
   (* t0 o (tq - sc s) o es i = es i *)
   SUBGOAL_THEN
-   (tm {|!x. x IN group_carrier(FST hm)
-             ==> t0 (ring_sub ta tq (sc s) (es i x)) = es i x|})
+   (tm "!x. x IN group_carrier(FST hm)
+             ==> t0 (ring_sub ta tq (sc s) (es i x)) = es i x")
   ASSUME_TAC THENL
-   [X_GEN_TAC (tm {|f|}) THEN DISCH_TAC THEN
+   [X_GEN_TAC (tm "f") THEN DISCH_TAC THEN
     FIRST_X_ASSUM(fun th ->
-      if is_eq(concl th) && free_in (tm {|t0|}) (concl th)
+      if is_eq(concl th) && free_in (tm "t0") (concl th)
       then GEN_REWRITE_TAC (RAND_CONV o RATOR_CONV) [SYM th]
       else NO_TAC) THEN
     ASM_SIMP_TAC[tmul; tsm; RING_MUL; ETA_AX];
     ALL_TAC] THEN
   (* the fa-linear map z |-> T_q z - (h s) z *)
   MP_TAC(ISPECL
-   [tm {|fa|}; tm {|hmf|}; tm {|hmf|};
-    tm {|cohcarrier_hecke_t L H0 q (ring_module fa)|};
-    tm {|SND hmf (h s)|}] MODULE_HOMOMORPHISM_GROUP_DIV_GEN) THEN
+   [tm "fa"; tm "hmf"; tm "hmf";
+    tm "cohcarrier_hecke_t L H0 q (ring_module fa)";
+    tm "SND hmf (h s)"] MODULE_HOMOMORPHISM_GROUP_DIV_GEN) THEN
   ANTS_TAC THENL
    [ASM_REWRITE_TAC[] THEN MATCH_MP_TAC MODULE_HOMOMORPHISM_SCALAR_GEN THEN
     ASM_REWRITE_TAC[];
     DISCH_TAC] THEN
   SUBGOAL_THEN
-   (tm {|!f. f IN group_carrier(FST hm)
+   (tm "!f. f IN group_carrier(FST hm)
              ==> group_div (FST hmf)
                    (cohcarrier_hecke_t L H0 q (ring_module fa)
                       (cohcarrier_coeff_map L H0 h f))
                    (SND hmf (h s) (cohcarrier_coeff_map L H0 h f)) =
-                 cohcarrier_coeff_map L H0 h (ring_sub ta tq (sc s) f)|})
+                 cohcarrier_coeff_map L H0 h (ring_sub ta tq (sc s) f)")
   ASSUME_TAC THENL
-   [X_GEN_TAC (tm {|f|}) THEN DISCH_TAC THEN
+   [X_GEN_TAC (tm "f") THEN DISCH_TAC THEN
     SUBGOAL_THEN
-     (tm {|cohcarrier_hecke_t L H0 q (ring_module O) f IN
-           group_carrier(FST hm) /\
-           SND hm s f IN group_carrier(FST hm)|})
+     (tm "cohcarrier_hecke_t L H0 q (ring_module O) f IN
+           group_carrier(FST hm) /\\
+           SND hm s f IN group_carrier(FST hm)")
     STRIP_ASSUME_TAC THENL
      [CONJ_TAC THENL
        [FIRST_ASSUM(fun th -> MATCH_MP_TAC(CONJUNCT1
@@ -2001,18 +2001,18 @@ let MLRR_CORNER_TRANSFER =
         ASM_SIMP_TAC[tsub; cmt; cms; MATCH_MP GROUP_HOMOMORPHISM_DIV cmh])));
     ALL_TAC] THEN
   SUBGOAL_THEN
-   (tm {|group_div (FST hmf)
+   (tm "group_div (FST hmf)
            (cohcarrier_hecke_t L H0 q (ring_module fa) c)
-           (SND hmf (h s) c) = group_id(FST hmf)|})
+           (SND hmf (h s) c) = group_id(FST hmf)")
   ASSUME_TAC THENL
    [ASM_REWRITE_TAC[] THEN MATCH_MP_TAC GROUP_DIV_REFL THEN
     FIRST_ASSUM(MATCH_MP_TAC o MATCH_MP MODULE_SMUL_GEN o check (fun th ->
-      free_in (tm {|hmf|}) (concl th))) THEN
+      free_in (tm "hmf") (concl th))) THEN
     ASM_REWRITE_TAC[];
     ALL_TAC] THEN
   MP_TAC(ISPECL
-   [tm {|O|}; tm {|fa|}; tm {|h|}; tm {|L|}; tm {|H0|}; tm {|es i|}; at;
-    tm {|t0|}; pst; tm {|W|}; tm {|c|}] MLRR_SPAN_KERNEL_TRANSFER) THEN
+   [tm "O"; tm "fa"; tm "h"; tm "L"; tm "H0"; tm "es i"; at;
+    tm "t0"; pst; tm "W"; tm "c"] MLRR_SPAN_KERNEL_TRANSFER) THEN
   ASM_REWRITE_TAC[]);;
 
 (* ------------------------------------------------------------------------- *)

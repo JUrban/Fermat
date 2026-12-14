@@ -1359,7 +1359,7 @@ let ALPHA_NORM_CONV =
   let rec norm d tm =
     match tm with
       Abs(v,b) ->
-        let v' = mk_var("_bv" ^ Stdlib.string_of_int d,type_of v) in
+        let v' = mk_var("_bv" ^ string_of_int d,type_of v) in
         mk_abs(v',norm (d + 1) (vsubst [v',v] b))
     | Comb(f,x) -> mk_comb(norm d f,norm d x)
     | _ -> tm in
