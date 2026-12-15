@@ -17,5 +17,10 @@ let () =
     r);;
 loadt "check.ml";;
 EOI
+# HOL Light's Makefile builds with zarith on OCaml 4.14 and 5.x; zarith is installed in /project/work/ext/site here
+# (with the older num library, used for a first run by mistake, some of HOL Light's own proofs fail:
+# Library/dedekind_sums.ml, RADEMACHER_PHI_CONG_3)
+export OCAMLPATH=/project/work/ext/site:/usr/local/lib/ocaml/4.14.1:/usr/lib/ocaml
+export CAML_LD_LIBRARY_PATH=/project/work/ext/site/zarith
 LINE_EDITOR=env $1/hol.sh < $2/in.ml > $2/out 2>&1
 echo HL_RUN_DONE rc=$? >> $2/out

@@ -183,6 +183,15 @@ other code that still type-checks) matters only if it changes a theorem, so the 
   files after them cascade).  Its timings are therefore too low where files failed.  It is replaced by
   `tools/hl_make.sh`: HOL Light loads `check.ml` as Fermat's `README.md` says, with HOL Light's `file_loader`
   wrapped to print the start and end of every file (so each file's own time follows).
+* That run stopped being a reference at `Library/dedekind_sums.ml` (HOL Light's own file, about a fifth of
+  the way through): `RADEMACHER_PHI_CONG_3` failed (`Failure "tryfind"`), and the files that need it after
+  it.  Candle had proved it.  The cause was the HOL Light build here: `zarith` was not installed, and HOL
+  Light had been built with the older `num` library, which HOL Light's `Makefile` keeps for OCaml before
+  4.14 only.  With it, HOL Light's `INTEGER_RULE` fails on `!x:int. x = &1 ==> (x == &1) (mod &3)` (on
+  HOL Light `31fe213` too), and the file fails in a HOL Light that loads nothing else.  Built with `zarith`
+  (1.14, installed under `/project/work/ext`), HOL Light `18bf208` proves it and loads the file; the
+  reference run is now repeated with that build.  (The theorems compared so far come from files before
+  that point, where both builds succeed.)
 * `tools/fm_scout.py` runs ahead of the lane to find rejections early: a fresh Candle loads `hol.ml`, then
   `prove` is redefined to make its goal an axiom (no proof runs, but every phrase is parsed, typed and run),
   then all pieces are loaded, going on after errors (`cdriver.py --keep-going`).  Its failures must be

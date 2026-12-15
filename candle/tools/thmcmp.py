@@ -12,7 +12,7 @@ statement agrees if HOL Light printed the same statement for that name at some b
 Prints the counts, then each disagreement."""
 import re, sys
 ANSI = re.compile(r"\x1b\[[0-9;]*m")
-ROOTS = ("/project/repos/Fermat/", "/project/work/hl18/", "/project/work/wt/fm-run/", "/project/work/wt/fm-final/")
+ROOTS = ("/project/repos/Fermat/", "/project/work/hl18/", "/project/work/hl18z/", "/project/work/wt/fm-run/", "/project/work/wt/fm-final/")
 SEGDIR = "/project/work/fm/seg/"
 
 

@@ -5,7 +5,7 @@ of the Candle lane (cdriver's 'OK file time' lines; with several lane logs the l
 in both: totals, by directory, the ratio's spread over the files of 10 s or more, and the highest ratios."""
 import re, sys, statistics
 hl, ca = {}, {}
-ROOTS = ("/project/repos/Fermat/", "/project/work/hl18/")
+ROOTS = ("/project/repos/Fermat/", "/project/work/hl18/", "/project/work/hl18z/")
 stack = []  # HLBEGIN/HLEND of hl_make.sh: [file, cpu0, wall0, children's cpu, children's wall]
 for l in open(sys.argv[1], errors="replace"):
     if l.startswith("TIMING\t"):
