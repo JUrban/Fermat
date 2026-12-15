@@ -134,7 +134,11 @@ Fixed so far by loading:
   passed as an argument; Candle's `Multivariate/complexes.ml` had the same fix, `6272acf`); the lexer read `;`
   followed by an operator character as one operator, so `[1;-1]` did not parse (`FLT/cyclotomic_class.ml`, 91
   times; `acb7add`, which also removes the `;|]` limit above); a sequence could not end with `;` (OCaml allows
-  `e; in`, `e; )`, ...; `FLT/ectorsred.ml` and `FLT/tatelocal_fourier.ml`, 35 times; `808824c`);
+  `e; in`, `e; )`, ...; `FLT/ectorsred.ml` and `FLT/tatelocal_fourier.ml`, 35 times; `808824c`); a `let rec`
+  could not bind a name with a type in parentheses (`let rec (f:tactic) = fun g -> ...`, `FLT/cbd_bad_slice.ml`,
+  twice; also in HOL Light's `IsabelleLight/` and `Jordan/`; `d6498b6`); `if` could not follow an infix
+  operator (`e THEN if c then ALL_TAC else failwith "next"`, `FLT/cbd_lp_partner.ml`, twice; `1 + if c then 1
+  else 2` in general, as OCaml allows; `let`, `match` and `fun` could already; `3ef8f29`);
 * Candle versions: `FLT/mg_x0moduli_base.ml`, `fun (asl,w) as gl -> ...`: HOL Light's camlp5 reads it as
   `fun ((asl,w) as gl) -> ...`, OCaml and Candle reject it (the only such site; found by the scout);
   `Elliptic/ectors.ml`, a local function that only fails (`term -> 'a` in OCaml) used for a
@@ -152,7 +156,8 @@ comparison of comment ends with OCaml's); fixed in `4013599`, with tests.
 
 A restored session keeps the parser that it was started with, and the lane's checkpoints were made before
 `acb7add` and `808824c`; for the lane only, `tools/fm_seg.py` writes `; -` for `;-` in the pieces of
-`FLT/cyclotomic_class.ml` and drops the `;` of `e; in` in the two files above (`LANE_FIXES`).  The final load,
+`FLT/cyclotomic_class.ml` drops the `;` of `e; in` in the two files above, writes `let rec f g = ...` for `let rec (f:tactic) =
+fun g -> ...` and puts the `if` after `THEN` in parentheses (`LANE_FIXES`).  The final load,
 in a new session, reads the files themselves.
 
 The lane reads each piece when it reaches it, so a fix to a later file needs only `fm_seg.py` again (with
@@ -209,6 +214,15 @@ Fermat's 3,014 files: `tools/prelex.py` models Candle's phrase scanner and OCaml
 they split phrases differently or where a load statement is read differently (689 comments that the scanner
 before `4013599` did not see as comments, none of which changes where a phrase ends); and a comparison of
 where Candle's lexer and OCaml's end each comment finds no difference.
+
+`tools/parsecheck.py` puts every top-level phrase of the 3,012 files through a Candle's parser without HOL Light:
+bare Candles read the phrases on standard input (where an error does not stop the REPL), and only "Parsing
+failed" counts (load directives are left out, so 128,038 of 201,636 phrases).  With the Candle branch's parser
+(`3ef8f29`) no phrase fails.  With the parser that the lane's checkpoints have (before `acb7add`), 10 phrases
+fail, all in the five files with lane fixes above (`FLT/tatelocal_fourier.ml` 3, `FLT/cyclotomic_class.ml` 2,
+`FLT/cbd_lp_partner.ml` 2, `FLT/cbd_bad_slice.ml` 2, `FLT/ectorsred.ml` 1): so the check finds what it should,
+and no other file has a phrase that either parser rejects.  (It checks parsing only; type errors, such as the
+value restriction in `Elliptic/ecmultred.ml`, show only when the phrases run.)
 
 ## Time
 
