@@ -29,6 +29,42 @@ def nows(s):
     return re.sub(r"\s+", "", s)
 
 
+
+def toks(s):
+    return re.findall(r"[()\[\]{},;]|[^\s()\[\]{},;]+", s)
+
+
+def elided_match(c, h):
+    """HOL Light's printer has set_max_boxes 100: what is nested deeper is printed as the ellipsis '.'.  True if
+    HOL Light's statement h is Candle's c with some balanced, non-empty runs of tokens replaced by '.', and h has
+    at least one '.' token (a binder's dot is part of the variable's token, as in 'x.')."""
+    C, H = toks(c), toks(h)
+    if "." not in H:
+        return False
+    OPEN, CLOSE = "([{", ")]}"
+    memo = {}
+    def m(i, j):
+        stack = [(i, j)]
+        while stack:
+            # iterative: follow exact tokens, branch only at ellipses
+            i, j = stack.pop()
+            while i < len(H) and H[i] != "." and j < len(C) and H[i] == C[j]:
+                i += 1; j += 1
+            if i == len(H) and j == len(C):
+                return True
+            if i == len(H) or H[i] != "." or (i, j) in memo:
+                continue
+            memo[(i, j)] = True
+            d = 0
+            for k in range(j, len(C)):
+                d += (C[k] in OPEN) - (C[k] in CLOSE)
+                if d < 0:
+                    break
+                if d == 0 and (i + 1 == len(H) or k + 1 == len(C) or H[i + 1] == "." or C[k + 1] == H[i + 1]):
+                    stack.append((i + 1, k + 1))
+        return False
+    return m(0, 0)
+
 def short(f):
     for r in ROOTS:
         if f.startswith(r):
@@ -194,7 +230,7 @@ def main():
             for n, st in cd_pieces[p]:
                 cdb.setdefault((f, n), []).append(st)
     keys = sorted(set(k for k in cdb) | set(k for k in hlb if k[0] in set(both)))
-    same = ws = 0; diffs = []; only_c = []; only_h = []
+    same = ws = el = 0; diffs = []; only_c = []; only_h = []
     for k in keys:
         a, b = cdb.get(k, []), hlb.get(k, [])
         for i in range(max(len(a), len(b))):
@@ -206,14 +242,16 @@ def main():
                 same += 1
             elif nows(a[i]) == nows(b[i]):
                 ws += 1
+            elif elided_match(a[i], b[i]):
+                el += 1
             else:
                 diffs.append((k, i, a[i], b[i]))
     nc = sum(len(cd_pieces[p]) for f in both for p in files[f])
     print("by place: %d files finished in both (of %d in the lane's list; HOL Light finished %d, Candle %d): "
-          "%d bindings printed by Candle there; %d agree, %d agree up to white space, %d differ; %d printed only by "
-          "Candle, %d only by HOL Light"
+          "%d bindings printed by Candle there; %d agree, %d agree up to white space, %d agree up to HOL Light's elision "
+          "of terms nested more than 100 boxes deep, %d differ; %d printed only by Candle, %d only by HOL Light"
           % (len(both), len(files), len(hl_done), sum(all(p in cd_finished for p in files[f]) for f in files),
-             nc, same, ws, len(diffs), len(only_c), len(only_h)))
+             nc, same, ws, el, len(diffs), len(only_c), len(only_h)))
     for (f, n), i, a, b in diffs:
         print("DIFF %s #%d in %s\n  candle: %s\n  hl:     %s" % (n, i + 1, f, a[:600], b[:600]))
     for (f, n), i, a in only_c[:30]:
