@@ -1,6 +1,6 @@
-# Fermat on Candle: interim report
+# Fermat on Candle: report
 
-Status (2026-12-15, 10:20): **Fermat's Last Theorem is proved in Candle**, twice.  Loaded piece by piece in HOL
+Status (2026-12-15, 15:40): **Fermat's Last Theorem is proved in Candle**, twice; done.  Loaded piece by piece in HOL
 Light's order from a checkpoint of `hol.ml` (`tools/fm_slane.py`, below), all 4,808 pieces of the 3,012 files
 pass, and `check_results.ml` prints what Fermat's `README.md` says HOL Light prints:
 
@@ -17,23 +17,25 @@ axioms of the session: 3
 ```
 
 The pieces took 24,069 s (6.7 hours) of Candle time in all, with a heap of 56,000 MB (HOL Light: "about four
-hours and 12 GB" in Fermat's `README.md`).  The Candle branch is `hol-light-18bf208` (Candle `master`
+hours and 12 GB" in Fermat's `README.md`; 12.9 hours on this machine, "Time" below).  The Candle branch is `hol-light-18bf208` (Candle `master`
 `1ce3c40`, HOL Light `18bf208`, parser back-ports and fixes below); 39 of Fermat's files have Candle versions
 (`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Eight fixes were found by loading (below; four of
 them in the parser), and one more by testing the parser.  Every top-level phrase of the 3,012 files parses
-with the branch's parser (`tools/parsecheck.py`), and every theorem compared so far has the same statement as
-in HOL Light (below, "Checking the parser").
+with the branch's parser (`tools/parsecheck.py`), and all 82,600 theorems that the files print have the same
+statements as in HOL Light (below).
 
 **Final check done.**  In a new Candle on the branch at `3ef8f29`, so with the branch's parser and on the real
 files (the lane's pieces were read by the parser of its first checkpoint, with lane-only fixes for five files;
-the branch is now at `9ec9d4e`, which reads Fermat the same, below), the commands of `README.md`, `#use "hol.ml";;` (116 s) and `loads "fm/candle/check.ml";;` (21,622 s = 6.0 hours,
-in one go, heap 56,000 MB), print the same lines as above, with no error in the log
-(`tools/fm_final.sh`; the session is kept as a checkpoint).  In the 2,304 files that the HOL Light reference
-run (built with `zarith`, below) has finished, both Candle loads print the same 65,012 theorems as HOL Light:
-64,885 the same, 126 the same up to white space and 1 up to HOL Light's elision of deep terms (below), none
-different, none printed by one side only.
+the branch is now at `9ec9d4e`, which reads Fermat the same, below), the commands of `README.md`,
+`#use "hol.ml";;` (116 s) and `loads "fm/candle/check.ml";;` (21,622 s = 6.0 hours, in one go, heap 56,000 MB),
+print the same lines as above, with no error in the log (`tools/fm_final.sh`; the session is kept as a
+checkpoint).
 
-Still running: the HOL Light reference run, for the comparison of the last 708 files and of the times.
+**Same theorems as HOL Light.**  The HOL Light reference run (`18bf208` built with `zarith`, below; 12.9 hours
+here) loads all 3,012 files without an error and prints the same lines.  In all 3,012 files, each of the two
+Candle loads prints the same 82,600 theorems as HOL Light (`tools/thmcmp.py`, by place): 82,162 the same, 437
+the same up to white space, 1 the same up to HOL Light's elision of deep terms (below), none different, none
+printed by one side only.
 
 ## Plan
 
@@ -155,7 +157,7 @@ reloading; now `cdriver.py --ckpt-every 1200` checkpoints after the first piece 
 last checkpoint, alternately to two checkpoints (each about 57 GB on disk, written in 1.5 to 3 minutes,
 restored in one to two), and writes in each the last piece done, from which `fm_slane.py --restore` goes on.  The final check is a load of `candle/make.ml` itself.
 
-Fixed so far by loading:
+Fixed by loading:
 * Candle branch: the order for `SEMIRING_NORMALIZERS_CONV` in the new `Multivariate/complex_algebra.ml` (`(<)`
   passed as an argument; Candle's `Multivariate/complexes.ml` had the same fix, `6272acf`); the lexer read `;`
   followed by an operator character as one operator, so `[1;-1]` did not parse (`FLT/cyclotomic_class.ml`, 91
@@ -225,14 +227,15 @@ other code that still type-checks) matters only if it changes a theorem, so the 
   4.14 only.  With it, HOL Light's `INTEGER_RULE` fails on `!x:int. x = &1 ==> (x == &1) (mod &3)` (on
   HOL Light `31fe213` too), and the file fails in a HOL Light that loads nothing else.  Built with `zarith`
   (1.14, installed under `/project/work/ext`), HOL Light `18bf208` proves it and loads the file; the
-  reference run is now repeated with that build.  (The theorems compared so far come from files before
-  that point, where both builds succeed.)
+  reference run was repeated with that build, and all of Fermat loads in it (above).
 * `tools/fm_scout.py` runs ahead of the lane to find rejections early: a fresh Candle loads `hol.ml`, then
   `prove` is redefined to make its goal an axiom (no proof runs, but every phrase is parsed, typed and run),
   then all pieces are loaded, going on after errors (`cdriver.py --keep-going`).  Its failures must be
   confirmed (an axiom can make a `prove` succeed that should fail).  It is only about twice as fast as the
-  lane (Candle compiles every phrase, tactic proofs included, before it runs it); after 2,315 pieces it has
-  found one failure (`FLT/mg_x0moduli_base.ml`, above).
+  lane (Candle compiles every phrase, tactic proofs included, before it runs it); it found one failure
+  (`FLT/mg_x0moduli_base.ml`, above) in the 2,315 pieces it checked, and then stopped on a driver bug (an
+  extra prompt after a parse error, fixed in `cdriver.py`); it was not restarted, as the lane had nearly
+  caught up with it, and `tools/parsecheck.py` later did its main job (parse errors) for all files in minutes.
 * The driver already catches the silent hang found in the Poincare port (Candle's phrase scanner not seeing
   the end of a phrase): after each item it runs a marker phrase, and an idle Candle is an error.
 * The final check compares `FERMAT_LAST_THEOREM`, its hypotheses and the axioms with HOL Light's.
@@ -276,9 +279,15 @@ and the `if` change gives the same parses, so the final check at `3ef8f29` (abov
 
 ## Time
 
-From the faithful HOL Light run so far (`tools/timecmp.py`, each file's own time without the files it
-loads, against the sum of its pieces in the lane): on the first 192 files in both, Candle took 2,586 s and
-HOL Light 3,415 s (Candle / HOL Light 0.76); for the 54 files of 10 s or more in HOL Light the ratio has
-median 0.84 and ranges from 0.34 to 1.21.  HOL Light here runs on OCaml 4.14, bytecode (Fermat's
-`README.md`: OCaml 5.4.0, bytecode); Candle compiles each phrase to machine code.  The earlier ratios from the unfaithful run are
-not used.
+On this machine, for `check.ml`: Candle 21,622 s (6.0 hours, in one go); HOL Light 46,557 s wall and 45,883 s
+CPU (12.9 hours; `tools/hl_make.sh`, OCaml 4.14.1, bytecode, `zarith`; Fermat's `README.md` says about four
+hours with OCaml 5.4.0, on another machine).  File by file (`tools/timecmp.py`, each file's own time without
+the files it loads, against the sum of its pieces in the lane), on the 2,952 files timed in both: Candle
+23,776 s, HOL Light 45,998 s, Candle / HOL Light 0.52 (`FLT/` 0.47, `Elliptic/` 0.82, `Library/` 0.78,
+`Multivariate/` 0.83).  For the 869 files of 10 s or more in HOL Light the ratio has median 0.48, quartiles
+0.35 and 0.63, and ranges from 0.08 to 16.1; the files where Candle is much slower are few
+(`Elliptic/ecaddlocal.ml` 549 s against 34 s, `EC/weierstrass.ml` 263 s against 42 s,
+`Library/dedekind_sums.ml` 144 s against 51 s, `FLT/cyclotomic_class.ml` 578 s against 208 s).  Candle compiles
+each phrase to machine code; HOL Light here runs in the bytecode toplevel.  Memory: Candle ran with a heap of
+56,000 MB (about 58 GB resident); HOL Light was at 25 GB resident when last looked at (its peak was not
+recorded; Fermat's `README.md`: 12 GB).
