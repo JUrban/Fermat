@@ -1,13 +1,33 @@
 # Fermat on Candle: interim report
 
-Status (2026-12-15, 00:30): step 1 done: on the Candle branch `hol-light-18bf208`, `#use "hol.ml"` of
-HOL Light `18bf208` (with `sat.ml` and `smt.ml`) loads completely, in 73 s (HOL Light `18bf208`, OCaml 4.14
-bytecode: 55 s).  Step 2 done as far as a static survey goes: what Fermat and its library files need that
-Candle lacked is added to the Candle branch (below) or to Candle versions of 39 of Fermat's files
-(`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Step 3 under way: the load piece by piece from a
-checkpoint of `hol.ml` (`tools/fm_slane.py`, below) has passed 2,991 of 4,808 pieces, with six fixes found by
-loading so far (one of them by the scout, below), and a seventh found by testing the parser; in the 357 files that HOL Light has
-finished too, all 34,569 theorems it printed have the same statements as in HOL Light (below, "Checking the parser").
+Status (2026-12-15, 04:15): **Fermat's Last Theorem is proved in Candle.**  Loaded piece by piece in HOL
+Light's order from a checkpoint of `hol.ml` (`tools/fm_slane.py`, below), all 4,808 pieces of the 3,012 files
+pass, and `check_results.ml` prints what Fermat's `README.md` says HOL Light prints:
+
+```
+FERMAT_LAST_THEOREM =
+  |- forall n x y z.
+       3 <= n /\ ~(x = 0) /\ ~(y = 0) /\ ~(z = 0)
+       ==> ~(x EXP n + y EXP n = z EXP n)
+hypotheses of the theorem: 0
+axioms of the session: 3
+  |- exists f. ONE_ONE f /\ ~ONTO f
+  |- forall P x. P x ==> P ((@) P)
+  |- forall t. (\x. t x) = t
+```
+
+The pieces took 24,069 s (6.7 hours) of Candle time in all, with a heap of 56,000 MB (HOL Light: "about four
+hours and 12 GB" in Fermat's `README.md`).  The Candle branch is `hol-light-18bf208` (Candle `master`
+`1ce3c40`, HOL Light `18bf208`, parser back-ports and fixes below); 39 of Fermat's files have Candle versions
+(`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Eight fixes were found by loading (below; four of
+them in the parser), and one more by testing the parser.  Every top-level phrase of the 3,012 files parses
+with the branch's parser (`tools/parsecheck.py`), and every theorem compared so far has the same statement as
+in HOL Light (below, "Checking the parser").
+
+Under way: the final check, a load of the real files as `README.md` says (`#use "hol.ml";;` and
+`loads "fm/candle/check.ml";;` in a new Candle, with the branch's parser: the pieces of the lane were read by
+the parser of its first checkpoint, with lane-only fixes for five files), and the reference run of HOL Light
+(built with `zarith`, below) for the comparison of all theorems and the times.
 
 ## Plan
 
