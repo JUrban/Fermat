@@ -24,9 +24,9 @@ them in the parser), and one more by testing the parser.  Every top-level phrase
 with the branch's parser (`tools/parsecheck.py`), and every theorem compared so far has the same statement as
 in HOL Light (below, "Checking the parser").
 
-**Final check done.**  In a new Candle on the branch (`3ef8f29`, so with the branch's parser, on the real files:
-the lane's pieces were read by the parser of its first checkpoint, with lane-only fixes for five files), the
-commands of `README.md`, `#use "hol.ml";;` (116 s) and `loads "fm/candle/check.ml";;` (21,622 s = 6.0 hours,
+**Final check done.**  In a new Candle on the branch at `3ef8f29`, so with the branch's parser and on the real
+files (the lane's pieces were read by the parser of its first checkpoint, with lane-only fixes for five files;
+the branch is now at `9ec9d4e`, which reads Fermat the same, below), the commands of `README.md`, `#use "hol.ml";;` (116 s) and `loads "fm/candle/check.ml";;` (21,622 s = 6.0 hours,
 in one go, heap 56,000 MB), print the same lines as above, with no error in the log
 (`tools/fm_final.sh`; the session is kept as a checkpoint).  In the 2,304 files that the HOL Light reference
 run (built with `zarith`, below) has finished, both Candle loads print the same 65,012 theorems as HOL Light:
@@ -253,6 +253,26 @@ fail, all in the five files with lane fixes above (`FLT/tatelocal_fourier.ml` 3,
 `FLT/cbd_lp_partner.ml` 2, `FLT/cbd_bad_slice.ml` 2, `FLT/ectorsred.ml` 1): so the check finds what it should,
 and no other file has a phrase that either parser rejects.  (It checks parsing only; type errors, such as the
 value restriction in `Elliptic/ecmultred.ml`, show only when the phrases run.)
+
+An independent review of the five parser commits of this port (`acb7add`, `808824c`, `4013599`, `d6498b6`,
+`3ef8f29`), done by an agent that got only the commits and a way to run Candle and OCaml 4.14 side by side,
+compared about 100 inputs.  All valid OCaml it tried got the same values as in OCaml, except for the first
+finding below.  Its findings:
+
+* Fixed (`9ec9d4e`): in a comment, `'\"'` (an escaped double quote as a character literal, which OCaml and
+  camlp5 skip) opened a string, so the rest of the input was silently lost; `4013599` skipped only `'"'`.
+* Fixed (`9ec9d4e`): since `3ef8f29` an `if` was parsed in two rules, so an `if` that fails to parse was tried
+  twice at each level of nesting (a syntax error under 16 nested `if`s took 71 s; now 7 s, startup included).
+  Valid code was not affected.
+* Not fixed: `{|(*|}` now opens a comment and swallows the rest of the input (before, a lexer error); Candle
+  has no quoted strings `{|...|}` anyway.
+* Not fixed: some invalid OCaml is accepted since `808824c`: `let a = 1; let b = 2;;` defines both (OCaml: a
+  syntax error).  No valid OCaml changes meaning: a `let ... in` after `;` is still part of the sequence.
+* Not regressions (rejected before and after): `let rec (f) = ...` and `let rec ((f : t)) = ...`.
+
+With `9ec9d4e`, `hol.ml` loads (67 s), the parser tests give the same values, and all 128,038 phrases of
+Fermat parse (`tools/parsecheck.py`).  No `.ml` file of the Candle root (HOL Light and Fermat) contains `'\"'`,
+and the `if` change gives the same parses, so the final check at `3ef8f29` (above) holds for `9ec9d4e` too.
 
 ## Time
 
