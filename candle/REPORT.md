@@ -1,6 +1,6 @@
 # Fermat on Candle: interim report
 
-Status (2026-12-15, 04:15): **Fermat's Last Theorem is proved in Candle.**  Loaded piece by piece in HOL
+Status (2026-12-15, 10:20): **Fermat's Last Theorem is proved in Candle**, twice.  Loaded piece by piece in HOL
 Light's order from a checkpoint of `hol.ml` (`tools/fm_slane.py`, below), all 4,808 pieces of the 3,012 files
 pass, and `check_results.ml` prints what Fermat's `README.md` says HOL Light prints:
 
@@ -24,10 +24,16 @@ them in the parser), and one more by testing the parser.  Every top-level phrase
 with the branch's parser (`tools/parsecheck.py`), and every theorem compared so far has the same statement as
 in HOL Light (below, "Checking the parser").
 
-Under way: the final check, a load of the real files as `README.md` says (`#use "hol.ml";;` and
-`loads "fm/candle/check.ml";;` in a new Candle, with the branch's parser: the pieces of the lane were read by
-the parser of its first checkpoint, with lane-only fixes for five files), and the reference run of HOL Light
-(built with `zarith`, below) for the comparison of all theorems and the times.
+**Final check done.**  In a new Candle on the branch (`3ef8f29`, so with the branch's parser, on the real files:
+the lane's pieces were read by the parser of its first checkpoint, with lane-only fixes for five files), the
+commands of `README.md`, `#use "hol.ml";;` (116 s) and `loads "fm/candle/check.ml";;` (21,622 s = 6.0 hours,
+in one go, heap 56,000 MB), print the same lines as above, with no error in the log
+(`tools/fm_final.sh`; the session is kept as a checkpoint).  In the 2,304 files that the HOL Light reference
+run (built with `zarith`, below) has finished, both Candle loads print the same 65,012 theorems as HOL Light:
+64,885 the same, 126 the same up to white space and 1 up to HOL Light's elision of deep terms (below), none
+different, none printed by one side only.
+
+Still running: the HOL Light reference run, for the comparison of the last 708 files and of the times.
 
 ## Plan
 
@@ -194,7 +200,11 @@ other code that still type-checks) matters only if it changes a theorem, so the 
 
 * `tools/thmcmp.py` compares every theorem that the two systems print at top level (`val NAME : thm = ...`),
   after normalizing colours, white space and the numbers of generated type variables (the printers also
-  differ in where they break lines).  Against the faithful HOL Light run below, each binding is compared with
+  differ in where they break lines).  HOL Light's printer has `set_max_boxes 100`: what is nested deeper is printed as
+  `.` (Candle's printer prints all of it); a `.` of HOL Light's then matches a non-empty balanced run of
+  Candle's tokens, and the rest must agree exactly (first seen in `EC_RESULTANT_CERT_X`,
+  `Elliptic/ecqheight.ml`; two altered copies of it, a changed variable and `48` -> `49` next to a `.`, are
+  both reported as different).  Against the faithful HOL Light run below, each binding is compared with
   the one at the same place (the same file, the k-th binding of that name in it), on the files that both
   runs have finished.  On the first 357 files (to 2026-12-15, 00:30): 34,569 bindings, 34,546 the same, 22
   the same up to white space (a line break after an infix such as `$`), none different, none printed by one
