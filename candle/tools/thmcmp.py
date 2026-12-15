@@ -109,6 +109,40 @@ def candle(paths):
     return pieces, finished
 
 
+
+def candle_files(paths):
+    """For logs of whole-file loads (the final run): {file: [(name, statement)]} by the innermost file being loaded,
+    and the files finished; a file loaded more than once keeps its bindings in order."""
+    out, finished = {}, set()
+    for path in paths:
+        stack, cur = [], None
+        for l in open(path, errors="replace"):
+            l = l.rstrip("\r\n")
+            m = re.match(r"- Loading (\S+)", l)
+            if m:
+                stack.append(short(m.group(1))); cur = None; continue
+            m = re.match(r"- Finished loading (\S+)", l)
+            if m:
+                if stack:
+                    finished.add(stack.pop())
+                cur = None; continue
+            m = re.match(r"val ([\w']+) = (.*)$", l)
+            if m:
+                cur = (m.group(1), [])
+                l = m.group(2)
+            elif cur is None:
+                continue
+            elif re.match(r"(val |# |- Loading|OK |FAIL )", l) or len(cur[1]) > 100000:
+                cur = None; continue
+            if l.endswith(": thm"):
+                cur[1].append(l[:-5])
+                if stack and cur[0] != "it":
+                    out.setdefault(stack[-1], []).append((cur[0], norm(" ".join(cur[1]))))
+                cur = None
+            else:
+                cur[1].append(l)
+    return out, finished
+
 def by_name(hl_list, cd_pieces):
     hl = {}
     for f, n, st in hl_list:
@@ -142,6 +176,12 @@ def main():
     files = {}
     for r in seg:
         files.setdefault(r[1], []).append(r[0])
+    if not cd_pieces:
+        # logs of whole-file loads: each file is its own piece
+        byfile, fin = candle_files(sys.argv[2:])
+        files = {f: [f] for f in files}
+        cd_pieces = {f: byfile.get(f, []) for f in files if f in fin}
+        cd_finished = set(cd_pieces)
     # files that both have finished: every piece of the file loaded in the lane, HLEND in HOL Light
     both = [f for f in files if f in hl_done and all(p in cd_finished for p in files[f])]
     hlb = {}
@@ -169,7 +209,7 @@ def main():
             else:
                 diffs.append((k, i, a[i], b[i]))
     nc = sum(len(cd_pieces[p]) for f in both for p in files[f])
-    print("by place: %d files finished in both (of %d in the lane's list; HOL Light finished %d, the lane %d): "
+    print("by place: %d files finished in both (of %d in the lane's list; HOL Light finished %d, Candle %d): "
           "%d bindings printed by Candle there; %d agree, %d agree up to white space, %d differ; %d printed only by "
           "Candle, %d only by HOL Light"
           % (len(both), len(files), len(hl_done), sum(all(p in cd_finished for p in files[f]) for f in files),
