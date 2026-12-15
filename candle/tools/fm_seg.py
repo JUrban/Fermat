@@ -21,13 +21,19 @@ LOAD_RE = re.compile(r'\b(needs|loads|loadt)\s+"([^"]+)"')
 #   e; in in FLT/ectorsred.ml and FLT/tatelocal_fourier.ml: a sequence ending with ; parses since 808824c
 LANE_FIXES = {"FLT/cyclotomic_class.ml": [(r";(?=-)", "; ")],
               "FLT/ectorsred.ml": [(r"(?<!;);(?=\s*in\b)", "")],
-              "FLT/tatelocal_fourier.ml": [(r"(?<!;);(?=\s*in\b)", "")]}
+              "FLT/tatelocal_fourier.ml": [(r"(?<!;);(?=\s*in\b)", "")],
+              # let rec (f:tactic) = fun g -> e  as  let rec f g = e  (the lane's parser has no typed let rec)
+              "FLT/cbd_bad_slice.ml": [(r"let rec \((\w+):tactic\) = fun g ->", r"let rec \1 g =")],
+              # e THEN if c then ALL_TAC else failwith "next"  with the if in parentheses (the lane's parser has
+              # no if after an infix operator); the string is blanked where the pattern is matched
+              "FLT/cbd_lp_partner.ml": [(r"THEN(\s+)if can \(find_term", r"THEN\1(if can (find_term"),
+                                        (r"then ALL_TAC else failwith .{6}\)", 'then ALL_TAC else failwith "next"))')]}
 
 def lane_fix(name, text):
     for pat, rep in LANE_FIXES.get(name, []):
         b = blank(text)
         for m in reversed(list(re.finditer(pat, b))):
-            text = text[:m.start()] + rep + text[m.end():]
+            text = text[:m.start()] + m.expand(rep) + text[m.end():]
     return text
 
 def main():
