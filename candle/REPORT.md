@@ -1,13 +1,13 @@
 # Fermat on Candle: interim report
 
-Status (2026-12-14, midnight): step 1 done: on the Candle branch `hol-light-18bf208`, `#use "hol.ml"` of
+Status (2026-12-15, 00:30): step 1 done: on the Candle branch `hol-light-18bf208`, `#use "hol.ml"` of
 HOL Light `18bf208` (with `sat.ml` and `smt.ml`) loads completely, in 73 s (HOL Light `18bf208`, OCaml 4.14
 bytecode: 55 s).  Step 2 done as far as a static survey goes: what Fermat and its library files need that
 Candle lacked is added to the Candle branch (below) or to Candle versions of 39 of Fermat's files
 (`candle/<dir>/<file>`, made by `tools/mkoverlays.py`).  Step 3 under way: the load piece by piece from a
-checkpoint of `hol.ml` (`tools/fm_slane.py`, below) has passed 2,233 of 4,808 pieces, with six fixes found by
-loading so far (one of them by the scout, below), and a seventh found by testing the parser; every theorem it
-printed up to piece 1,372 that HOL Light printed too has the same statement (below, "Checking the parser").
+checkpoint of `hol.ml` (`tools/fm_slane.py`, below) has passed 2,991 of 4,808 pieces, with six fixes found by
+loading so far (one of them by the scout, below), and a seventh found by testing the parser; in the 357 files that HOL Light has
+finished too, all 34,569 theorems it printed have the same statements as in HOL Light (below, "Checking the parser").
 
 ## Plan
 
@@ -168,12 +168,16 @@ rejection (a parse or type error) shows at once and is fixed as above.  A silent
 other code that still type-checks) matters only if it changes a theorem, so the check is at the output:
 
 * `tools/thmcmp.py` compares every theorem that the two systems print at top level (`val NAME : thm = ...`),
-  by name, after normalizing colours, white space and the numbers of generated type variables (the printers
-  also differ in where they break lines).  For the first 1,372 pieces (to `FLT/ectorsred.ml`): of 52,808
-  (name, statement) pairs printed by Candle, 46,543 are the same in HOL Light (58 of them up to white space),
-  6,261 names were not printed by HOL Light, and 4 differ, all names bound twice whose second binding HOL
-  Light did not print (next item).  To be repeated on the whole proof against the run below.
-* The HOL Light run used for this, and for the timings so far (`tools/hl_time.sh`), loaded whole files in
+  after normalizing colours, white space and the numbers of generated type variables (the printers also
+  differ in where they break lines).  Against the faithful HOL Light run below, each binding is compared with
+  the one at the same place (the same file, the k-th binding of that name in it), on the files that both
+  runs have finished.  On the first 357 files (to 2026-12-15, 00:30): 34,569 bindings, 34,546 the same, 22
+  the same up to white space (a line break after an infix such as `$`), none different, none printed by one
+  system only.  A copy of HOL Light's output with one statement changed (`m + n` to `n + m` in
+  `GROUP_POW_ADD`) gives exactly that difference.  (A first comparison, by name only and against the
+  unfaithful run, gave 4 and then 6 differences: all names bound in several files, compared with a binding
+  from another file.)
+* The HOL Light run used first, for this and for the timings (`tools/hl_time.sh`), loaded whole files in
   the order in which HOL Light finishes them: like the first lane, it is not faithful, and it reports 1,185
   errors (`100/dirichlet.ml`, `EC/misc.ml`, `Multivariate/gamma.ml`, ... fail in type inference, and the
   files after them cascade).  Its timings are therefore too low where files failed.  It is replaced by
