@@ -20,6 +20,8 @@ CKROOT = "/project/work/ckpt"
 # pattern starts with): otherwise a read that ends inside a file name matches part of it, the stack of loads is not
 # popped, and the driver waits at the prompt.  Error messages are matched as soon as they start.
 EOL = r'(?=\r?\n)'
+# the marker phrase's output (its echo has a backslash and an n after the word, not a newline)
+SYNC = r'CDRIVER_SYNC\r?\n'
 PATS = [
     r'\n\- Loading (\S+)' + EOL,
     r'\n\- Finished loading (\S+)' + EOL,
@@ -268,7 +270,7 @@ def main():
             # tools/prelex.py) takes this one in too, and then the marker never comes.
             p.sendline('print_string "CDRIVER_SYNC\\n";;')
             while True:
-                k = p.expect([r'\nCDRIVER_SYNC\r?\n', pexpect.TIMEOUT, pexpect.EOF], timeout=IDLE_POLL)
+                k = p.expect([SYNC, pexpect.TIMEOUT, pexpect.EOF], timeout=IDLE_POLL)
                 if k == 0:
                     p.expect(r'\n# ', timeout=120)
                     break
@@ -286,6 +288,15 @@ def main():
             log("FAIL %s after %.1fs: %s" % (label, dt, err))
             log("  while loading: " + " > ".join(stack))
             log("---- context ----\n" + ctx[-3000:])
+            # After an error Candle can print an extra prompt (after "Parsing failed" in a loads it does), which
+            # the next item would take for its own end: run the marker phrase, and go on after its output.
+            p.sendline('print_string "CDRIVER_SYNC\\n";;')
+            try:
+                p.expect(SYNC, timeout=600)
+                p.expect(r'\n# ', timeout=120)
+            except Exception as e:
+                log("NO SYNC after the error (%s): stopping" % type(e).__name__)
+                return 1
             continue
         if err:
             log("FAIL %s after %.1fs: %s" % (label, dt, err))
